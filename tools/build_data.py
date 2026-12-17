@@ -1,0 +1,391 @@
+"""Build the site's JSON from the PSO reference docs + game content files."""
+
+import json
+import os
+import re
+from collections import Counter
+
+REF = r"C:/Users/PSNet Cannabis/Downloads/pso-reference-backup"
+GAME = r"C:/Users/PSNet Cannabis/Downloads/plant-shaman-online"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "data")
+
+ART = os.path.join(ROOT, "assets", "img", "monsters")
+
+
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def strip_md(s):
+    """[Axe](#axe) -> Axe, **bold** -> bold, `code` -> code."""
+    s = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", s)
+    s = s.replace("**", "").replace("__", "")
+    s = re.sub(r"`([^`]*)`", r"\1", s)
+    return s.replace("\\", "").strip()
+
+
+def table_rows(block):
+    rows = []
+    for line in block.splitlines():
+        line = line.strip()
+        if not line.startswith("|"):
+            continue
+        cells = [strip_md(c.strip()) for c in line.strip("|").split("|")]
+        if all(re.fullmatch(r":?-{2,}:?", c) for c in cells if c):
+            continue
+        rows.append(cells)
+    return rows
+
+
+def split_sections(text, level="## "):
+    out = {}
+    for chunk in re.split(r"\n" + re.escape(level), text):
+        head, _, body = chunk.partition("\n")
+        out[head.strip().rstrip("\r")] = body
+    return out
+
+
+def clean(text):
+    return re.sub(r"\s+", " ", text.replace("\r", "")).strip()
+
+
+# Entries in monsters.json that the site should not present as creatures:
+# Ratite was cut from the game, and Holy Shield is the spell/item, not a monster.
+NOT_MONSTERS = {
+    "Ratite": "removed from the game",
+    "Holy Shield": "a spell book item and spell, not a creature",
+}
+
+
+def parse_monsters():
+    text = open(os.path.join(REF, "MONSTERS.md"), encoding="utf-8").read()
+    monster_json = json.load(open(os.path.join(GAME, "content", "monsters.json"), encoding="utf-8"))
+    summary = table_rows(text.split("## Summary")[1].split("## Monsters")[0])
+    cols = [c.lower() for c in summary[0]]
+    summary_map = {}
+    for row in summary[1:]:
+        name = re.sub(r"^\[|\]\(.*$", "", row[0])
+        summary_map[name] = dict(zip(cols, row))
+
+    sections = split_sections(text.split("## Monsters", 1)[1], "### ")
+    monsters = []
+    for name, body in sections.items():
+        name = clean(name)
+        if not name or name in NOT_MONSTERS:
+            continue
+        stats = table_rows(body)
+        row = summary_map.get(name, {})
+        entry = {
+            "name": name,
+            "slug": slug(name),
+            "hp": int(row.get("hp", 0)) if str(row.get("hp", "")).isdigit() else 0,
+            "attack": int(row.get("attack", 0)) if str(row.get("attack", "")).isdigit() else 0,
+            "defense": int(row.get("defense", 0)) if str(row.get("defense", "")).isdigit() else 0,
+            "exp": int(row.get("xp", 0)) if str(row.get("xp", "")).isdigit() else 0,
+            "aggressive": "yes" in row.get("aggressive", "").lower(),
+            "notices": clean(row.get("notices at", "")),
+            "spawns": int(re.sub(r"[^0-9]", "", row.get("spawns", "0")) or 0),
+        }
+        # size + description from the stats table
+        if len(stats) > 1 and len(stats[1]) >= 7:
+            entry["size"] = clean(stats[1][5])
+            entry["behaviour"] = clean(stats[1][6])
+        drops = re.search(r"- \*\*Drops:\*\* (.+)", body)
+        drop_list = []
+        if drops:
+            for part in drops.group(1).split(","):
+                part = clean(part)
+                m = re.match(r"(.+?) \(1 in (\d+)\)", part)
+                if m:
+                    drop_list.append({"item": m.group(1), "chance": int(m.group(2))})
+                elif part and part.lower() != "nothing.":
+                    drop_list.append({"item": part.rstrip("."), "chance": None})
+        entry["drops"] = drop_list
+
+        damage = {}
+        dmg = re.search(r"- \*\*Damage per hit to you:\*\* (.+)", body)
+        if dmg:
+            for piece in dmg.group(1).split("·"):
+                m = re.match(r"\s*armour (\d+): ([\d–-]+)", piece.strip())
+                if m:
+                    damage[m.group(1)] = m.group(2)
+        entry["damage"] = damage
+
+        spawn_line = re.search(r"- \*\*Spawns:\*\* (.+)", body)
+        regions = Counter()
+        if spawn_line:
+            for place in re.findall(r"\(([^)]{3,60})\)", spawn_line.group(1)):
+                if "[" in place or place.startswith("x"):
+                    continue
+                regions[clean(place)] += 1
+        entry["regions"] = [r for r, _ in regions.most_common(4)]
+
+        content = monster_json.get(name, {})
+        entry["level"] = content.get("level")
+        entry["tier"] = content.get("tier")
+        entry["chat"] = content.get("chat", [])
+        entry["art"] = f"monsters/{slug(name)}.png" if os.path.exists(
+            os.path.join(ART, slug(name) + ".png")) else None
+        monsters.append(entry)
+
+    monsters.sort(key=lambda m: (m["level"] or 0, m["name"]))
+    return {"monsters": monsters}
+
+
+def parse_items():
+    text = open(os.path.join(REF, "ITEMS.md"), encoding="utf-8").read()
+    items = json.load(open(os.path.join(GAME, "content", "items.json"), encoding="utf-8"))
+    levels = {name.lower(): v.get("reqLevel") for name, v in items.items()}
+
+    sections = split_sections(text, "## ")
+    out = []
+    for title, body in sections.items():
+        title = clean(title)
+        rows = table_rows(body)
+        if len(rows) < 2:
+            continue
+        header = rows[0]
+        data = [r for r in rows[1:] if len(r) == len(header)]
+        if not data or "Item" not in header[0]:
+            continue
+        if title in ("Weapons and tools", "Armour and accessories"):
+            idx = header.index("Value") if "Value" in header else len(header) - 1
+            header = header[:idx] + ["Level"] + header[idx:]
+            upgraded = []
+            for r in data:
+                raw_name = re.sub(r"^\[|\]\(.*$", "", r[0]).lower()
+                lvl = levels.get(raw_name)
+                raw = r[:idx] + ([str(lvl)] if lvl else ["—"]) + r[idx:]
+                upgraded.append(raw)
+            data = upgraded
+        out.append({
+            "id": slug(title),
+            "title": title,
+            "columns": header,
+            "rows": data,
+        })
+
+    def simple(kind, title, extra=None):
+        names = sorted(n for n, v in items.items() if v.get("kind") == kind)
+        rows = []
+        for n in names:
+            v = items[n]
+            if kind == "consumable":
+                heal = v.get("heal") or {}
+                hp = heal.get("hp")
+                effect = f"+{hp[0]}-{hp[0] + hp[1] - 1} HP" if hp else "—"
+                rows.append([n, effect, str(v.get("value") or 0)])
+            else:
+                rows.append([n, "Yes" if v.get("stackable") else "No", str(v.get("value") or 0)])
+        if rows:
+            out.append({
+                "id": slug(title),
+                "title": title,
+                "columns": ["Item", "Effect" if kind == "consumable" else "Stacks", "Value"],
+                "rows": rows,
+            })
+
+    # spell books: Holy Shield and friends are items that teach a spell
+    books = []
+    for n in sorted(n for n, v in items.items() if v.get("kind") == "misc"):
+        if not n.endswith("Book") and not n.endswith("Spell Book"):
+            continue
+        spell = re.sub(r"\s*(Spell\s+)?Book$", "", n).strip()
+        books.append([n, spell, str(items[n].get("value") or 0)])
+    if books:
+        out.append({
+            "id": "spell-books",
+            "title": "Spell books",
+            "columns": ["Item", "Teaches", "Value"],
+            "rows": books,
+        })
+
+    simple("consumable", "Food and potions")
+    simple("material", "Materials and ingredients")
+    simple("key", "Keys")
+    simple("ammo", "Ammunition")
+    simple("tool", "Tools")
+    return {"sections": out}
+
+
+REGION_ART = {
+    "star": "regions/star.png",
+    "palm": "regions/palm.png",
+    "plantsville": "regions/plantsville.png",
+    "guarania": "regions/guarania.png",
+}
+
+REGION_COPY = {
+    "star": ("Starting Vale", "Where every new shaman wakes. Star town holds the chapel, bank, farm, fishing docks and the first shops, and the forest and Westmarch Road outside it are the tutorial hunting grounds."),
+    "plantsville": ("Farming Country", "Thatch, orchards and lumber yards. Plantsville is the farming and carpentry heart of the world, with soil to till, trees to fell and a prison nobody talks about."),
+    "guarania": ("The Old Kingdom", "Guarania's mall, bridge and outskirts are the busiest crossroads in the game — a walled town of merchants, an alchemist, a blacksmith and the road to the Royal Castle."),
+    "palm": ("Palm City", "White sand, docks and a merchant quarter. Palm is where the boats come in, the trading is sharpest and the monsters are a step above the mainland."),
+    "trade": ("Trade Road", "The long haul between towns: caravans, bandits and the roadside camps that grew up around them."),
+    "river": ("The River Strait", "Water, reeds and the ferry crossings. Boats and battleships launch here, and fishing is the local trade."),
+    "city": ("The City", "Cobbled streets, lamps and five kinds of trouble after dark. The city's alleys hide more than the guards admit."),
+    "emberfall": ("Emberfall", "Ash, obsidian and things that were dragons. Emberfall is the endgame region — the Emberfall Dragon and its brood guard the best gear in the game."),
+    "sewers": ("The Sewers", "Brick tunnels under the towns, thick with rats, slimes and worse. Benolio the healer keeps a post down here for a reason."),
+    "paradise": ("Paradise", "An island of palms and warm water reached by boat. Quiet, pretty, and full of creatures that would like to keep it that way."),
+    "armory": ("The Armory", "Racks, anvils and the smell of oil. The armory quarter is where smiths repair damaged gear and fighters compare blades."),
+}
+
+
+def parse_world():
+    text = open(os.path.join(REF, "WORLD-ATLAS.md"), encoding="utf-8").read()
+    regions_block = text.split("## Regions")[1].split("### ")[0]
+    rows = table_rows(regions_block)
+    header = [c.lower() for c in rows[0]]
+    regions = []
+    generated = {}
+    for row in rows[1:]:
+        d = dict(zip(header, row))
+        name = re.sub(r"^\[|\]\(.*$", "", d["region"])
+        name = clean(name)
+        key = slug(name.split(" (")[0])
+        if "generated" in name.lower():
+            g = generated.setdefault(key, {"screens": 0, "monsters": 0, "npcs": 0})
+            g["screens"] += int(d.get("screens", 0) or 0)
+            g["monsters"] += int(d.get("monsters", 0) or 0)
+            g["npcs"] += int(d.get("npcs", 0) or 0)
+            continue
+        if key not in REGION_COPY:
+            continue
+        art = REGION_ART.get(key)
+        title, copy = REGION_COPY.get(key, (name, ""))
+        regions.append({
+            "name": name,
+            "slug": key,
+            "title": title,
+            "copy": copy,
+            "screens": int(d.get("screens", 0)),
+            "onFoot": int(d.get("on foot", 0)),
+            "monsters": int(d.get("monsters", 0)),
+            "npcs": int(d.get("npcs", 0)),
+            "art": art if art and os.path.exists(os.path.join(ROOT, "assets", "img", art)) else None,
+        })
+
+    for region in regions:
+        extra = generated.get(region["slug"])
+        if extra:
+            region["screens"] += extra["screens"]
+            region["monsters"] += extra["monsters"]
+            region["npcs"] += extra["npcs"]
+
+    # landmarks per region from the per-screen atlas
+    sections = split_sections(text, "### ")
+    for region in regions:
+        block = ""
+        for head, body in sections.items():
+            if clean(head).lower() == region["name"].lower():
+                block = body
+                break
+        names, npcs = [], []
+        for row in table_rows(block)[1:]:
+            if len(row) < 6:
+                continue
+            screen, label = row[1], row[5]
+            if label and label not in ("–", "-"):
+                npcs.extend([n.strip() for n in label.split(",")])
+            if screen and screen not in ("–", "-") and screen not in names:
+                names.append(screen)
+        seen, landmarks = set(), []
+        for n in names:
+            n = re.sub(r"^\(\s*blank\s*\)\s*", "", n, flags=re.I).strip()
+            if not n or len(n) > 34 or re.match(r"^x[0-9a-z]+$", n.lower()):
+                continue
+            if n.lower() in seen:
+                continue
+            seen.add(n.lower())
+            landmarks.append(n)
+        region["landmarks"] = landmarks[:6]
+        services = set()
+        for n in npcs:
+            n = re.split(r" – | - ", n)[0].strip()
+            n = re.sub(r"^\(\s*blank\s*\)\s*", "", n, flags=re.I).strip()
+            if n and not re.match(r"^x[0-9a-z]+$", n.lower()):
+                services.add(n)
+        region["services"] = sorted(services)[:8]
+
+    # NPC directory
+    npc_text = open(os.path.join(REF, "NPCS.md"), encoding="utf-8").read()
+    npc_sections = split_sections(npc_text.split("## NPCs", 1)[1], "### ")
+    npc_block = npc_text.split("## Summary")[1].split("## NPCs")[0]
+    rows = table_rows(npc_block)
+    header = [c.lower() for c in rows[0]]
+    npcs = []
+    for row in rows[1:]:
+        d = dict(zip(header, row))
+        name = re.sub(r"^\[|\]\(.*$", "", d["npc"])
+        name = clean(name)
+        where = clean(d.get("where", ""))
+        places = []
+        for place in re.findall(r"\(([^)]{2,50})\)", where):
+            place = clean(place)
+            # skip screen codes and stray dialogue lines caught in parentheses
+            if place.startswith("x") or re.search(r"[!?]", place):
+                continue
+            if not re.search(r"[A-Za-z]", place) or place.lower().startswith("not placed"):
+                continue
+            if place not in places:
+                places.append(place)
+        art_path = os.path.join(ROOT, "assets", "img", "npc", slug(name) + ".png")
+
+        # per-NPC section: current quest, spoken line, shop stock
+        body = npc_sections.get(name, "")
+        quest = None
+        m = re.search(r"\*\*Current quest:\*\*\s*(.+)", body)
+        if m:
+            quest = clean(strip_md(m.group(1)))
+        talk = None
+        for line in body.splitlines():
+            line = line.strip()
+            if line.startswith("- _") and line.endswith("_") and len(line) > 44:
+                text = strip_md(line[3:-1]).strip()
+                if text.lower().startswith(("name:", "name :")):
+                    continue
+                if talk is None or len(text) > len(talk):
+                    talk = text
+        sells, buys = [], []
+        for tbl in re.findall(r"(?:^\|.*\n)+", body, re.M):
+            rows_t = table_rows(tbl)
+            if len(rows_t) < 2:
+                continue
+            head = [c.lower() for c in rows_t[0]]
+            if head[0].startswith("sells") and len(head) > 1:
+                sells = [[r[0], r[1]] for r in rows_t[1:] if len(r) > 1][:14]
+            elif head[0].startswith("buys") and len(head) > 1:
+                buys = [[r[0], r[1]] for r in rows_t[1:] if len(r) > 1][:14]
+
+        npcs.append({
+            "name": name,
+            "slug": slug(name),
+            "role": clean(d.get("role", "")),
+            "places": places[:3],
+            "where": where,
+            "quest": quest,
+            "talk": talk,
+            "sells": sells,
+            "buys": buys,
+            "art": f"npc/{slug(name)}.png" if os.path.exists(art_path) else None,
+        })
+    return {"regions": regions, "npcs": npcs}
+
+
+def main():
+    os.makedirs(DATA, exist_ok=True)
+    bestiary = parse_monsters()
+    items = parse_items()
+    world = parse_world()
+    json.dump(bestiary, open(os.path.join(DATA, "bestiary.json"), "w", encoding="utf-8"), indent=1)
+    json.dump(items, open(os.path.join(DATA, "items.json"), "w", encoding="utf-8"), indent=1)
+    json.dump(world, open(os.path.join(DATA, "world.json"), "w", encoding="utf-8"), indent=1)
+    print("monsters:", len(bestiary["monsters"]), "with art:", sum(1 for m in bestiary["monsters"] if m["art"]))
+    print("item sections:", [(s["title"], len(s["rows"])) for s in items["sections"]])
+    print("left out of bestiary:", ", ".join(NOT_MONSTERS))
+    print("regions:", len(world["regions"]), "npcs:", len(world["npcs"]),
+          "with art:", sum(1 for n in world["npcs"] if n["art"]))
+
+
+if __name__ == "__main__":
+    main()

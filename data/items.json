@@ -1,0 +1,2777 @@
+{
+ "sections": [
+  {
+   "id": "weapons-and-tools",
+   "title": "Weapons and tools",
+   "columns": [
+    "Item",
+    "Slot",
+    "Damage",
+    "Defense",
+    "Needs STR",
+    "Skill",
+    "Level",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Axe",
+     "weapon",
+     "5\u20136",
+     "\u2013",
+     "\u2013",
+     "Axe Fighting",
+     "3",
+     "100"
+    ],
+    [
+     "Blacksmith Hammer",
+     "weapon",
+     "1\u20133",
+     "\u2013",
+     "\u2013",
+     "Hammer Wielding",
+     "1",
+     "50"
+    ],
+    [
+     "Blacksmithing Hammer",
+     "weapon",
+     "1\u20132",
+     "\u2013",
+     "\u2013",
+     "Hammer Wielding",
+     "1",
+     "1"
+    ],
+    [
+     "Bo",
+     "weapon",
+     "6\u201313",
+     "\u2013",
+     "\u2013",
+     "Martial Arts",
+     "12",
+     "1"
+    ],
+    [
+     "Broad Sword",
+     "weapon",
+     "10\u201315",
+     "\u2013",
+     "13",
+     "Swordsmanship",
+     "20",
+     "1500"
+    ],
+    [
+     "Cherry Staff",
+     "weapon",
+     "9\u201313",
+     "\u2013",
+     "\u2013",
+     "Staff Fighting",
+     "15",
+     "1"
+    ],
+    [
+     "Crossbow",
+     "weapon",
+     "1\u20132",
+     "\u2013",
+     "\u2013",
+     "Archery",
+     "1",
+     "1"
+    ],
+    [
+     "Dagger",
+     "weapon",
+     "5\u20136",
+     "\u2013",
+     "\u2013",
+     "Fencing",
+     "4",
+     "25"
+    ],
+    [
+     "Damaged Sword",
+     "weapon",
+     "1\u20133",
+     "\u2013",
+     "\u2013",
+     "Swordsmanship",
+     "1",
+     "1"
+    ],
+    [
+     "Dark Scimitar",
+     "weapon",
+     "101\u2013146",
+     "\u2013",
+     "46",
+     "Martial Arts",
+     "160",
+     "1"
+    ],
+    [
+     "Dark Sword",
+     "weapon",
+     "15\u201322",
+     "\u2013",
+     "\u2013",
+     "Swordsmanship",
+     "35",
+     "4500"
+    ],
+    [
+     "Dragon Sword",
+     "weapon",
+     "71\u2013102",
+     "\u2013",
+     "45",
+     "Swordsmanship",
+     "110",
+     "1"
+    ],
+    [
+     "Emberfall Greatsword",
+     "weapon",
+     "91\u2013130",
+     "\u2013",
+     "44",
+     "Swordsmanship",
+     "140",
+     "60000"
+    ],
+    [
+     "Fire Hammer",
+     "weapon",
+     "1\u20132",
+     "\u2013",
+     "\u2013",
+     "Hammer Wielding",
+     "1",
+     "1"
+    ],
+    [
+     "Fire Staff",
+     "weapon",
+     "11\u201316",
+     "\u2013",
+     "\u2013",
+     "Staff Fighting",
+     "20",
+     "1"
+    ],
+    [
+     "Fire Sword",
+     "weapon",
+     "14\u201321",
+     "\u2013",
+     "18",
+     "Swordsmanship",
+     "35",
+     "1"
+    ],
+    [
+     "Fishing Pole",
+     "weapon",
+     "1\u20133",
+     "\u2013",
+     "\u2013",
+     "Swordsmanship",
+     "1",
+     "50"
+    ],
+    [
+     "Gold Axe",
+     "weapon",
+     "13\u201319",
+     "\u2013",
+     "18",
+     "Axe Fighting",
+     "30",
+     "1"
+    ],
+    [
+     "Gold Crossbow",
+     "weapon",
+     "89\u2013130",
+     "\u2013",
+     "44",
+     "Archery",
+     "150",
+     "1"
+    ],
+    [
+     "Gold Staff",
+     "weapon",
+     "11\u201316",
+     "\u2013",
+     "\u2013",
+     "Staff Fighting",
+     "25",
+     "1"
+    ],
+    [
+     "Gold Sword",
+     "weapon",
+     "24\u201335",
+     "\u2013",
+     "26",
+     "Swordsmanship",
+     "55",
+     "1"
+    ],
+    [
+     "Green Laser Sword",
+     "weapon",
+     "51\u201376",
+     "\u2013",
+     "40",
+     "Swordsmanship",
+     "100",
+     "1"
+    ],
+    [
+     "Hammer",
+     "weapon",
+     "1\u20132",
+     "\u2013",
+     "\u2013",
+     "Hammer Wielding",
+     "1",
+     "1"
+    ],
+    [
+     "Hoe",
+     "weapon",
+     "1\u20132",
+     "\u2013",
+     "\u2013",
+     "Swordsmanship",
+     "1",
+     "100"
+    ],
+    [
+     "Ice Hammer",
+     "weapon",
+     "1\u20132",
+     "\u2013",
+     "\u2013",
+     "Hammer Wielding",
+     "1",
+     "1"
+    ],
+    [
+     "Ice Sword",
+     "weapon",
+     "16\u201324",
+     "\u2013",
+     "19",
+     "Swordsmanship",
+     "38",
+     "1"
+    ],
+    [
+     "Katana",
+     "weapon",
+     "4\u20139",
+     "\u2013",
+     "\u2013",
+     "Martial Arts",
+     "10",
+     "1"
+    ],
+    [
+     "Knife",
+     "weapon",
+     "3\u20135",
+     "\u2013",
+     "\u2013",
+     "Fencing",
+     "1",
+     "500"
+    ],
+    [
+     "Knight's Sword",
+     "weapon",
+     "18\u201326",
+     "\u2013",
+     "20",
+     "Swordsmanship",
+     "40",
+     "9999"
+    ],
+    [
+     "Laser Sword",
+     "weapon",
+     "79\u2013116",
+     "\u2013",
+     "44",
+     "Swordsmanship",
+     "140",
+     "1"
+    ],
+    [
+     "Living Lance",
+     "weapon",
+     "41\u201358",
+     "\u2013",
+     "34",
+     "Swordsmanship",
+     "92",
+     "1"
+    ],
+    [
+     "Long Sword",
+     "weapon",
+     "7\u201312",
+     "\u2013",
+     "8",
+     "Swordsmanship",
+     "15",
+     "500"
+    ],
+    [
+     "Lord's Staff",
+     "weapon",
+     "19\u201328",
+     "\u2013",
+     "\u2013",
+     "Staff Fighting",
+     "50",
+     "1"
+    ],
+    [
+     "Mining Hammer",
+     "weapon",
+     "1\u20132",
+     "\u2013",
+     "\u2013",
+     "Hammer Wielding",
+     "1",
+     "50"
+    ],
+    [
+     "Minning hammer",
+     "weapon",
+     "1\u20132",
+     "\u2013",
+     "\u2013",
+     "Hammer Wielding",
+     "1",
+     "33"
+    ],
+    [
+     "Moonsteel Saber",
+     "weapon",
+     "126\u2013175",
+     "\u2013",
+     "48",
+     "Swordsmanship",
+     "180",
+     "70000"
+    ],
+    [
+     "Pharaoh Sword",
+     "weapon",
+     "37\u201354",
+     "\u2013",
+     "32",
+     "Swordsmanship",
+     "85",
+     "1"
+    ],
+    [
+     "Power Sword",
+     "weapon",
+     "44\u201365",
+     "\u2013",
+     "36",
+     "Swordsmanship",
+     "95",
+     "1"
+    ],
+    [
+     "Red Laser Sword",
+     "weapon",
+     "63\u201394",
+     "\u2013",
+     "42",
+     "Swordsmanship",
+     "120",
+     "1"
+    ],
+    [
+     "Right Hand of Cold Fire",
+     "weapon",
+     "47\u201370",
+     "3",
+     "38",
+     "Swordsmanship",
+     "99",
+     "1"
+    ],
+    [
+     "Rune Sword",
+     "weapon",
+     "28\u201341",
+     "\u2013",
+     "28",
+     "Swordsmanship",
+     "65",
+     "1"
+    ],
+    [
+     "Scimitar",
+     "weapon",
+     "9\u201315",
+     "\u2013",
+     "14",
+     "Martial Arts",
+     "22",
+     "1"
+    ],
+    [
+     "Shaman's End",
+     "weapon",
+     "201\u2013270",
+     "\u2013",
+     "56",
+     "Swordsmanship",
+     "250",
+     "87500"
+    ],
+    [
+     "Short Sword",
+     "weapon",
+     "5\u20139",
+     "\u2013",
+     "\u2013",
+     "Swordsmanship",
+     "1",
+     "250"
+    ],
+    [
+     "Shovel",
+     "weapon",
+     "1\u20132",
+     "\u2013",
+     "\u2013",
+     "Swordsmanship",
+     "1",
+     "150"
+    ],
+    [
+     "Silver Crossbow",
+     "weapon",
+     "13\u201316",
+     "\u2013",
+     "\u2013",
+     "Archery",
+     "20",
+     "1"
+    ],
+    [
+     "Spear",
+     "weapon",
+     "5\u20139",
+     "\u2013",
+     "\u2013",
+     "Swordsmanship",
+     "8",
+     "1"
+    ],
+    [
+     "Star Sword",
+     "weapon",
+     "32\u201347",
+     "\u2013",
+     "30",
+     "Swordsmanship",
+     "75",
+     "1"
+    ],
+    [
+     "Steel Bow",
+     "weapon",
+     "9\u201313",
+     "\u2013",
+     "\u2013",
+     "Archery",
+     "26",
+     "1000"
+    ],
+    [
+     "Steel Scimitar",
+     "weapon",
+     "11\u201317",
+     "\u2013",
+     "16",
+     "Martial Arts",
+     "28",
+     "1"
+    ],
+    [
+     "Steel Staff",
+     "weapon",
+     "8\u201312",
+     "\u2013",
+     "\u2013",
+     "Staff Fighting",
+     "12",
+     "300"
+    ],
+    [
+     "Sword of Hope",
+     "weapon",
+     "21\u201330",
+     "\u2013",
+     "24",
+     "Swordsmanship",
+     "50",
+     "1"
+    ],
+    [
+     "Thor's Hammer",
+     "weapon",
+     "129\u2013182",
+     "\u2013",
+     "50",
+     "Hammer Wielding",
+     "190",
+     "1500"
+    ],
+    [
+     "Unholy Lance",
+     "weapon",
+     "115\u2013164",
+     "\u2013",
+     "48",
+     "Swordsmanship",
+     "175",
+     "600"
+    ],
+    [
+     "Verdant Blade",
+     "weapon",
+     "61\u201390",
+     "\u2013",
+     "40",
+     "Swordsmanship",
+     "100",
+     "50000"
+    ],
+    [
+     "War Hammer",
+     "weapon",
+     "12\u201317",
+     "\u2013",
+     "15",
+     "Hammer Wielding",
+     "25",
+     "1"
+    ],
+    [
+     "Watering Bucket",
+     "weapon",
+     "1\u20132",
+     "\u2013",
+     "\u2013",
+     "Swordsmanship",
+     "1",
+     "25"
+    ],
+    [
+     "Wooden Bow",
+     "weapon",
+     "5\u20137",
+     "\u2013",
+     "\u2013",
+     "Archery",
+     "12",
+     "2000"
+    ],
+    [
+     "Wooden Crossbow",
+     "weapon",
+     "6\u20138",
+     "\u2013",
+     "\u2013",
+     "Archery",
+     "14",
+     "300"
+    ],
+    [
+     "Wooden Staff",
+     "weapon",
+     "3\u20135",
+     "\u2013",
+     "\u2013",
+     "Staff Fighting",
+     "1",
+     "150"
+    ],
+    [
+     "Worldroot Staff",
+     "weapon",
+     "156\u2013213",
+     "\u2013",
+     "52",
+     "Staff Fighting",
+     "220",
+     "80000"
+    ]
+   ]
+  },
+  {
+   "id": "armour-and-accessories",
+   "title": "Armour and accessories",
+   "columns": [
+    "Item",
+    "Slot",
+    "Damage",
+    "Defense",
+    "Needs STR",
+    "Skill",
+    "Level",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Argon's Plate",
+     "body",
+     "\u2013",
+     "16",
+     "20",
+     "\u2013",
+     "40",
+     "20000"
+    ],
+    [
+     "Argon's Ring",
+     "ring",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Blue Arrows",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "500"
+    ],
+    [
+     "Blue Sand",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "300"
+    ],
+    [
+     "Camera",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1000"
+    ],
+    [
+     "Catfish Sandwich",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "12"
+    ],
+    [
+     "Ceramic Armor",
+     "body",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Chain Armor",
+     "body",
+     "\u2013",
+     "4",
+     "\u2013",
+     "\u2013",
+     "5",
+     "500"
+    ],
+    [
+     "Chain Boots",
+     "feet",
+     "\u2013",
+     "2",
+     "\u2013",
+     "\u2013",
+     "1",
+     "150"
+    ],
+    [
+     "Chain Helm",
+     "head",
+     "\u2013",
+     "2",
+     "\u2013",
+     "\u2013",
+     "5",
+     "350"
+    ],
+    [
+     "CHampions Shield",
+     "shield",
+     "\u2013",
+     "4",
+     "\u2013",
+     "\u2013",
+     "12",
+     "1"
+    ],
+    [
+     "Cherry Shield",
+     "shield",
+     "\u2013",
+     "2",
+     "\u2013",
+     "\u2013",
+     "5",
+     "1"
+    ],
+    [
+     "Chunk of Ice",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Chunk of Iron",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "100"
+    ],
+    [
+     "Chunk of Rune",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "200"
+    ],
+    [
+     "Chunk of Silver",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "175"
+    ],
+    [
+     "Chunk of Star",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "135"
+    ],
+    [
+     "Chunk of Steel",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "55"
+    ],
+    [
+     "Chunk of Zirconium",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "100"
+    ],
+    [
+     "Cow Suit",
+     "body",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Damaged Armor",
+     "body",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "3"
+    ],
+    [
+     "Damaged Helm",
+     "head",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Damaged Shield",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Dark Armor",
+     "body",
+     "\u2013",
+     "9",
+     "12",
+     "\u2013",
+     "20",
+     "1"
+    ],
+    [
+     "Dark Helm",
+     "head",
+     "\u2013",
+     "10",
+     "\u2013",
+     "\u2013",
+     "45",
+     "1"
+    ],
+    [
+     "Dark Mask",
+     "head",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Dark Shield",
+     "shield",
+     "\u2013",
+     "8",
+     "\u2013",
+     "\u2013",
+     "25",
+     "1"
+    ],
+    [
+     "Dark Wings",
+     "ring",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Death Armor",
+     "body",
+     "\u2013",
+     "8",
+     "25",
+     "\u2013",
+     "30",
+     "1"
+    ],
+    [
+     "Death Helm",
+     "head",
+     "\u2013",
+     "6",
+     "\u2013",
+     "\u2013",
+     "25",
+     "1"
+    ],
+    [
+     "Death Shield",
+     "shield",
+     "\u2013",
+     "14",
+     "20",
+     "\u2013",
+     "50",
+     "1"
+    ],
+    [
+     "Demon Armor",
+     "body",
+     "\u2013",
+     "24",
+     "26",
+     "\u2013",
+     "80",
+     "1"
+    ],
+    [
+     "Demon Helm",
+     "head",
+     "\u2013",
+     "\u2013",
+     "25",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Demon Wings",
+     "ring",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Dragon Shield",
+     "shield",
+     "\u2013",
+     "26",
+     "45",
+     "\u2013",
+     "100",
+     "1"
+    ],
+    [
+     "Dragon Wings",
+     "ring",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Dwarven Shield",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "22",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Emberfall Boots",
+     "feet",
+     "\u2013",
+     "18",
+     "20",
+     "\u2013",
+     "140",
+     "60000"
+    ],
+    [
+     "Emberfall Helm",
+     "head",
+     "\u2013",
+     "30",
+     "20",
+     "\u2013",
+     "140",
+     "60000"
+    ],
+    [
+     "Emberfall Plate",
+     "body",
+     "\u2013",
+     "44",
+     "20",
+     "\u2013",
+     "140",
+     "60000"
+    ],
+    [
+     "Emberfall Ring",
+     "ring",
+     "\u2013",
+     "10",
+     "20",
+     "\u2013",
+     "140",
+     "60000"
+    ],
+    [
+     "Emberfall Shield",
+     "shield",
+     "\u2013",
+     "32",
+     "20",
+     "\u2013",
+     "140",
+     "60000"
+    ],
+    [
+     "Fawn Cap",
+     "head",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Fire Armor",
+     "body",
+     "\u2013",
+     "26",
+     "28",
+     "\u2013",
+     "85",
+     "1"
+    ],
+    [
+     "Fire Helm",
+     "head",
+     "\u2013",
+     "6",
+     "\u2013",
+     "\u2013",
+     "25",
+     "1"
+    ],
+    [
+     "Fire Shield",
+     "shield",
+     "\u2013",
+     "12",
+     "\u2013",
+     "\u2013",
+     "40",
+     "1"
+    ],
+    [
+     "Flowers",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "20"
+    ],
+    [
+     "Gauntlets",
+     "ring",
+     "\u2013",
+     "8",
+     "16",
+     "\u2013",
+     "50",
+     "5000"
+    ],
+    [
+     "Gold Armor",
+     "body",
+     "\u2013",
+     "14",
+     "28",
+     "\u2013",
+     "55",
+     "1"
+    ],
+    [
+     "Gold Arrows",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Gold Boots",
+     "feet",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Gold Helm",
+     "head",
+     "\u2013",
+     "18",
+     "28",
+     "\u2013",
+     "85",
+     "1"
+    ],
+    [
+     "Gold Shield",
+     "shield",
+     "\u2013",
+     "10",
+     "16",
+     "\u2013",
+     "30",
+     "1"
+    ],
+    [
+     "Gold Wings",
+     "ring",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Green Arrows",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Green Sand",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "750"
+    ],
+    [
+     "Ice Armor",
+     "body",
+     "\u2013",
+     "28",
+     "30",
+     "\u2013",
+     "90",
+     "1"
+    ],
+    [
+     "Ice Cap",
+     "head",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Ice Helm",
+     "head",
+     "\u2013",
+     "24",
+     "34",
+     "\u2013",
+     "100",
+     "1"
+    ],
+    [
+     "Ice Shield",
+     "shield",
+     "\u2013",
+     "20",
+     "\u2013",
+     "\u2013",
+     "80",
+     "1"
+    ],
+    [
+     "Ice Wings",
+     "ring",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Knight Helm",
+     "head",
+     "\u2013",
+     "4",
+     "\u2013",
+     "\u2013",
+     "12",
+     "1"
+    ],
+    [
+     "Knight Shield",
+     "shield",
+     "\u2013",
+     "3",
+     "10",
+     "\u2013",
+     "15",
+     "17500"
+    ],
+    [
+     "Leather Armor",
+     "body",
+     "\u2013",
+     "2",
+     "\u2013",
+     "\u2013",
+     "1",
+     "250"
+    ],
+    [
+     "Leather Boots",
+     "feet",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "200"
+    ],
+    [
+     "Leather Cap",
+     "head",
+     "\u2013",
+     "1",
+     "\u2013",
+     "\u2013",
+     "1",
+     "200"
+    ],
+    [
+     "Left Hand of Cold Fire",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "20",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Lizard Armor",
+     "body",
+     "\u2013",
+     "14",
+     "18",
+     "\u2013",
+     "35",
+     "1"
+    ],
+    [
+     "Lord's Armor",
+     "body",
+     "\u2013",
+     "18",
+     "26",
+     "\u2013",
+     "75",
+     "1"
+    ],
+    [
+     "Lord's Boots",
+     "feet",
+     "\u2013",
+     "12",
+     "\u2013",
+     "\u2013",
+     "70",
+     "1"
+    ],
+    [
+     "Lord's Helm",
+     "head",
+     "\u2013",
+     "22",
+     "32",
+     "\u2013",
+     "95",
+     "1"
+    ],
+    [
+     "Moonsteel Armor",
+     "body",
+     "\u2013",
+     "52",
+     "20",
+     "\u2013",
+     "180",
+     "70000"
+    ],
+    [
+     "Moonsteel Boots",
+     "feet",
+     "\u2013",
+     "22",
+     "20",
+     "\u2013",
+     "180",
+     "70000"
+    ],
+    [
+     "Moonsteel Helm",
+     "head",
+     "\u2013",
+     "36",
+     "20",
+     "\u2013",
+     "180",
+     "70000"
+    ],
+    [
+     "Moonsteel Ring",
+     "ring",
+     "\u2013",
+     "14",
+     "20",
+     "\u2013",
+     "180",
+     "70000"
+    ],
+    [
+     "Moonsteel Shield",
+     "shield",
+     "\u2013",
+     "36",
+     "20",
+     "\u2013",
+     "180",
+     "70000"
+    ],
+    [
+     "Murder Helm",
+     "head",
+     "\u2013",
+     "4",
+     "\u2013",
+     "\u2013",
+     "12",
+     "1"
+    ],
+    [
+     "Necromancer's Robe",
+     "body",
+     "\u2013",
+     "2",
+     "\u2013",
+     "\u2013",
+     "10",
+     "1"
+    ],
+    [
+     "Ninja Gloves",
+     "ring",
+     "\u2013",
+     "1",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Ninja Outfit",
+     "body",
+     "\u2013",
+     "5",
+     "\u2013",
+     "\u2013",
+     "5",
+     "1"
+    ],
+    [
+     "Panda Mask",
+     "head",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Pharaoh Helm",
+     "head",
+     "\u2013",
+     "6",
+     "22",
+     "\u2013",
+     "25",
+     "1"
+    ],
+    [
+     "Pharaoh Shield",
+     "shield",
+     "\u2013",
+     "16",
+     "22",
+     "\u2013",
+     "60",
+     "1"
+    ],
+    [
+     "Plate Armor",
+     "body",
+     "\u2013",
+     "7",
+     "10",
+     "\u2013",
+     "10",
+     "1"
+    ],
+    [
+     "Plate Boots",
+     "feet",
+     "\u2013",
+     "4",
+     "\u2013",
+     "\u2013",
+     "20",
+     "600"
+    ],
+    [
+     "Plate Helm",
+     "head",
+     "\u2013",
+     "3",
+     "\u2013",
+     "\u2013",
+     "10",
+     "600"
+    ],
+    [
+     "Purple Arrows",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Purple Sand",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "65"
+    ],
+    [
+     "Red Arrows",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "500"
+    ],
+    [
+     "Red Sand",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "300"
+    ],
+    [
+     "Ring of Quickness",
+     "ring",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1000"
+    ],
+    [
+     "Robe of Invisibility",
+     "body",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Roses",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "50"
+    ],
+    [
+     "Royal Ninja Uniform",
+     "body",
+     "\u2013",
+     "10",
+     "\u2013",
+     "\u2013",
+     "25",
+     "2000"
+    ],
+    [
+     "Royal Uniform",
+     "body",
+     "\u2013",
+     "5",
+     "\u2013",
+     "\u2013",
+     "12",
+     "1"
+    ],
+    [
+     "Ruby Ring",
+     "ring",
+     "\u2013",
+     "6",
+     "\u2013",
+     "\u2013",
+     "35",
+     "1"
+    ],
+    [
+     "Rune Armor",
+     "body",
+     "\u2013",
+     "20",
+     "22",
+     "\u2013",
+     "65",
+     "1"
+    ],
+    [
+     "Rune Helm",
+     "head",
+     "\u2013",
+     "12",
+     "\u2013",
+     "\u2013",
+     "55",
+     "1"
+    ],
+    [
+     "Rune Shield",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Saw",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "100"
+    ],
+    [
+     "Scout's Armor",
+     "body",
+     "\u2013",
+     "20",
+     "15",
+     "\u2013",
+     "50",
+     "1"
+    ],
+    [
+     "Shaman's Aegis",
+     "shield",
+     "\u2013",
+     "44",
+     "20",
+     "\u2013",
+     "250",
+     "87500"
+    ],
+    [
+     "Shaman's Crown",
+     "head",
+     "\u2013",
+     "44",
+     "20",
+     "\u2013",
+     "250",
+     "87500"
+    ],
+    [
+     "Shaman's Mantle",
+     "body",
+     "\u2013",
+     "62",
+     "20",
+     "\u2013",
+     "250",
+     "87500"
+    ],
+    [
+     "Shaman's Seal",
+     "ring",
+     "\u2013",
+     "22",
+     "20",
+     "\u2013",
+     "250",
+     "87500"
+    ],
+    [
+     "Shaman's Steps",
+     "feet",
+     "\u2013",
+     "30",
+     "20",
+     "\u2013",
+     "250",
+     "87500"
+    ],
+    [
+     "Shamanic Shield",
+     "shield",
+     "\u2013",
+     "2",
+     "\u2013",
+     "\u2013",
+     "10",
+     "3000"
+    ],
+    [
+     "Silver Armor",
+     "body",
+     "\u2013",
+     "16",
+     "29",
+     "\u2013",
+     "35",
+     "1"
+    ],
+    [
+     "Silver Boots",
+     "feet",
+     "\u2013",
+     "8",
+     "\u2013",
+     "\u2013",
+     "45",
+     "1"
+    ],
+    [
+     "Silver Helm",
+     "head",
+     "\u2013",
+     "8",
+     "\u2013",
+     "\u2013",
+     "40",
+     "1"
+    ],
+    [
+     "Small Shield",
+     "shield",
+     "\u2013",
+     "1",
+     "\u2013",
+     "\u2013",
+     "1",
+     "300"
+    ],
+    [
+     "Star Armor",
+     "body",
+     "\u2013",
+     "22",
+     "24",
+     "\u2013",
+     "75",
+     "1"
+    ],
+    [
+     "Star Helm",
+     "head",
+     "\u2013",
+     "15",
+     "24",
+     "\u2013",
+     "70",
+     "1"
+    ],
+    [
+     "Steel Shield",
+     "shield",
+     "\u2013",
+     "2",
+     "\u2013",
+     "\u2013",
+     "5",
+     "750"
+    ],
+    [
+     "Titanium Armor",
+     "body",
+     "\u2013",
+     "12",
+     "16",
+     "\u2013",
+     "30",
+     "1"
+    ],
+    [
+     "Tuxedo",
+     "body",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Verdant Boots",
+     "feet",
+     "\u2013",
+     "12",
+     "20",
+     "\u2013",
+     "100",
+     "50000"
+    ],
+    [
+     "Verdant Helm",
+     "head",
+     "\u2013",
+     "24",
+     "20",
+     "\u2013",
+     "100",
+     "50000"
+    ],
+    [
+     "Verdant Mail",
+     "body",
+     "\u2013",
+     "34",
+     "20",
+     "\u2013",
+     "100",
+     "50000"
+    ],
+    [
+     "Verdant Ring",
+     "ring",
+     "\u2013",
+     "6",
+     "20",
+     "\u2013",
+     "100",
+     "50000"
+    ],
+    [
+     "Verdant Shield",
+     "shield",
+     "\u2013",
+     "26",
+     "20",
+     "\u2013",
+     "100",
+     "50000"
+    ],
+    [
+     "War Helm",
+     "head",
+     "\u2013",
+     "6",
+     "18",
+     "\u2013",
+     "25",
+     "15000"
+    ],
+    [
+     "White Arrows",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "White Robe",
+     "body",
+     "\u2013",
+     "3",
+     "\u2013",
+     "\u2013",
+     "8",
+     "400"
+    ],
+    [
+     "White Sand",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "75"
+    ],
+    [
+     "White Tiara",
+     "head",
+     "\u2013",
+     "1",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Wizard's Robe",
+     "body",
+     "\u2013",
+     "1",
+     "\u2013",
+     "\u2013",
+     "1",
+     "1"
+    ],
+    [
+     "Worldroot Boots",
+     "feet",
+     "\u2013",
+     "26",
+     "20",
+     "\u2013",
+     "220",
+     "80000"
+    ],
+    [
+     "Worldroot Crown",
+     "head",
+     "\u2013",
+     "40",
+     "20",
+     "\u2013",
+     "220",
+     "80000"
+    ],
+    [
+     "Worldroot Ring",
+     "ring",
+     "\u2013",
+     "18",
+     "20",
+     "\u2013",
+     "220",
+     "80000"
+    ],
+    [
+     "Worldroot Robe",
+     "body",
+     "\u2013",
+     "58",
+     "20",
+     "\u2013",
+     "220",
+     "80000"
+    ],
+    [
+     "Worldroot Shield",
+     "shield",
+     "\u2013",
+     "40",
+     "20",
+     "\u2013",
+     "220",
+     "80000"
+    ],
+    [
+     "Yellow Arrows",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "150"
+    ],
+    [
+     "Yellow Sand",
+     "shield",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "\u2013",
+     "1",
+     "65"
+    ]
+   ]
+  },
+  {
+   "id": "spell-books",
+   "title": "Spell books",
+   "columns": [
+    "Item",
+    "Teaches",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Bolt Book",
+     "Bolt",
+     "1"
+    ],
+    [
+     "Create Food Book",
+     "Create Food",
+     "500"
+    ],
+    [
+     "Crush Book",
+     "Crush",
+     "1"
+    ],
+    [
+     "Dispel Illusions Book",
+     "Dispel Illusions",
+     "1"
+    ],
+    [
+     "Fireball Book",
+     "Fireball",
+     "700"
+    ],
+    [
+     "Firebolt Book",
+     "Firebolt",
+     "5000"
+    ],
+    [
+     "Firesword Book",
+     "Firesword",
+     "1"
+    ],
+    [
+     "Hold Book",
+     "Hold",
+     "1"
+    ],
+    [
+     "Holy Shield Book",
+     "Holy Shield",
+     "1"
+    ],
+    [
+     "Inxition Book",
+     "Inxition",
+     "600"
+    ],
+    [
+     "Major Heal Book",
+     "Major Heal",
+     "1"
+    ],
+    [
+     "Meteor Book",
+     "Meteor",
+     "1"
+    ],
+    [
+     "Minor Heal Book",
+     "Minor Heal",
+     "250"
+    ],
+    [
+     "Morph Book",
+     "Morph",
+     "4000"
+    ],
+    [
+     "Recall Book",
+     "Recall",
+     "1"
+    ],
+    [
+     "Slash Book",
+     "Slash",
+     "1"
+    ],
+    [
+     "Spirit Shield Spell Book",
+     "Spirit Shield",
+     "1"
+    ],
+    [
+     "Splash Book",
+     "Splash",
+     "33"
+    ],
+    [
+     "Stone Skin Book",
+     "Stone Skin",
+     "1"
+    ],
+    [
+     "Summon Creature Book",
+     "Summon Creature",
+     "1"
+    ],
+    [
+     "Web Book",
+     "Web",
+     "5000"
+    ],
+    [
+     "Whirlwind Book",
+     "Whirlwind",
+     "33"
+    ],
+    [
+     "Wind Wave Book",
+     "Wind Wave",
+     "166"
+    ]
+   ]
+  },
+  {
+   "id": "food-and-potions",
+   "title": "Food and potions",
+   "columns": [
+    "Item",
+    "Effect",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Ale",
+     "+1-3 HP",
+     "50"
+    ],
+    [
+     "Apple",
+     "+1-3 HP",
+     "5"
+    ],
+    [
+     "Bass Fillets",
+     "+6-10 HP",
+     "5"
+    ],
+    [
+     "Blue Potion",
+     "+14-21 HP",
+     "22"
+    ],
+    [
+     "Bubble Gum",
+     "+1-4 HP",
+     "1"
+    ],
+    [
+     "Candy Apple",
+     "+1-4 HP",
+     "1"
+    ],
+    [
+     "Caramel Cod",
+     "+1-4 HP",
+     "1"
+    ],
+    [
+     "Catfish",
+     "+3-5 HP",
+     "1"
+    ],
+    [
+     "Catfish Sandwich",
+     "+4-7 HP",
+     "12"
+    ],
+    [
+     "Cooked Pig",
+     "+20-27 HP",
+     "1"
+    ],
+    [
+     "Corn",
+     "+4-6 HP",
+     "3"
+    ],
+    [
+     "Cyclops Burger",
+     "+12-18 HP",
+     "30"
+    ],
+    [
+     "Cyclops Meat",
+     "+3-5 HP",
+     "1"
+    ],
+    [
+     "Fish",
+     "+5-8 HP",
+     "1"
+    ],
+    [
+     "Fish Sticks",
+     "+6-10 HP",
+     "5"
+    ],
+    [
+     "Fried Snapper",
+     "+3-8 HP",
+     "10"
+    ],
+    [
+     "Green Potion",
+     "+19-23 HP",
+     "32"
+    ],
+    [
+     "Lollypop",
+     "+1-4 HP",
+     "1"
+    ],
+    [
+     "Nectar",
+     "\u2014",
+     "14"
+    ],
+    [
+     "Orc Burger",
+     "+9-14 HP",
+     "20"
+    ],
+    [
+     "Orc Meat",
+     "+3-5 HP",
+     "1"
+    ],
+    [
+     "Orc Pot Pie",
+     "+9-13 HP",
+     "30"
+    ],
+    [
+     "Pie",
+     "+5-9 HP",
+     "5"
+    ],
+    [
+     "Pumpkin",
+     "+6-9 HP",
+     "1"
+    ],
+    [
+     "Purple Potion",
+     "+19-26 HP",
+     "32"
+    ],
+    [
+     "Raw Fish",
+     "+1-2 HP",
+     "5"
+    ],
+    [
+     "Red Potion",
+     "\u2014",
+     "22"
+    ],
+    [
+     "Red Snapper",
+     "+2-6 HP",
+     "1"
+    ],
+    [
+     "Smallmouth Bass",
+     "+1-2 HP",
+     "5"
+    ],
+    [
+     "Squid",
+     "+5-7 HP",
+     "10"
+    ],
+    [
+     "Squid Platter",
+     "+8-12 HP",
+     "15"
+    ],
+    [
+     "Swordfish",
+     "+4-6 HP",
+     "1"
+    ],
+    [
+     "Swordfish Steak",
+     "+7-10 HP",
+     "14"
+    ],
+    [
+     "Trout",
+     "+2-4 HP",
+     "1"
+    ],
+    [
+     "Trout Fillet",
+     "+3-5 HP",
+     "7"
+    ],
+    [
+     "Watermelon",
+     "+6-9 HP",
+     "6"
+    ],
+    [
+     "White Potion",
+     "+30-37 HP",
+     "35"
+    ],
+    [
+     "Yellow Potion",
+     "\u2014",
+     "28"
+    ],
+    [
+     "Yeti Burger",
+     "+17-24 HP",
+     "1"
+    ],
+    [
+     "Yeti Meat",
+     "+3-5 HP",
+     "1"
+    ]
+   ]
+  },
+  {
+   "id": "materials-and-ingredients",
+   "title": "Materials and ingredients",
+   "columns": [
+    "Item",
+    "Stacks",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Blue Crystals",
+     "Yes",
+     "4"
+    ],
+    [
+     "Cherry Logs",
+     "Yes",
+     "12"
+    ],
+    [
+     "Chunk of Fire",
+     "No",
+     "100"
+    ],
+    [
+     "Damaged Armor, Argon's",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Armor, Ceramic",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Armor, Dark",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Armor, Fire",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Armor, Gold",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Armor, Ice",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Armor, Lord's",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Armor, Rune",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Armor, Scout's",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Armor, Silver",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Armor, Star",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Armor, Titanium",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Hammer, Thor's",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Hammer, War",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Helm, Chain",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Helm, Dark",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Helm, Death",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Helm, Demon",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Helm, Fire",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Helm, Ice",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Helm, Knight",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Helm, Murder",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Helm, Pharaoh",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Helm, Rune",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Helm, Silver",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Helm, Star",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Helm, War",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Shield, Dark",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Shield, Death",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Shield, Dwarven",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Shield, Fire",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Shield, Ice",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Shield, Knight",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Shield, Pharaoh",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Shield, Small",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Shield, Steel",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Sword, Fire",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Sword, Ice",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Sword, Knight",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Sword, Long",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Sword, Pharaoh",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Sword, Rune",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Sword, Short",
+     "No",
+     "1"
+    ],
+    [
+     "Damaged Sword, Star",
+     "No",
+     "1"
+    ],
+    [
+     "Flower Seeds",
+     "Yes",
+     "25"
+    ],
+    [
+     "Green Crystals",
+     "Yes",
+     "9"
+    ],
+    [
+     "Herb Seeds",
+     "Yes",
+     "1"
+    ],
+    [
+     "Largemouth Bass",
+     "Yes",
+     "5"
+    ],
+    [
+     "Logs",
+     "Yes",
+     "6"
+    ],
+    [
+     "Premium Seeds",
+     "Yes",
+     "16"
+    ],
+    [
+     "Pumpkin Seeds",
+     "Yes",
+     "1"
+    ],
+    [
+     "Purple Crystals",
+     "Yes",
+     "11"
+    ],
+    [
+     "Raw Meat",
+     "Yes",
+     "1"
+    ],
+    [
+     "Red Crystals",
+     "Yes",
+     "7"
+    ],
+    [
+     "Rose Seeds",
+     "Yes",
+     "43"
+    ],
+    [
+     "Spirit Seeds",
+     "Yes",
+     "26"
+    ],
+    [
+     "White Crystals",
+     "Yes",
+     "13"
+    ],
+    [
+     "Yellow Crystals",
+     "Yes",
+     "10"
+    ]
+   ]
+  },
+  {
+   "id": "keys",
+   "title": "Keys",
+   "columns": [
+    "Item",
+    "Stacks",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Emerald Key",
+     "No",
+     "1"
+    ],
+    [
+     "Fire Key",
+     "No",
+     "1"
+    ],
+    [
+     "Gold Key",
+     "No",
+     "1"
+    ],
+    [
+     "Guild Key",
+     "No",
+     "250"
+    ],
+    [
+     "House Key",
+     "No",
+     "150"
+    ],
+    [
+     "Steel Key",
+     "No",
+     "1"
+    ],
+    [
+     "Wooden Key",
+     "No",
+     "1666"
+    ]
+   ]
+  },
+  {
+   "id": "ammunition",
+   "title": "Ammunition",
+   "columns": [
+    "Item",
+    "Stacks",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Blue Arrows",
+     "Yes",
+     "500"
+    ],
+    [
+     "Gold Arrows",
+     "Yes",
+     "1"
+    ],
+    [
+     "Green Arrows",
+     "Yes",
+     "1"
+    ],
+    [
+     "Purple Arrows",
+     "Yes",
+     "1"
+    ],
+    [
+     "Red Arrows",
+     "Yes",
+     "500"
+    ],
+    [
+     "White Arrows",
+     "Yes",
+     "1"
+    ],
+    [
+     "Yellow Arrows",
+     "Yes",
+     "150"
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "Tools",
+   "columns": [
+    "Item",
+    "Stacks",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Airship Deed",
+     "No",
+     "5000"
+    ],
+    [
+     "Blacksmithing Hammer",
+     "No",
+     "1"
+    ],
+    [
+     "Crossbow",
+     "No",
+     "1"
+    ],
+    [
+     "Hoe",
+     "No",
+     "100"
+    ],
+    [
+     "Minning hammer",
+     "No",
+     "33"
+    ],
+    [
+     "Shovel",
+     "No",
+     "150"
+    ],
+    [
+     "Watering Bucket",
+     "No",
+     "25"
+    ]
+   ]
+  }
+ ]
+}

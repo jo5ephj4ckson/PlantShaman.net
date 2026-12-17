@@ -1,0 +1,2408 @@
+{
+ "regions": [
+  {
+   "name": "Armory",
+   "slug": "armory",
+   "title": "The Armory",
+   "copy": "Racks, anvils and the smell of oil. The armory quarter is where smiths repair damaged gear and fighters compare blades.",
+   "screens": 7,
+   "onFoot": 6,
+   "monsters": 2,
+   "npcs": 1,
+   "art": null,
+   "landmarks": [
+    "Armory and Weaponry",
+    "Armory",
+    "Weaponry"
+   ],
+   "services": [
+    "Alchemy Lab",
+    "Anvil",
+    "Cauldron",
+    "Ratmas",
+    "Vault"
+   ]
+  },
+  {
+   "name": "City",
+   "slug": "city",
+   "title": "The City",
+   "copy": "Cobbled streets, lamps and five kinds of trouble after dark. The city's alleys hide more than the guards admit.",
+   "screens": 30,
+   "onFoot": 30,
+   "monsters": 5,
+   "npcs": 0,
+   "art": null,
+   "landmarks": [
+    "City",
+    "City Bank",
+    "City Mines",
+    "Housing",
+    "Mines",
+    "House"
+   ],
+   "services": [
+    "Alchemy Lab",
+    "Assassin Statue",
+    "Cauldron",
+    "High Score Statue",
+    "Message Boards",
+    "Stove",
+    "Universal Mail",
+    "Vault"
+   ]
+  },
+  {
+   "name": "Emberfall",
+   "slug": "emberfall",
+   "title": "Emberfall",
+   "copy": "Ash, obsidian and things that were dragons. Emberfall is the endgame region \u2014 the Emberfall Dragon and its brood guard the best gear in the game.",
+   "screens": 21,
+   "onFoot": 1,
+   "monsters": 7,
+   "npcs": 0,
+   "art": null,
+   "landmarks": [],
+   "services": []
+  },
+  {
+   "name": "Guarania",
+   "slug": "guarania",
+   "title": "The Old Kingdom",
+   "copy": "Guarania's mall, bridge and outskirts are the busiest crossroads in the game \u2014 a walled town of merchants, an alchemist, a blacksmith and the road to the Royal Castle.",
+   "screens": 93,
+   "onFoot": 89,
+   "monsters": 5,
+   "npcs": 11,
+   "art": "regions/guarania.png",
+   "landmarks": [
+    "Guarania Plains",
+    "PvP Ahead",
+    "Guarania's Mall",
+    "Guarania's Shaman and Alchemy Shop",
+    "Guarania",
+    "Guarania Sewer Entrance"
+   ],
+   "services": [
+    "Akadius",
+    "Akiro",
+    "Alchemy Lab",
+    "Amber",
+    "Anvil",
+    "Auction Board",
+    "Benolio",
+    "Blackjack Table"
+   ]
+  },
+  {
+   "name": "Palm",
+   "slug": "palm",
+   "title": "Palm City",
+   "copy": "White sand, docks and a merchant quarter. Palm is where the boats come in, the trading is sharpest and the monsters are a step above the mainland.",
+   "screens": 64,
+   "onFoot": 60,
+   "monsters": 13,
+   "npcs": 21,
+   "art": "regions/palm.png",
+   "landmarks": [
+    "Palm Bank",
+    "Palm Office and Guild Center",
+    "Palm Tavern and Alchemist",
+    "Palm Chapel",
+    "Palm Farm Supplies",
+    "Palm Prison"
+   ],
+   "services": [
+    "Agavar",
+    "Akadius",
+    "Akiro",
+    "Alchemy Lab",
+    "Amber",
+    "Andero",
+    "Anvil",
+    "Auction Board"
+   ]
+  },
+  {
+   "name": "Paradise",
+   "slug": "paradise",
+   "title": "Paradise",
+   "copy": "An island of palms and warm water reached by boat. Quiet, pretty, and full of creatures that would like to keep it that way.",
+   "screens": 14,
+   "onFoot": 14,
+   "monsters": 4,
+   "npcs": 1,
+   "art": null,
+   "landmarks": [
+    "Paradise"
+   ],
+   "services": [
+    "High Score Statue",
+    "Jenny",
+    "Vault"
+   ]
+  },
+  {
+   "name": "Plantsville",
+   "slug": "plantsville",
+   "title": "Farming Country",
+   "copy": "Thatch, orchards and lumber yards. Plantsville is the farming and carpentry heart of the world, with soil to till, trees to fell and a prison nobody talks about.",
+   "screens": 73,
+   "onFoot": 67,
+   "monsters": 7,
+   "npcs": 15,
+   "art": "regions/plantsville.png",
+   "landmarks": [
+    "Plantsville Outskirts",
+    "Plantsville Arena",
+    "Welcome to Plantsville!",
+    "Plantsville Bank and Savings",
+    "Plantsville Town Square",
+    "Plantsville Weaponary"
+   ],
+   "services": [
+    "Agavar",
+    "Akadius",
+    "Alchemy Lab",
+    "Andero",
+    "Anvil",
+    "Auction Board",
+    "Barnum",
+    "Cril"
+   ]
+  },
+  {
+   "name": "River",
+   "slug": "river",
+   "title": "The River Strait",
+   "copy": "Water, reeds and the ferry crossings. Boats and battleships launch here, and fishing is the local trade.",
+   "screens": 12,
+   "onFoot": 9,
+   "monsters": 3,
+   "npcs": 0,
+   "art": null,
+   "landmarks": [
+    "The River Strait",
+    "The River Straight",
+    "Delta Strait"
+   ],
+   "services": []
+  },
+  {
+   "name": "Sewers",
+   "slug": "sewers",
+   "title": "The Sewers",
+   "copy": "Brick tunnels under the towns, thick with rats, slimes and worse. Benolio the healer keeps a post down here for a reason.",
+   "screens": 16,
+   "onFoot": 15,
+   "monsters": 8,
+   "npcs": 1,
+   "art": null,
+   "landmarks": [
+    "Sewers",
+    "Sewers..",
+    "Sewers...",
+    "It appears nobody is home...Odd."
+   ],
+   "services": [
+    "Benolio",
+    "Cauldron",
+    "Stove"
+   ]
+  },
+  {
+   "name": "Star",
+   "slug": "star",
+   "title": "Starting Vale",
+   "copy": "Where every new shaman wakes. Star town holds the chapel, bank, farm, fishing docks and the first shops, and the forest and Westmarch Road outside it are the tutorial hunting grounds.",
+   "screens": 48,
+   "onFoot": 34,
+   "monsters": 3,
+   "npcs": 17,
+   "art": "regions/star.png",
+   "landmarks": [
+    "Star Fishing Docks",
+    "Star Fishing Shop",
+    "Star Food Store",
+    "Star Prison",
+    "Star Armory & Weaponry",
+    "Town Square"
+   ],
+   "services": [
+    "Acrostia",
+    "Agavar",
+    "Akadius",
+    "Alchemy Lab",
+    "Anvil",
+    "Assassin Statue",
+    "Beldros",
+    "Blackjack Table"
+   ]
+  },
+  {
+   "name": "Trade",
+   "slug": "trade",
+   "title": "Trade Road",
+   "copy": "The long haul between towns: caravans, bandits and the roadside camps that grew up around them.",
+   "screens": 54,
+   "onFoot": 54,
+   "monsters": 5,
+   "npcs": 1,
+   "art": null,
+   "landmarks": [
+    "Trade road",
+    "Secret Hideaway",
+    "Restful Point",
+    "Redsand Docks"
+   ],
+   "services": [
+    "Acrostia",
+    "High Score Statue",
+    "Vault"
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "name": "Acrostia",
+   "slug": "acrostia",
+   "role": "healer (Minor Heal), quest giver",
+   "places": [
+    "The Chapel"
+   ],
+   "where": "x20007y20025, x20021y20025 (The Chapel), x20022y20025, x20063y20000 +6",
+   "quest": "wants Steel Key, rewards Knight Shield.",
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": "npc/acrostia.png"
+  },
+  {
+   "name": "Agavar",
+   "slug": "agavar",
+   "role": "merchant, quest giver",
+   "places": [
+    "Star Farm",
+    "Plantsville Farm",
+    "Palm Farm Supplies"
+   ],
+   "where": "x20001y20027 (Star Farm), x20004y20003 (Plantsville Farm), xh126yh118 (Palm Farm Supplies)",
+   "quest": null,
+   "talk": "I own all of these fields... but I am too old to plough them now. If you'd plough them for me, and plant seeds, all of the produce can be yours, if you take it.",
+   "sells": [
+    [
+     "Hoe",
+     "200"
+    ],
+    [
+     "Watering Bucket",
+     "50"
+    ]
+   ],
+   "buys": [
+    [
+     "Hoe",
+     "100"
+    ],
+    [
+     "Watering Bucket",
+     "25"
+    ]
+   ],
+   "art": "npc/agavar.png"
+  },
+  {
+   "name": "Akadius",
+   "slug": "akadius",
+   "role": "merchant, quest giver",
+   "places": [
+    "Star Fishing Shop"
+   ],
+   "where": "x20051y20024, xguafyguaf, xh126yh121, xnoobfisynoobfis (Star Fishing Shop)",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Fishing Pole",
+     "200"
+    ]
+   ],
+   "buys": [
+    [
+     "Fish Sticks",
+     "5"
+    ],
+    [
+     "Trout Fillet",
+     "7"
+    ],
+    [
+     "Fried Snapper",
+     "10"
+    ],
+    [
+     "Catfish Sandwich",
+     "12"
+    ],
+    [
+     "Swordfish Steak",
+     "14"
+    ],
+    [
+     "Squid Platter",
+     "15"
+    ]
+   ],
+   "art": "npc/akadius.png"
+  },
+  {
+   "name": "Akiro",
+   "slug": "akiro",
+   "role": "merchant, quest giver",
+   "places": [
+    "Guarania Archery Shop"
+   ],
+   "where": "xgua2ygua2 (Guarania Archery Shop), xh124yh121",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Blue Arrows",
+     "2000"
+    ],
+    [
+     "Red Arrows",
+     "2000"
+    ],
+    [
+     "Wooden Bow",
+     "18000"
+    ],
+    [
+     "Wooden CrossBow",
+     "25000"
+    ]
+   ],
+   "buys": [
+    [
+     "Blue Arrows",
+     "500"
+    ],
+    [
+     "Red Arrows",
+     "500"
+    ],
+    [
+     "Wooden Bow",
+     "2000"
+    ],
+    [
+     "Wooden CrossBow",
+     "300"
+    ]
+   ],
+   "art": "npc/akiro.png"
+  },
+  {
+   "name": "Albert",
+   "slug": "albert",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Aldous",
+   "slug": "aldous",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Alex",
+   "slug": "alex",
+   "role": "merchant, quest giver",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Red Arrows",
+     "100"
+    ],
+    [
+     "Yellow Arrows",
+     "300"
+    ],
+    [
+     "Steel Bow",
+     "2000"
+    ],
+    [
+     "Broad Sword",
+     "3000"
+    ],
+    [
+     "Thor's Hammer",
+     "3000"
+    ],
+    [
+     "Dark Sword",
+     "9000"
+    ]
+   ],
+   "buys": [
+    [
+     "Red Arrows",
+     "50"
+    ],
+    [
+     "Yellow Arrows",
+     "150"
+    ],
+    [
+     "Steel Bow",
+     "1000"
+    ],
+    [
+     "Broad Sword",
+     "1500"
+    ],
+    [
+     "Thor's Hammer",
+     "1500"
+    ],
+    [
+     "Dark Sword",
+     "4500"
+    ]
+   ],
+   "art": null
+  },
+  {
+   "name": "Amber",
+   "slug": "amber",
+   "role": "merchant, quest giver",
+   "places": [
+    "Guarania Mall"
+   ],
+   "where": "x20031y20024 (Guarania Mall), x20088y20032, xh124yh118",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Apple",
+     "10"
+    ],
+    [
+     "Ale",
+     "10"
+    ],
+    [
+     "Pie",
+     "10"
+    ]
+   ],
+   "buys": [
+    [
+     "Apple",
+     "5"
+    ],
+    [
+     "Ale",
+     "5"
+    ],
+    [
+     "Pie",
+     "5"
+    ]
+   ],
+   "art": "npc/amber.png"
+  },
+  {
+   "name": "Amy",
+   "slug": "amy",
+   "role": "merchant",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Yellow Crystals",
+     "1"
+    ]
+   ],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Andero",
+   "slug": "andero",
+   "role": "merchant, quest giver",
+   "places": [
+    "Plantsville Art Shop"
+   ],
+   "where": "x20014y20024 (Plantsville Art Shop), xh125yh119",
+   "quest": null,
+   "talk": "Wow you look like a good artist! Here, buy a canvas or a camera and film and let me see your work.",
+   "sells": [
+    [
+     "Canvas",
+     "100"
+    ],
+    [
+     "Camera",
+     "4000"
+    ],
+    [
+     "Film",
+     "50"
+    ]
+   ],
+   "buys": [
+    [
+     "Canvas",
+     "50"
+    ],
+    [
+     "Camera",
+     "1000"
+    ],
+    [
+     "Film",
+     "10"
+    ]
+   ],
+   "art": "npc/andero.png"
+  },
+  {
+   "name": "Angela",
+   "slug": "angela",
+   "role": "Shaman faction leader",
+   "places": [],
+   "where": "x5045y4944, x20109y20024",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": "npc/angela.png"
+  },
+  {
+   "name": "Barnum",
+   "slug": "barnum",
+   "role": "quest giver",
+   "places": [
+    "Plantsville Prison"
+   ],
+   "where": "x20064y20024 (Brrrr its cold in here!), x20065y20024 (Phew! its HOT iloln here!), x20069y20025, x20105y20000 (Plantsville Prison)",
+   "quest": null,
+   "talk": "These guys arent as bad as people make out. If you get to know them you can learn a lot.",
+   "sells": [],
+   "buys": [],
+   "art": "npc/barnum.png"
+  },
+  {
+   "name": "Beldros",
+   "slug": "beldros",
+   "role": "merchant, quest giver",
+   "places": [
+    "Shops are used to buy and sell items."
+   ],
+   "where": "x20040y20031 (Shops are used to buy and sell items.)",
+   "quest": null,
+   "talk": "Nice to meet you traveller, i will teach you to do shopping. To buy items: click on Shopkeeper and click on option BUY  You will see what items have for sale and the prices. Click on item, type the amount you will buy and click on OK once you are sure.",
+   "sells": [
+    [
+     "Fishing pole",
+     "100"
+    ],
+    [
+     "Axe",
+     "100"
+    ],
+    [
+     "Minning hammer",
+     "100"
+    ]
+   ],
+   "buys": [
+    [
+     "Fishing pole",
+     "50"
+    ],
+    [
+     "Axe",
+     "50"
+    ],
+    [
+     "Raw fish",
+     "5"
+    ],
+    [
+     "Logs",
+     "6"
+    ]
+   ],
+   "art": "npc/beldros.png"
+  },
+  {
+   "name": "Benolio",
+   "slug": "benolio",
+   "role": "healer (Major Heal), quest giver",
+   "places": [
+    "Sewers..",
+    "Guarania Bridge",
+    "Healing springs"
+   ],
+   "where": "x20048y20000 (Sewers..), x4945y5002 (Guarania Bridge), x4962y4993 (Healing springs)",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": "npc/benolio.png"
+  },
+  {
+   "name": "Corin",
+   "slug": "corin",
+   "role": "Adventurer's faction leader",
+   "places": [],
+   "where": "x5039y4944",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": "npc/corin.png"
+  },
+  {
+   "name": "Cril",
+   "slug": "cril",
+   "role": "banker, quest giver",
+   "places": [
+    "Plantsville Bank",
+    "Bank"
+   ],
+   "where": "x20004y20031, x20016y20024 (Plantsville Bank), xgbnk1ygbnk1 (Bank), xh122yh118 +1",
+   "quest": null,
+   "talk": "Your gold is safe with me. To withdraw $$$ type /withdraw $$$, to deposit $$$ type /deposit $$$ and to view your balance type /balance",
+   "sells": [],
+   "buys": [],
+   "art": "npc/cril.png"
+  },
+  {
+   "name": "Crushto",
+   "slug": "crushto",
+   "role": "merchant, quest giver",
+   "places": [
+    "Star Farm",
+    "Seedseller",
+    "Palm Farm Supplies"
+   ],
+   "where": "x20001y20027 (Star Farm), x20003y20003 (Seedseller), xh126yh118 (Palm Farm Supplies)",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Seeds",
+     "30"
+    ],
+    [
+     "Premium Seeds",
+     "50"
+    ],
+    [
+     "Spirit Seeds",
+     "80"
+    ],
+    [
+     "Flower Seeds",
+     "75"
+    ],
+    [
+     "Rose Seeds",
+     "130"
+    ]
+   ],
+   "buys": [],
+   "art": "npc/crushto.png"
+  },
+  {
+   "name": "Dantan",
+   "slug": "dantan",
+   "role": "merchant, quest giver",
+   "places": [],
+   "where": "xh223yh219",
+   "quest": "wants Herb, rewards Plate Boots.",
+   "talk": null,
+   "sells": [
+    [
+     "Unholy Lance",
+     "1200"
+    ],
+    [
+     "White Robe",
+     "800"
+    ]
+   ],
+   "buys": [
+    [
+     "Unholy Lance",
+     "600"
+    ],
+    [
+     "White Robe",
+     "400"
+    ],
+    [
+     "Steel Staff",
+     "300"
+    ],
+    [
+     "Dark Sword",
+     "500"
+    ]
+   ],
+   "art": null
+  },
+  {
+   "name": "Darwin",
+   "slug": "darwin",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Diana",
+   "slug": "diana",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Divela",
+   "slug": "divela",
+   "role": "quest giver",
+   "places": [
+    "Guarania Mall"
+   ],
+   "where": "x20033y20024 (Guarania Mall), x20096y20031",
+   "quest": null,
+   "talk": "I make boats for a living but I only sell to registered sailors, so, sorry I guess you will have to find someone else to buy one off!",
+   "sells": [],
+   "buys": [],
+   "art": "npc/divela.png"
+  },
+  {
+   "name": "Earth Elemental",
+   "slug": "earth-elemental",
+   "role": "merchant",
+   "places": [],
+   "where": "xmainymain (Chippers moonshine Hideout!)",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Red Crystals",
+     "1"
+    ]
+   ],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Earth God",
+   "slug": "earth-god",
+   "role": "quest giver",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Fire God",
+   "slug": "fire-god",
+   "role": "merchant, quest giver",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": "Standing this close makes you feel warm, but cautios.",
+   "sells": [
+    [
+     "Fireball Book",
+     "100"
+    ]
+   ],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Galor",
+   "slug": "galor",
+   "role": "merchant, quest giver",
+   "places": [
+    "Plantsville Alchemist",
+    "Star Shaman Shop"
+   ],
+   "where": "x20109y20001 (Plantsville Alchemist), xgualygual, xnoobalynoobal (Star Shaman Shop)",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Potion Bottle",
+     "10"
+    ],
+    [
+     "Red Sand",
+     "600"
+    ],
+    [
+     "Blue Sand",
+     "600"
+    ]
+   ],
+   "buys": [
+    [
+     "Blue Crystals",
+     "4"
+    ],
+    [
+     "Red Crystals",
+     "4"
+    ],
+    [
+     "Red Potion",
+     "22"
+    ],
+    [
+     "Blue Potion",
+     "22"
+    ],
+    [
+     "Blue Sand",
+     "300"
+    ],
+    [
+     "Red Sand",
+     "300"
+    ]
+   ],
+   "art": "npc/galor.png"
+  },
+  {
+   "name": "Helum",
+   "slug": "helum",
+   "role": "merchant, quest giver",
+   "places": [
+    "Palm Armor Blacksmith"
+   ],
+   "where": "xh124yh120 (Palm Armor Blacksmith)",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Chain Boots",
+     "10000"
+    ],
+    [
+     "Chain Helm",
+     "15000"
+    ],
+    [
+     "Chain Armor",
+     "20000"
+    ]
+   ],
+   "buys": [
+    [
+     "Chain Boots",
+     "150"
+    ],
+    [
+     "Chain Helm",
+     "150"
+    ],
+    [
+     "Chain Armor",
+     "250"
+    ]
+   ],
+   "art": "npc/helum.png"
+  },
+  {
+   "name": "Jelstar",
+   "slug": "jelstar",
+   "role": "merchant",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Blue Crystals",
+     "1"
+    ],
+    [
+     "White Crystals",
+     "1"
+    ]
+   ],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Jenny",
+   "slug": "jenny",
+   "role": "townsperson",
+   "places": [],
+   "where": "x5078y4987",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": "npc/jenny.png"
+  },
+  {
+   "name": "Jim",
+   "slug": "jim",
+   "role": "merchant, quest giver",
+   "places": [
+    "Star Farm",
+    "Greengrocer",
+    "Guarania Mall"
+   ],
+   "where": "x20001y20027 (Star Farm), x20005y20003 (Greengrocer), x20033y20024 (Guarania Mall), xh225yh221 (Palm Produce Trader)",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [
+    [
+     "Corn",
+     "3"
+    ],
+    [
+     "Watermelon",
+     "6"
+    ],
+    [
+     "Nectar",
+     "14"
+    ],
+    [
+     "Flowers",
+     "20"
+    ],
+    [
+     "Roses",
+     "50"
+    ]
+   ],
+   "art": "npc/jim.png"
+  },
+  {
+   "name": "Jose",
+   "slug": "jose",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Kanta",
+   "slug": "kanta",
+   "role": "merchant, quest giver",
+   "places": [
+    "Palm Merchant Sores"
+   ],
+   "where": "x20089y20032, xh125yh121 (Palm Merchant Sores)",
+   "quest": null,
+   "talk": "Hey there, I'm Kanta. I'm a sailor who trades all over the world and would be more than happy to buy anything you have for sale. I can't offer much as i have little money, but it should get you started!",
+   "sells": [],
+   "buys": [
+    [
+     "Chair",
+     "2"
+    ],
+    [
+     "Stool",
+     "4"
+    ],
+    [
+     "Table",
+     "5"
+    ],
+    [
+     "Crate",
+     "10"
+    ],
+    [
+     "Cabinet",
+     "15"
+    ],
+    [
+     "Wind Cabinet",
+     "20"
+    ]
+   ],
+   "art": "npc/kanta.png"
+  },
+  {
+   "name": "Katie",
+   "slug": "katie",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Katks",
+   "slug": "katks",
+   "role": "townsperson",
+   "places": [],
+   "where": "x20087y20032",
+   "quest": null,
+   "talk": "To leave here you must first buy a ticket for mainland.",
+   "sells": [],
+   "buys": [],
+   "art": "npc/katks.png"
+  },
+  {
+   "name": "Kin",
+   "slug": "kin",
+   "role": "quest giver",
+   "places": [
+    "Plantsville Prison"
+   ],
+   "where": "x20105y20001 (Plantsville Prison), xh422yh419 (The Tower!)",
+   "quest": null,
+   "talk": "What you doin in here kid? You dont want to hang around people like this, they are dangerous!",
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Krist",
+   "slug": "krist",
+   "role": "merchant, quest giver",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Argon's Plate",
+     "40000"
+    ],
+    [
+     "War Helm",
+     "30000"
+    ],
+    [
+     "Knight Shield",
+     "35000"
+    ]
+   ],
+   "buys": [
+    [
+     "Argon's Plate",
+     "20000"
+    ],
+    [
+     "War Helm",
+     "15000"
+    ],
+    [
+     "Knight Shield",
+     "17500"
+    ]
+   ],
+   "art": null
+  },
+  {
+   "name": "Krista",
+   "slug": "krista",
+   "role": "merchant, quest giver",
+   "places": [
+    "General Food Store",
+    "Star Fishing Shop"
+   ],
+   "where": "x20088y20032, xh124yh118, xnoobcoynoobco (General Food Store), xnoobfisynoobfis (Star Fishing Shop)",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Orc Pot Pie",
+     "15"
+    ],
+    [
+     "Pie",
+     "10"
+    ],
+    [
+     "Apple",
+     "4"
+    ]
+   ],
+   "buys": [
+    [
+     "Orc Pot Pie",
+     "5"
+    ]
+   ],
+   "art": null
+  },
+  {
+   "name": "Krommie",
+   "slug": "krommie",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Lir",
+   "slug": "lir",
+   "role": "merchant",
+   "places": [
+    "Guarania Mall"
+   ],
+   "where": "x20015y20024, x20031y20024 (Guarania Mall)",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Squid",
+     "20"
+    ],
+    [
+     "Squid Platter",
+     "30"
+    ],
+    [
+     "Orc Burger",
+     "40"
+    ],
+    [
+     "Orc Pot Pie",
+     "60"
+    ],
+    [
+     "Cyclops Burger",
+     "60"
+    ]
+   ],
+   "buys": [
+    [
+     "Squid",
+     "10"
+    ],
+    [
+     "Squid Platter",
+     "15"
+    ],
+    [
+     "Orc Burger",
+     "20"
+    ],
+    [
+     "Orc Pot Pie",
+     "30"
+    ],
+    [
+     "Cyclops Burger",
+     "30"
+    ]
+   ],
+   "art": "npc/lir.png"
+  },
+  {
+   "name": "Mary",
+   "slug": "mary",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Mason",
+   "slug": "mason",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Mellanie",
+   "slug": "mellanie",
+   "role": "merchant",
+   "places": [
+    "Star Armory & Weaponry"
+   ],
+   "where": "x5003y4968 (Star Armory & Weaponry)",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Chunk of Iron",
+     "200"
+    ]
+   ],
+   "buys": [],
+   "art": "npc/mellanie.png"
+  },
+  {
+   "name": "Merius",
+   "slug": "merius",
+   "role": "merchant",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Damaged Armor",
+     "10"
+    ]
+   ],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Minmaye",
+   "slug": "minmaye",
+   "role": "merchant",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [
+    [
+     "Ale",
+     "50"
+    ]
+   ],
+   "art": null
+  },
+  {
+   "name": "Miqa",
+   "slug": "miqa",
+   "role": "merchant, quest giver",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Plate Boots",
+     "1200"
+    ],
+    [
+     "Plate Helm",
+     "1200"
+    ],
+    [
+     "Steel Shield",
+     "1500"
+    ]
+   ],
+   "buys": [
+    [
+     "Plate Boots",
+     "600"
+    ],
+    [
+     "Plate Helm",
+     "600"
+    ],
+    [
+     "Steel Shield",
+     "750"
+    ]
+   ],
+   "art": null
+  },
+  {
+   "name": "Mirra",
+   "slug": "mirra",
+   "role": "merchant, quest giver",
+   "places": [
+    "Palm Shaman Shop"
+   ],
+   "where": "xh123yh119 (Palm Shaman Shop)",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Create Food Book",
+     "1000"
+    ],
+    [
+     "Inxition Book",
+     "1200"
+    ],
+    [
+     "Fireball Book",
+     "1400"
+    ],
+    [
+     "Minor Heal",
+     "800"
+    ],
+    [
+     "Web Book",
+     "5000"
+    ]
+   ],
+   "buys": [
+    [
+     "Create Food Book",
+     "500"
+    ],
+    [
+     "Inxition Book",
+     "600"
+    ],
+    [
+     "Fireball Book",
+     "700"
+    ],
+    [
+     "Minor Heal",
+     "400"
+    ],
+    [
+     "Web Book",
+     "2500"
+    ]
+   ],
+   "art": null
+  },
+  {
+   "name": "Missie",
+   "slug": "missie",
+   "role": "merchant, quest giver",
+   "places": [
+    "Star Farm"
+   ],
+   "where": "x20001y20027 (Star Farm), xh224yh220",
+   "quest": "wants Dragon Wing, rewards Knight Shield.",
+   "talk": null,
+   "sells": [
+    [
+     "Steel Shield",
+     "25000"
+    ],
+    [
+     "Gauntlets",
+     "10000"
+    ]
+   ],
+   "buys": [
+    [
+     "Steel Shield",
+     "300"
+    ],
+    [
+     "Gauntlets",
+     "5000"
+    ]
+   ],
+   "art": null
+  },
+  {
+   "name": "Mizella",
+   "slug": "mizella",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Naked Stripper",
+   "slug": "naked-stripper",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Nathan",
+   "slug": "nathan",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Newton",
+   "slug": "newton",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Ogre",
+   "slug": "ogre",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Oraku",
+   "slug": "oraku",
+   "role": "exchange",
+   "places": [
+    "Star Dump"
+   ],
+   "where": "xdump1ydump1 (Star Dump)",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": "npc/oraku.png"
+  },
+  {
+   "name": "Plone",
+   "slug": "plone",
+   "role": "merchant, quest giver",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "White Sand",
+     "150"
+    ],
+    [
+     "Potion Bottle",
+     "5"
+    ],
+    [
+     "Blue Crystals",
+     "7"
+    ],
+    [
+     "Red Crystals",
+     "15"
+    ],
+    [
+     "Green Crystals",
+     "18"
+    ],
+    [
+     "Yellow Crystals",
+     "20"
+    ],
+    [
+     "Purple Crystals",
+     "23"
+    ],
+    [
+     "White Crystals",
+     "26"
+    ]
+   ],
+   "buys": [
+    [
+     "Potion Bottle",
+     "2"
+    ],
+    [
+     "Blue Crystals",
+     "4"
+    ],
+    [
+     "Red Crystals",
+     "7"
+    ],
+    [
+     "Green Crystals",
+     "9"
+    ],
+    [
+     "Yellow Crystals",
+     "10"
+    ],
+    [
+     "Purple Crystals",
+     "11"
+    ],
+    [
+     "White Crystals",
+     "13"
+    ],
+    [
+     "White Sand",
+     "75"
+    ],
+    [
+     "White Potion",
+     "35"
+    ]
+   ],
+   "art": null
+  },
+  {
+   "name": "Prestin",
+   "slug": "prestin",
+   "role": "merchant",
+   "places": [
+    "Welcome to Star"
+   ],
+   "where": "x20087y20031, x5004y4969 (Welcome to Star), xh122yh120",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Axe",
+     "200"
+    ],
+    [
+     "Saw",
+     "200"
+    ]
+   ],
+   "buys": [
+    [
+     "Axe",
+     "100"
+    ],
+    [
+     "Saw",
+     "100"
+    ]
+   ],
+   "art": "npc/prestin.png"
+  },
+  {
+   "name": "Qieros",
+   "slug": "qieros",
+   "role": "merchant, quest giver",
+   "places": [
+    "Plantsville Shaman Shop and Library",
+    "Welcome to Star",
+    "Star Weaponry"
+   ],
+   "where": "x20004y20031, x20108y20001 (Plantsville Shaman Shop and Library), x5004y4969 (Welcome to Star), xnoobwynoobw (Star Weaponry)",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Minor Heal Book",
+     "500"
+    ],
+    [
+     "Fireball Book",
+     "1200"
+    ],
+    [
+     "Inxition Book",
+     "800"
+    ]
+   ],
+   "buys": [
+    [
+     "Wooden Staff",
+     "150"
+    ],
+    [
+     "Minor Heal Book",
+     "250"
+    ],
+    [
+     "Fireball Book",
+     "600"
+    ],
+    [
+     "Inxition Book",
+     "400"
+    ]
+   ],
+   "art": null
+  },
+  {
+   "name": "Ratmas",
+   "slug": "ratmas",
+   "role": "merchant (sell list rebuilt), quest giver",
+   "places": [
+    "Plantsville Armory",
+    "( blank"
+   ],
+   "where": "x20044y20031, x20107y20001 (Plantsville Armory), xnoobarynoobar (( blank ) Armory)",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Leather Boots",
+     "400"
+    ],
+    [
+     "Leather Cap",
+     "400"
+    ],
+    [
+     "Leather Armor",
+     "500"
+    ],
+    [
+     "Small Shield",
+     "600"
+    ],
+    [
+     "Chain Armor",
+     "1000"
+    ],
+    [
+     "Chain Helm",
+     "700"
+    ]
+   ],
+   "buys": [
+    [
+     "Leather Boots",
+     "200"
+    ],
+    [
+     "Leather Cap",
+     "200"
+    ],
+    [
+     "Leather Armor",
+     "250"
+    ],
+    [
+     "Small Shield",
+     "300"
+    ],
+    [
+     "Chain Armor",
+     "500"
+    ],
+    [
+     "Chain Helm",
+     "350"
+    ]
+   ],
+   "art": "npc/ratmas.png"
+  },
+  {
+   "name": "Roulan",
+   "slug": "roulan",
+   "role": "quest giver",
+   "places": [
+    "Plantsville Savings"
+   ],
+   "where": "x20017y20024 (Plantsville Savings)",
+   "quest": null,
+   "talk": "You can keep all your valuables safe by using a vault. To use a vault just stand in front of it and drop the item. To remove items press ctrl to open vault. All vaults you see are the same and only you can see what you put in.",
+   "sells": [],
+   "buys": [],
+   "art": "npc/roulan.png"
+  },
+  {
+   "name": "Rutxon",
+   "slug": "rutxon",
+   "role": "merchant, quest giver",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Firebolt Book",
+     "10000"
+    ],
+    [
+     "Web Book",
+     "10000"
+    ],
+    [
+     "Morph Book",
+     "8000"
+    ]
+   ],
+   "buys": [
+    [
+     "Firebolt Book",
+     "5000"
+    ],
+    [
+     "Web Book",
+     "5000"
+    ],
+    [
+     "Morph Book",
+     "4000"
+    ]
+   ],
+   "art": null
+  },
+  {
+   "name": "Sagan",
+   "slug": "sagan",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Silva",
+   "slug": "silva",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Smithy",
+   "slug": "smithy",
+   "role": "merchant, quest giver",
+   "places": [
+    "Guarania Mall"
+   ],
+   "where": "x20032y20024 (Guarania Mall)",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "House Key",
+     "300"
+    ],
+    [
+     "Guild Key",
+     "500"
+    ],
+    [
+     "Small House Deed",
+     "40000"
+    ],
+    [
+     "Blue Cottage Deed",
+     "60000"
+    ],
+    [
+     "Small Guild Hall Deed",
+     "100000"
+    ],
+    [
+     "Small Shop Deed",
+     "50000"
+    ]
+   ],
+   "buys": [
+    [
+     "House Key",
+     "150"
+    ],
+    [
+     "Guild Key",
+     "250"
+    ]
+   ],
+   "art": "npc/smithy.png"
+  },
+  {
+   "name": "Somewhat Naked Stripper",
+   "slug": "somewhat-naked-stripper",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Stephie",
+   "slug": "stephie",
+   "role": "merchant, quest giver",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Purple Sand",
+     "125"
+    ],
+    [
+     "Potion Bottle",
+     "5"
+    ],
+    [
+     "Blue Crystals",
+     "7"
+    ],
+    [
+     "Red Crystals",
+     "15"
+    ],
+    [
+     "Green Crystals",
+     "18"
+    ],
+    [
+     "Yellow Crystals",
+     "20"
+    ],
+    [
+     "Purple Crystals",
+     "23"
+    ],
+    [
+     "White Crystals",
+     "26"
+    ]
+   ],
+   "buys": [
+    [
+     "Blue Crystals",
+     "4"
+    ],
+    [
+     "Red Crystals",
+     "7"
+    ],
+    [
+     "Green Crystals",
+     "9"
+    ],
+    [
+     "Yellow Crystals",
+     "10"
+    ],
+    [
+     "Purple Crystals",
+     "11"
+    ],
+    [
+     "White Crystals",
+     "13"
+    ],
+    [
+     "Purple Sand",
+     "65"
+    ],
+    [
+     "Purple Potion",
+     "32"
+    ]
+   ],
+   "art": null
+  },
+  {
+   "name": "Stripper",
+   "slug": "stripper",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Tela",
+   "slug": "tela",
+   "role": "merchant, quest giver",
+   "places": [],
+   "where": "xh224yh218",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Potion Bottle",
+     "5"
+    ],
+    [
+     "Blue Crystals",
+     "7"
+    ],
+    [
+     "Red Crystals",
+     "15"
+    ],
+    [
+     "Yellow Crystals",
+     "20"
+    ],
+    [
+     "Green Crystals",
+     "18"
+    ],
+    [
+     "Yellow Sand",
+     "125"
+    ],
+    [
+     "Green Sand",
+     "1500"
+    ]
+   ],
+   "buys": [
+    [
+     "Potion Bottle",
+     "2"
+    ],
+    [
+     "Blue Crystals",
+     "4"
+    ],
+    [
+     "Red Crystals",
+     "7"
+    ],
+    [
+     "Yellow Crystals",
+     "10"
+    ],
+    [
+     "Green Crystals",
+     "9"
+    ],
+    [
+     "Yellow Sand",
+     "65"
+    ],
+    [
+     "Green Sand",
+     "750"
+    ],
+    [
+     "Yellow Potion",
+     "28"
+    ],
+    [
+     "Green Potion",
+     "32"
+    ]
+   ],
+   "art": "npc/tela.png"
+  },
+  {
+   "name": "Teli",
+   "slug": "teli",
+   "role": "quest giver",
+   "places": [
+    "The Vestry and Junior Chapel",
+    "Shaman Shop"
+   ],
+   "where": "x20013y20024 (The Vestry and Junior Chapel), xgumygum (Shaman Shop)",
+   "quest": null,
+   "talk": "Available date for a wedding?....hmmm let me see....sorry there are no dates available at the moment.",
+   "sells": [],
+   "buys": [],
+   "art": "npc/teli.png"
+  },
+  {
+   "name": "Teral",
+   "slug": "teral",
+   "role": "merchant, quest giver",
+   "places": [],
+   "where": "x20015y20024",
+   "quest": "wants Damaged Helm, rewards Argon's Ring.",
+   "talk": "Welcome to Plantsville. Would you like a drink? Mybe some food? If you take a seat Lir will take your order.",
+   "sells": [
+    [
+     "Apple",
+     "10"
+    ],
+    [
+     "Ale",
+     "10"
+    ],
+    [
+     "Pie",
+     "10"
+    ]
+   ],
+   "buys": [
+    [
+     "Apple",
+     "5"
+    ],
+    [
+     "Ale",
+     "5"
+    ],
+    [
+     "Pie",
+     "5"
+    ]
+   ],
+   "art": "npc/teral.png"
+  },
+  {
+   "name": "Terence",
+   "slug": "terence",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Timothy",
+   "slug": "timothy",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Trianus",
+   "slug": "trianus",
+   "role": "Warrior's faction leader",
+   "places": [
+    "The Royal Chamer",
+    "Guarania's Abandoned castle"
+   ],
+   "where": "x20022y20024 (The Royal Chamer), x20109y20024, xcloudycloud (Guarania's Abandoned castle)",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": "npc/trianus.png"
+  },
+  {
+   "name": "Trimble",
+   "slug": "trimble",
+   "role": "merchant, quest giver",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Gauntlets",
+     "1500"
+    ],
+    [
+     "Ring of Quickness",
+     "2000"
+    ],
+    [
+     "Shamanic Shield",
+     "6000"
+    ]
+   ],
+   "buys": [
+    [
+     "Gauntlets",
+     "750"
+    ],
+    [
+     "Ring of Quickness",
+     "1000"
+    ],
+    [
+     "Shamanic Shield",
+     "3000"
+    ]
+   ],
+   "art": "npc/trimble.png"
+  },
+  {
+   "name": "Trixin",
+   "slug": "trixin",
+   "role": "merchant, quest giver",
+   "places": [
+    "Palm Weaponary Blacksmith"
+   ],
+   "where": "xh122yh121 (Palm Weaponary Blacksmith)",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Long Sword",
+     "15000"
+    ],
+    [
+     "Short Sword",
+     "10000"
+    ]
+   ],
+   "buys": [
+    [
+     "Long Sword",
+     "500"
+    ],
+    [
+     "Short Sword",
+     "250"
+    ],
+    [
+     "Dark Sword",
+     "500"
+    ]
+   ],
+   "art": "npc/trixin.png"
+  },
+  {
+   "name": "Vin",
+   "slug": "vin",
+   "role": "merchant (sell list rebuilt), quest giver",
+   "places": [
+    "Star Shaman Shop"
+   ],
+   "where": "x20028y20031, xnoobalynoobal (Star Shaman Shop)",
+   "quest": null,
+   "talk": null,
+   "sells": [
+    [
+     "Knife",
+     "20"
+    ],
+    [
+     "Dagger",
+     "50"
+    ],
+    [
+     "Short Sword",
+     "500"
+    ],
+    [
+     "Long Sword",
+     "800"
+    ]
+   ],
+   "buys": [
+    [
+     "Knife",
+     "10"
+    ],
+    [
+     "Dagger",
+     "25"
+    ],
+    [
+     "Short Sword",
+     "250"
+    ],
+    [
+     "Long Sword",
+     "400"
+    ],
+    [
+     "Chunk of Iron",
+     "30"
+    ],
+    [
+     "Chunk of Steel",
+     "55"
+    ],
+    [
+     "Chunk of Zirconium",
+     "100"
+    ],
+    [
+     "Chunk of Star",
+     "135"
+    ],
+    [
+     "Chunk of Silver",
+     "175"
+    ],
+    [
+     "Chunk of Rune",
+     "200"
+    ]
+   ],
+   "art": "npc/vin.png"
+  },
+  {
+   "name": "Water God",
+   "slug": "water-god",
+   "role": "merchant, quest giver",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": "Standing before you is the being that controls all water in the world.",
+   "sells": [
+    [
+     "Splash Book",
+     "100"
+    ]
+   ],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Wenslas",
+   "slug": "wenslas",
+   "role": "merchant, quest giver",
+   "places": [
+    "Plantsville Hardware Store",
+    "Welcome to Star",
+    "Palm Harware Supplies"
+   ],
+   "where": "x20110y20001 (Plantsville Hardware Store), x5004y4969 (Welcome to Star), xh224yh221 (Palm Harware Supplies)",
+   "quest": "wants Dragon Wing, rewards Knight Shield.",
+   "talk": null,
+   "sells": [
+    [
+     "Mining Hammer",
+     "100"
+    ],
+    [
+     "Blacksmith Hammer",
+     "100"
+    ],
+    [
+     "Shovel",
+     "300"
+    ]
+   ],
+   "buys": [
+    [
+     "Mining Hammer",
+     "50"
+    ],
+    [
+     "Blacksmith Hammer",
+     "50"
+    ],
+    [
+     "Chunk of Iron",
+     "100"
+    ],
+    [
+     "Shovel",
+     "150"
+    ]
+   ],
+   "art": "npc/wenslas.png"
+  },
+  {
+   "name": "Wind God",
+   "slug": "wind-god",
+   "role": "merchant, quest giver",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": "The Wind Shaman controls the mightiest storms, to the calm breeze.",
+   "sells": [
+    [
+     "Whirlwind Book",
+     "100"
+    ],
+    [
+     "Wind Wave Book",
+     "500"
+    ]
+   ],
+   "buys": [],
+   "art": null
+  },
+  {
+   "name": "Wrel",
+   "slug": "wrel",
+   "role": "healer (Minor Heal), quest giver",
+   "places": [
+    "Plantsville Church",
+    "Palm Chapel"
+   ],
+   "where": "x20012y20024 (Plantsville Church), x20038y20024 (Palm Chapel)",
+   "quest": null,
+   "talk": "When you find the one you love I would love to marry you both, just check with my Curate for a free place in my diary.",
+   "sells": [],
+   "buys": [],
+   "art": "npc/wrel.png"
+  },
+  {
+   "name": "Zdenek",
+   "slug": "zdenek",
+   "role": "townsperson",
+   "places": [],
+   "where": "not placed",
+   "quest": null,
+   "talk": null,
+   "sells": [],
+   "buys": [],
+   "art": null
+  }
+ ]
+}

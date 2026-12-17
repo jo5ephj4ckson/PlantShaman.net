@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Items &amp; Equipment — Plant Shaman Online</title>
+<meta name="description" content="Every weapon, armour piece, potion, material and world object in Plant Shaman Online, with damage, defence, strength requirements and values.">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html"><img src="assets/img/brand/mark.png" alt=""><span>Plant Shaman <b>Online</b></span></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="guide.html">Play Guide</a>
+      <a href="bestiary.html">Bestiary</a>
+      <a href="items.html" aria-current="page">Items</a>
+      <a href="world.html">World</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="section" style="padding-bottom:2rem">
+  <div class="wrap">
+    <p class="kicker">Compendium</p>
+    <h1 style="max-width:22ch">Everything you can carry</h1>
+    <p class="lede">383 items and 42 placeable world objects. Weapons list the damage they roll, armour its defence, and both the strength they ask for. A “+n” after a name is a smith-improved copy.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;padding-bottom:2.5rem">
+  <div class="wrap">
+    <div class="gallery">
+      <figure><img src="assets/img/items/weapons.png" alt="Weapons"><figcaption>Weapons</figcaption></figure>
+      <figure><img src="assets/img/items/armour.png" alt="Armour"><figcaption>Armour</figcaption></figure>
+      <figure><img src="assets/img/items/helms.png" alt="Helms"><figcaption>Helms</figcaption></figure>
+      <figure><img src="assets/img/items/shields.png" alt="Shields"><figcaption>Shields</figcaption></figure>
+      <figure><img src="assets/img/items/rings.png" alt="Rings"><figcaption>Rings</figcaption></figure>
+      <figure><img src="assets/img/items/potions.png" alt="Potions"><figcaption>Potions</figcaption></figure>
+      <figure><img src="assets/img/items/food.png" alt="Food"><figcaption>Food</figcaption></figure>
+      <figure><img src="assets/img/items/tools.png" alt="Tools"><figcaption>Tools</figcaption></figure>
+      <figure><img src="assets/img/items/seeds.png" alt="Seeds"><figcaption>Seeds</figcaption></figure>
+      <figure><img src="assets/img/items/books.png" alt="Books"><figcaption>Books</figcaption></figure>
+      <figure><img src="assets/img/items/orbs.png" alt="Orbs"><figcaption>Orbs</figcaption></figure>
+      <figure><img src="assets/img/items/crystals.png" alt="Crystals"><figcaption>Crystals</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="toolbar" style="position:static">
+      <input class="search" id="item-search" type="search" placeholder="Search within the category…" aria-label="Search items">
+      <div class="chips" id="item-tabs"></div>
+      <span class="small muted" id="item-count" style="margin-left:auto"></span>
+    </div>
+    <div id="item-table"></div>
+    <p class="small muted" style="margin-top:1rem">Damage is listed as the range a weapon rolls before your strength and the target's defence are applied. Two-handed weapons occupy the weapon slot; shields and ammunition go in the off hand.</p>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Crafting materials</p>
+      <h2>Where the good metal comes from</h2>
+      <p class="lede">Mining breaks rocks into crystals and metal chunks; the rarer the chunk, the deeper you had to go and the better the Mining roll that found it.</p>
+    </div>
+    <div class="split">
+      <div class="table-wrap" style="max-height:none">
+        <table>
+          <thead><tr><th>Tier</th><th>Chunk</th><th>Used for</th></tr></thead>
+          <tbody>
+            <tr><td>Common</td><td>Chunk of Iron</td><td>Most repairs at the anvil</td></tr>
+            <tr><td>Uncommon</td><td>Chunk of Steel</td><td>Steel and knight gear</td></tr>
+            <tr><td>Rare</td><td>Chunk of Star</td><td>Star and gold equipment</td></tr>
+            <tr><td>Very rare</td><td>Chunk of Ice</td><td>Ice hammers on ice rocks</td></tr>
+            <tr><td>Very rare</td><td>Chunk of Fire</td><td>Fire hammers on fire rocks</td></tr>
+            <tr><td>Rare</td><td>Chunk of Zirconium</td><td>Plate and silver repairs</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <p><strong>Potion sand.</strong> Alchemy needs a colour of sand in your off hand and one matching crystal: red, blue, green, yellow, purple or white. The sand decides the potion, the crystal pays for it.</p>
+        <p><strong>Seeds.</strong> Corn, nectar, watermelon, flowers and roses each need watering to grow. The bucket is a peaceful tool — it never hurts anything, and neither does the hoe or the fishing pole.</p>
+        <p><strong>Books.</strong> Spell books are items: Minor Heal, Fireball, Wind Wave, Firebolt and the rest. Reading one teaches a caster the spell.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/img/brand/mark.png" alt=""><span>Plant Shaman <b>Online</b></span></a>
+        <p style="margin-top:1rem">Item statistics come from the game's item table; the plates above are its own painted inventory art.</p>
+      </div>
+      <div><h5>Guide</h5><a href="guide.html">Getting started</a><a href="guide.html#combat">Combat</a><a href="guide.html#skills">Life skills</a><a href="guide.html#commands">Commands</a></div>
+      <div><h5>Compendium</h5><a href="bestiary.html">Bestiary</a><a href="items.html">Items</a><a href="world.html">World atlas</a><a href="world.html#people">People</a></div>
+      <div><h5>At a glance</h5><a href="bestiary.html">49 creatures</a><a href="items.html">425 items</a><a href="world.html">11 regions</a><a href="world.html#factions">Factions</a></div>
+    </div>
+    <div class="footer-bottom">
+      <span>Plant Shaman Online — unofficial world guide</span>
+      <span>Art and game content &copy; their creators</span>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/js/items.js"></script>
+</body>
+</html>

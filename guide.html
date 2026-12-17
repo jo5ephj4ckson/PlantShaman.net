@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play Guide — Plant Shaman Online</title>
+<meta name="description" content="How to play Plant Shaman Online: character creation, controls, combat maths, classes, life skills, crafting, banking, travel, quests, factions and commands.">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html"><img src="assets/img/brand/mark.png" alt=""><span>Plant Shaman <b>Online</b></span></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="guide.html" aria-current="page">Play Guide</a>
+      <a href="bestiary.html">Bestiary</a>
+      <a href="items.html">Items</a>
+      <a href="world.html">World</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="section" style="padding-bottom:2rem">
+  <div class="wrap">
+    <p class="kicker">Play guide</p>
+    <h1 style="max-width:24ch">From your first apple to your first dragon</h1>
+    <p class="lede">Everything the game does not tell you twice: how a hit is calculated, what each stat actually does, how the eleven life skills train, and how to get off the starting island without dying.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap guide-layout">
+    <aside class="toc">
+      <h4>Contents</h4>
+      <a href="#start">Before you begin</a>
+      <a href="#controls">Controls</a>
+      <a href="#combat">Fighting</a>
+      <a href="#classes">Classes &amp; levels</a>
+      <a href="#skills">Life skills</a>
+      <a href="#crafting">Crafting</a>
+      <a href="#money">Money &amp; storage</a>
+      <a href="#travel">Travel</a>
+      <a href="#quests">Quests</a>
+      <a href="#factions">Factions</a>
+      <a href="#commands">Commands</a>
+      <a href="#first">Your first hour</a>
+    </aside>
+
+    <div class="prose">
+
+      <h2 id="start">Before you begin</h2>
+      <p>Character creation asks for five things: a name of three to fifteen letters, one of three callings, and a spread of fifty points across <strong>strength</strong>, <strong>stamina</strong>, <strong>intelligence</strong>, <strong>wisdom</strong> and <strong>mysticism</strong>. No stat may start below 5 or above 20, so the pool forces a shape rather than a maximum.</p>
+      <ul>
+        <li><strong>Strength</strong> governs how hard you hit with weapons and what gear you can lift.</li>
+        <li><strong>Stamina</strong> adds hit points — one per ten points.</li>
+        <li><strong>Intelligence</strong> and <strong>wisdom</strong> shape a caster's power and spirit pool.</li>
+        <li><strong>Mysticism</strong> adds spell points, one per ten points.</li>
+      </ul>
+      <p>You start with a knife, two apples, 100 gold, 20 hit points and 20 spell points, on the screen marked <kbd>x4998y4999</kbd>. The signs around you are the tutorial: they explain movement, then combat, then PvP.</p>
+
+      <div class="callout">
+        <span class="mark">✦</span>
+        <p>Stamina and mysticism pay out slowly: <strong>+1 HP per 10 stamina</strong> and <strong>+1 SP per 10 mysticism</strong>. That makes them worth an early investment only if you plan to fight above your level.</p>
+      </div>
+
+      <figure class="figure">
+        <img src="assets/img/screens/equipped.jpg" alt="Character panel showing equipped gear and stats">
+        <figcaption>The character panel: equipment on the left, stats and skills on the right. Every stat here is visible to you and to nobody else.</figcaption>
+      </figure>
+
+      <h2 id="controls">Controls</h2>
+      <p>Movement is tile by tile at 400 ms a step. Arrows or WASD walk; hold <kbd>Alt</kbd> with a direction to turn on the spot without moving. The mouse works everywhere the keyboard does.</p>
+      <div class="key-grid">
+        <div class="key"><kbd>↑ ↓ ← →</kbd> or <kbd>WASD</kbd> walk</div>
+        <div class="key"><kbd>Alt</kbd> + direction turn</div>
+        <div class="key"><kbd>Tab</kbd> / <kbd>Space</kbd> attack</div>
+        <div class="key"><kbd>Ctrl</kbd> pick up / board a boat</div>
+        <div class="key"><kbd>1</kbd>–<kbd>3</kbd> cast spells</div>
+        <div class="key"><kbd>Enter</kbd> chat</div>
+        <div class="key"><kbd>I</kbd> inventory</div>
+        <div class="key"><kbd>C</kbd> character</div>
+        <div class="key"><kbd>K</kbd> skills</div>
+        <div class="key"><kbd>M</kbd> shamanism</div>
+        <div class="key"><kbd>H</kbd> hide all panels</div>
+        <div class="key"><kbd>F4</kbd> map editor (staff)</div>
+      </div>
+      <p>Click the ground to walk there, a monster to attack it, an NPC to talk or trade, and a vault, mailbox or statue to use it. Deeds are used by clicking the deed and then clicking where the thing should stand.</p>
+      <p>Two view modes: <kbd>/view seamless</kbd> (default) draws the neighbouring screens around you so the world scrolls continuously; <kbd>/view classic</kbd> shows one fixed screen at a time, like the original. <kbd>/graphics on|off</kbd> switches the enhanced art, and <kbd>/art</kbd> controls each effect separately.</p>
+
+      <figure class="figure">
+        <img src="assets/img/screens/shop.jpg" alt="Shop interface with buy, sell and repair columns">
+        <figcaption>Shops open on click. Buy on the left, sell from your bags on the right — and check what the shopkeeper will pay before you unload a full inventory.</figcaption>
+      </figure>
+
+      <h2 id="combat">Fighting</h2>
+      <p>Combat is one number against another, plus a small die. When a monster hits you, the game takes its attack, subtracts your armour, and adds a random 1–3. If that lands below 2, it becomes a random 1–3 instead — so nothing is ever completely harmless, and nothing one-shots you through good plate.</p>
+      <div class="callout">
+        <span class="mark">✦</span>
+        <p><strong>Your damage:</strong> attack power − its defence, with anything below 1 becoming a random 1–3. <strong>Magic ignores half its defence.</strong> Your Parry and Block skills each get a roll to turn a hit into zero.</p>
+      </div>
+      <ul>
+        <li>You swing every <strong>470 ms</strong>; after being hit you are invulnerable for <strong>1.2 s</strong>.</li>
+        <li>Monsters attack about every <strong>1.1 s</strong> and step every <strong>650 ms</strong> — you walk at 400 ms, so you can always outrun a chase.</li>
+        <li>A monster that cannot reach you in twelve seconds gives up and ignores you for six.</li>
+        <li>At most three monsters chase one player at a time, and none will take the step that closes your last free side.</li>
+      </ul>
+
+      <h3>Spells</h3>
+      <div class="table-wrap" style="max-height:none">
+        <table>
+          <thead><tr><th>Spell</th><th>SP</th><th>Power</th><th>Range</th><th>Cooldown</th><th>Classes</th></tr></thead>
+          <tbody>
+            <tr><td>Minor Heal</td><td class="num">3</td><td class="num">5–10</td><td>self</td><td class="num">1.2 s</td><td>Shaman, Adventurer</td></tr>
+            <tr><td>Fireball</td><td class="num">4</td><td class="num">6–12</td><td class="num">6 tiles</td><td class="num">0.9 s</td><td>Shaman, Adventurer</td></tr>
+            <tr><td>Wind Wave</td><td class="num">6</td><td class="num">9–16</td><td class="num">5 tiles</td><td class="num">1.4 s</td><td>Shaman</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Casting trains Shamanism. Harmful spells only work on screens where fighting is allowed — towns and shops refuse them entirely. You cannot cast from a boat or airship.</p>
+
+      <h3>Healers and ammunition</h3>
+      <p>Town healers cast on you continuously while you stand near them: <strong>Acrostia</strong> and <strong>Wrel</strong> restore 7–8 HP, <strong>Benolio</strong> restores 39–43. It is free, and it is the reason to fight near a chapel rather than in the deep forest.</p>
+      <div class="table-wrap" style="max-height:none">
+        <table>
+          <thead><tr><th>Arrows</th><th>Bonus per shot</th><th>Arrows</th><th>Bonus per shot</th></tr></thead>
+          <tbody>
+            <tr><td>Yellow</td><td class="num">+1</td><td>Purple</td><td class="num">+6</td></tr>
+            <tr><td>Red</td><td class="num">+2</td><td>White</td><td class="num">+7</td></tr>
+            <tr><td>Green</td><td class="num">+3</td><td>Gold</td><td class="num">+9</td></tr>
+            <tr><td>Blue</td><td class="num">+4</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Arrows go in the off hand with a bow and are not consumed — you equip them once and they stay in your bag.</p>
+
+      <h2 id="classes">Classes &amp; levels</h2>
+      <div class="table-wrap" style="max-height:none">
+        <table>
+          <thead><tr><th>Class</th><th>Spell points</th><th>Starts with</th><th>Stat gained each level</th></tr></thead>
+          <tbody>
+            <tr><td>Warrior</td><td>No</td><td>—</td><td>str → sta → str → sta → wis</td></tr>
+            <tr><td>Shaman</td><td>Yes</td><td>Minor Heal, Fireball, Wind Wave</td><td>int → wis → mys → int → sta</td></tr>
+            <tr><td>Adventurer</td><td>Yes</td><td>Minor Heal, Fireball</td><td>str → int → sta → wis → mys</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Every level gives <strong>+1 maximum HP</strong>, <strong>+1 maximum SP</strong> to casters, and <strong>+1 to one stat</strong> following the class rotation. Every fifth level gives <strong>+1 to every stat</strong>. Stats stop growing at 60, and the level cap is 255.</p>
+      <p>Experience for a kill is the monster's value <em>minus your level</em>, so farming anything far below you is close to worthless. The next level costs <strong>400 + 2 × your level</strong>. The fixed curve ends at level 99; past it the climb keeps going to 255.</p>
+
+      <h2 id="skills">Life skills</h2>
+      <p>There are eleven life skills and one more, Taming, which is not a craft. All of them start at 1. Gathering and crafting skills run to 1,000; Foraging is mastered at 100 and Herbalism stops there with it.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Skill</th><th>Trained by</th><th>Skill-up</th><th>Produces</th></tr></thead>
+          <tbody>
+            <tr><td>Lumberjacking</td><td>Felling trees with any axe</td><td class="num">1 in 12</td><td>Logs, Cherry Logs</td></tr>
+            <tr><td>Mining</td><td>Breaking rocks, ice and fire rocks</td><td class="num">1 in 22</td><td>Crystals, metal chunks</td></tr>
+            <tr><td>Fishing</td><td>Casting a pole into water</td><td class="num">1 in 16</td><td>Fish for cooking</td></tr>
+            <tr><td>Cooking</td><td>Raw food at a stove or campfire</td><td class="num">1 in 8</td><td>Cooked dishes</td></tr>
+            <tr><td>Blacksmithing</td><td>Repairing damaged gear at an anvil</td><td class="num">1 in 9</td><td>Repaired gear, sometimes +N</td></tr>
+            <tr><td>Alchemy</td><td>Mixing potion bottles at a lab</td><td class="num">1 in 15</td><td>Six potions</td></tr>
+            <tr><td>Farming</td><td>Tilling soil with a hoe</td><td class="num">1 in 12</td><td>Crops</td></tr>
+            <tr><td>Shoveling</td><td>Digging with a shovel</td><td class="num">1 in 12</td><td>Buried treasure</td></tr>
+            <tr><td>Carpentry</td><td>Building from logs with a saw</td><td class="num">1 in 9</td><td>Chairs, stools, crates, cabinets</td></tr>
+            <tr><td>Foraging</td><td>Gathering wild plants by hand</td><td class="num">1 in 8</td><td>Herbalism plants</td></tr>
+            <tr><td>Herbalism</td><td>Working plants into gear</td><td>per plant</td><td>Permanent +1 bonuses</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The odds are <em>per successful action</em>, so a skill that fails half the time costs twice the attempts. A tree gives way after seventeen swings for a beginner and eighteen for every tree after that.</p>
+
+      <h2 id="crafting">Crafting</h2>
+      <p>There is no crafting menu. You click the item in your bag and the game checks what you are facing and what is in your other hand. A timed craft locks you in place until it finishes; the ingredients are taken at the end and the result drops at your feet if your bags are full.</p>
+      <div class="table-wrap" style="max-height:none">
+        <table>
+          <thead><tr><th>Craft</th><th>Face</th><th>Hold</th><th>Consumes</th><th>Takes</th><th>On a bad roll</th></tr></thead>
+          <tbody>
+            <tr><td>Cooking</td><td>Stove or campfire</td><td>—</td><td>1 raw food</td><td>6.3–6.7 s</td><td>Burns; nothing made</td></tr>
+            <tr><td>Blacksmithing</td><td>Anvil</td><td>Blacksmith Hammer</td><td>Damaged piece + chunk</td><td>0.1–10 s</td><td>Nothing; skilled smiths add +N</td></tr>
+            <tr><td>Alchemy</td><td>Alchemy lab</td><td>Coloured sand</td><td>Bottle + crystal</td><td>0.7–6.7 s</td><td>Spoiled potion</td></tr>
+            <tr><td>Carpentry</td><td>—</td><td>Saw</td><td>Logs or Cherry Logs</td><td>0.7–6.7 s</td><td>Ruined; the log is gone</td></tr>
+            <tr><td>Farming</td><td>Tilled soil</td><td>Hoe / Bucket</td><td>1 seed</td><td>grows over time</td><td>Withers if untended</td></tr>
+            <tr><td>Herbalism</td><td>—</td><td>—</td><td>1 foraged plant</td><td>instant</td><td>The plant is lost</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Blacksmithing can produce a masterwork: a repaired piece may come out <strong>+1 to +4</strong>, one roll in 250 at low skill and one in 35 above 98. A sixth herbalism bonus on the same item replaces the oldest.</p>
+
+      <div class="split" style="margin-top:2rem">
+        <img src="assets/img/items/potions.png" alt="Potion bottles">
+        <div>
+          <h3>Potions</h3>
+          <p>Each bottle needs sand of a colour in your off hand and one crystal of the same colour in the bag. Red, blue, green, yellow, purple and white each brew their own potion, and a bad roll spoils the batch.</p>
+          <p>Food is the cheaper route: cook raw fish, orc meat or cyclops meat at a campfire and eat the result for a much larger heal than an apple.</p>
+        </div>
+      </div>
+
+      <h2 id="money">Money &amp; storage</h2>
+      <p>Gold is carried, not hidden. Stand next to a banker and use <kbd>/balance</kbd>, <kbd>/deposit &lt;gold&gt;</kbd> and <kbd>/withdraw &lt;gold&gt;</kbd>; anywhere else the game tells you that you cannot bank here.</p>
+      <ul>
+        <li><strong>Vaults</strong> in banks are private and shared across every vault in the world — one storage, many doors.</li>
+        <li><strong>House vaults</strong> open for their owner; <strong>guild vaults</strong> for guild members.</li>
+        <li>Capacity: crate 3, cabinet 10, wind cabinet 20, vault or chest 15 items.</li>
+        <li><strong>Universal Mail</strong> in any town reaches your mailbox; a house mailbox opens only for its owner.</li>
+        <li>Player shops are run by an employee NPC: set prices by talking to them, and keep the register stocked.</li>
+      </ul>
+
+      <h2 id="travel">Travel</h2>
+      <p>The world is 2,535 screens of 17 × 12 tiles. Most of them are grid screens: walking off an edge puts you on the neighbour, and the seamless view draws it before you get there. The rest are interiors, caves and dungeons reached through a door or an exit.</p>
+      <p>Deeds place vessels. Use a <strong>Boat Deed</strong> facing water, a <strong>Battleship Deed</strong> facing deep water, or an <strong>Airship Deed</strong> on a landing pad. <kbd>Ctrl</kbd> boards your own vessel and leaves it; boats sail only on open water, airships fly over everything except mountains.</p>
+      <div class="callout green">
+        <span class="mark">✦</span>
+        <p>No fighting, casting or dropping things while aboard. If you die, the vessel stays where it was — which is how a lot of players lose boats.</p>
+      </div>
+
+      <figure class="figure">
+        <img src="assets/img/screens/shipwreck.jpg" alt="A shoreline landing point">
+        <figcaption>The far shore. Boats are how most players first reach Palm City and the islands beyond it.</figcaption>
+      </figure>
+
+      <h2 id="quests">Quests</h2>
+      <p>Quests are errands, and every NPC on the screen may have one. Say <kbd>quest</kbd> (or <kbd>errand</kbd>, or “do you have a quest”) and everyone with an open errand tells you what they want. Bring the item, hand it over, and they replace their request with a new random one — the chain never runs dry.</p>
+      <p>Quest chests — Gold, Emerald, Steel, Wind, Water and Dark — are restocked from time to time with one item from their own list, and some need a key.</p>
+      <p>One fixed exchange exists: give <strong>Oraku</strong> his orb and he hands over the Royal Ninja Uniform.</p>
+      <p>Ask an NPC about <kbd>treasure</kbd> and some will hint where a single buried item is hidden. Dig with a shovel on the right screen and you may turn up a Ruby Ring, a Ring of Experience, a few hundred gold, or a damaged sword.</p>
+
+      <h2 id="factions">Factions</h2>
+      <p>Three factions run the PvP side of the world, each led by an NPC: <strong>Angela</strong> of the Shaman, <strong>Trianus</strong> of the Warrior's, <strong>Corin</strong> of the Adventurer's. Members of a rival faction drop their head when killed. Bring a rival's head to a leader to join — you need more than 49 maximum hit points — or bring your own faction's head to extend your membership by about two hours of play.</p>
+      <div class="table-wrap" style="max-height:none">
+        <table>
+          <thead><tr><th>Power</th><th>0</th><th>5</th><th>10</th><th>20</th><th>50</th><th>90</th><th>150</th><th>200+</th></tr></thead>
+          <tbody>
+            <tr><td>Bonus</td><td class="num">0</td><td class="num">1</td><td class="num">2</td><td class="num">3</td><td class="num">6</td><td class="num">9</td><td class="num">9</td><td class="num">0</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>What the bonus does depends on your calling: warriors take 1 less damage per hit at bonus 1, 2 at 5 and 3 at 9; adventurers parry and block more often; shamans get a higher cap on their spirit skills. Fall below your faction's hit-point minimum through deaths and you are out.</p>
+      <p>The <strong>Assassin's game</strong> is a staff-run round: every player kill scores by the victim's combat rating, and the Assassin Statue shows the standings. The casino runs slots at 5 gold a pull, blackjack, and checkers.</p>
+
+      <h2 id="commands">Commands</h2>
+      <p>Seventy-five commands, all typed in the chat box; <kbd>/help</kbd> lists them in game. The ones you will actually use:</p>
+      <div class="table-wrap" style="max-height:none">
+        <table>
+          <thead><tr><th>Command</th><th>Does</th></tr></thead>
+          <tbody>
+            <tr><td>/help</td><td>List every command you have access to</td></tr>
+            <tr><td>/who</td><td>Everyone online</td></tr>
+            <tr><td>/loc</td><td>Screen name, map id and your tile</td></tr>
+            <tr><td>/global &lt;msg&gt;</td><td>Talk to the whole server (silenced in jail)</td></tr>
+            <tr><td>/g &lt;msg&gt;</td><td>Guild chat</td></tr>
+            <tr><td>/w &lt;name&gt; &lt;msg&gt;</td><td>Whisper</td></tr>
+            <tr><td>/me &lt;action&gt;</td><td>Emote: “Name waves”</td></tr>
+            <tr><td>/friends add &lt;name&gt;</td><td>Track up to 50 friends</td></tr>
+            <tr><td>/ignore &lt;name&gt;</td><td>Hide a player's chat and gifts</td></tr>
+            <tr><td>/rep [player]</td><td>Your reputation; negative turns your name red</td></tr>
+            <tr><td>/bio [player]</td><td>Edit or read a profile</td></tr>
+            <tr><td>/faction</td><td>Your faction, leader and time remaining</td></tr>
+            <tr><td>/house</td><td>Buildings you own</td></tr>
+            <tr><td>/balance · /deposit · /withdraw</td><td>Banking, next to a banker</td></tr>
+            <tr><td>/tame · /pet</td><td>Tame a creature, show or dismiss your pet</td></tr>
+            <tr><td>/pickup</td><td>Pick up what is under you</td></tr>
+            <tr><td>/view seamless|classic</td><td>Scrolling world or fixed screens</td></tr>
+            <tr><td>/graphics on|off</td><td>Enhanced or classic art</td></tr>
+            <tr><td>/juice all off</td><td>Turn off screen shake, hit flash and the rest</td></tr>
+            <tr><td>/sky off · /wildlife off</td><td>Hide weather and ambient creatures</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Three phrases are not commands at all: <kbd>quest</kbd>, <kbd>treasure</kbd> and <kbd>who is in power</kbd> — said near the right NPC, they open those systems.</p>
+
+      <h2 id="first">Your first hour</h2>
+      <ol>
+        <li><strong>Read the signs.</strong> They are the tutorial and they cost nothing.</li>
+        <li><strong>Kill slimes until level 3.</strong> They bite for 2–4 and give 14 experience; two can chase you at once, never more.</li>
+        <li><strong>Buy a better weapon.</strong> Star's armory sells short swords; a dagger at 5–6 damage is already double your knife.</li>
+        <li><strong>Bank your gold.</strong> Dying drops what you carry, not what you deposited.</li>
+        <li><strong>Take a quest.</strong> Say “quest” in Star's square — the rewards rotate into real gear.</li>
+        <li><strong>Learn one life skill.</strong> Fishing pays for itself, and Cooking turns the catch into heals no shop can match.</li>
+        <li><strong>Do not swim.</strong> Water is for boats, poles and looking at.</li>
+      </ol>
+
+      <div class="callout">
+        <span class="mark">✦</span>
+        <p>When you are ready for the deep end, the Emberfall Dragon sits at the end of King's Highroad with 4,500 hit points and a greatsword in its drop table. Bring friends, bring arrows, and bring a way home.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/img/brand/mark.png" alt=""><span>Plant Shaman <b>Online</b></span></a>
+        <p style="margin-top:1rem">Timings, formulas and tables are taken from the server's own systems reference for the current build.</p>
+      </div>
+      <div><h5>Guide</h5><a href="guide.html#start">Getting started</a><a href="guide.html#combat">Combat</a><a href="guide.html#skills">Life skills</a><a href="guide.html#commands">Commands</a></div>
+      <div><h5>Compendium</h5><a href="bestiary.html">Bestiary</a><a href="items.html">Items</a><a href="world.html">World atlas</a><a href="world.html#people">People</a></div>
+      <div><h5>At a glance</h5><a href="bestiary.html">49 creatures</a><a href="items.html">425 items</a><a href="world.html">11 regions</a><a href="world.html#factions">Factions</a></div>
+    </div>
+    <div class="footer-bottom">
+      <span>Plant Shaman Online — unofficial world guide</span>
+      <span>Art and game content &copy; their creators</span>
+    </div>
+  </div>
+</footer>
+
+<script type="module">
+  import { initChrome } from "./assets/js/common.js";
+  initChrome();
+</script>
+</body>
+</html>
