@@ -1,6 +1,6 @@
-import { loadJSON, esc, initChrome } from "./common.js";
+import { ASSET, loadJSON, esc, initChrome } from "./common.js";
 
-const state = { sections: [], active: null, query: "" };
+const state = { sections: [], active: null, query: "", icons: {} };
 
 const tabs = document.querySelector("#item-tabs");
 const tableHost = document.querySelector("#item-table");
@@ -10,6 +10,13 @@ function cellClass(header, value) {
   if (/damage|defence|defense|value|level|needs str|str/i.test(header)) return "num";
   if (/^\d+([–-]\d+)?$/.test(String(value).trim())) return "num";
   return "";
+}
+
+function cell(value, index) {
+  if (index !== 0) return esc(value);
+  const icon = state.icons[String(value).toLowerCase()];
+  if (!icon) return esc(value);
+  return `<span class="item-cell"><img src="${esc(ASSET)}${esc(icon.file)}" alt="" loading="lazy" width="28" height="28"><span>${esc(value)}</span></span>`;
 }
 
 function render() {
@@ -25,7 +32,7 @@ function render() {
     .join("");
 
   const body = rows.map((r) => `<tr>${r.map((v, i) =>
-    `<td class="${cellClass(section.columns[i] || "", v)}">${esc(v)}</td>`).join("")}</tr>`).join("");
+    `<td class="${cellClass(section.columns[i] || "", v)}">${cell(v, i)}</td>`).join("")}</tr>`).join("");
 
   tableHost.innerHTML = rows.length
     ? `<div class="table-wrap"><table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>`
@@ -51,7 +58,15 @@ function wire() {
 
 async function main() {
   initChrome();
-  const data = await loadJSON("data/items.json");
+  const [data, iconData] = await Promise.all([
+    loadJSON("data/items.json"),
+    loadJSON(ASSET + "items/icons.json").catch(() => ({ icons: [] })),
+  ]);
+  for (const icon of iconData.icons || []) {
+    for (const key of [icon.name, icon.displayName]) {
+      if (key) state.icons[key.toLowerCase()] = icon;
+    }
+  }
   state.sections = data.sections;
   state.active = data.sections[0]?.id;
 

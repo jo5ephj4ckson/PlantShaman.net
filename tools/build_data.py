@@ -5,8 +5,11 @@ import os
 import re
 from collections import Counter
 
-REF = r"C:/Users/PSNet Cannabis/Downloads/pso-reference-backup"
 GAME = r"C:/Users/PSNet Cannabis/Downloads/plant-shaman-online"
+# npm run docs in the game repo writes the current reference to docs/reference.
+REF = os.path.join(GAME, "docs", "reference")
+if not os.path.isdir(REF):
+    REF = r"C:/Users/PSNet Cannabis/Downloads/pso-reference-backup"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 
@@ -51,10 +54,18 @@ def clean(text):
 
 
 # Entries in monsters.json that the site should not present as creatures:
-# Ratite was cut from the game, and Holy Shield is the spell/item, not a monster.
+# Ratite was cut from the game; Holy Shield, Web and Illusionary Spikes are
+# spells or spell effects, not monsters.
 NOT_MONSTERS = {
     "Ratite": "removed from the game",
     "Holy Shield": "a spell book item and spell, not a creature",
+    "Web": "a spell effect, not a creature",
+    "Illusionary Spikes": "a spell effect, not a creature",
+}
+
+# Correct spellings for names the reference docs misspell.
+DISPLAY_NAMES = {
+    "Assasin": "Assassin",
 }
 
 
@@ -74,8 +85,10 @@ def parse_monsters():
         name = clean(name)
         if not name or name in NOT_MONSTERS:
             continue
+        source_name = name
+        name = DISPLAY_NAMES.get(name, name)
         stats = table_rows(body)
-        row = summary_map.get(name, {})
+        row = summary_map.get(source_name, {})
         entry = {
             "name": name,
             "slug": slug(name),
@@ -121,9 +134,10 @@ def parse_monsters():
                 regions[clean(place)] += 1
         entry["regions"] = [r for r, _ in regions.most_common(4)]
 
-        content = monster_json.get(name, {})
+        content = monster_json.get(source_name, {})
         entry["level"] = content.get("level")
         entry["tier"] = content.get("tier")
+        entry["dynamic"] = bool(content.get("dynamic"))
         entry["chat"] = content.get("chat", [])
         entry["art"] = f"monsters/{slug(name)}.png" if os.path.exists(
             os.path.join(ART, slug(name) + ".png")) else None
@@ -142,12 +156,63 @@ def parse_items():
     out = []
     for title, body in sections.items():
         title = clean(title)
+        if title == "Contents":
+            continue
+        names = [clean(h) for h in re.findall(r"^### (.+)$", body, re.M)]
         rows = table_rows(body)
+        if names:
+            # Per-item sections: rows come from the game's item data.
+            if title == "Food and potions":
+                cols = ["Item", "Effect", "Value"]
+                data = []
+                for n in names:
+                    v = items.get(n) or {}
+                    hp = (v.get("heal") or {}).get("hp")
+                    sp = (v.get("heal") or {}).get("sp")
+                    parts = []
+                    if hp:
+                        parts.append(f"+{hp[0]}-{hp[0] + hp[1] - 1} HP")
+                    if sp:
+                        parts.append(f"+{sp[0]}-{sp[0] + sp[1] - 1} SP")
+                    data.append([n, ", ".join(parts) or "-", str(v.get("value") or 0)])
+            elif title == "Materials and ingredients":
+                cols = ["Item", "Kind", "Value"]
+                data = [[n, (items.get(n) or {}).get("kind") or "-", str((items.get(n) or {}).get("value") or 0)] for n in names]
+            elif title == "Quest and faction items":
+                cols = ["Item", "Kind", "Value"]
+                data = [[n, (items.get(n) or {}).get("kind") or "-", str((items.get(n) or {}).get("value") or 0)] for n in names]
+            elif title == "Deeds":
+                cols = ["Item", "Kind", "Value"]
+                data = [[n, (items.get(n) or {}).get("kind") or "-", str((items.get(n) or {}).get("value") or 0)] for n in names]
+            elif title == "Books":
+                cols = ["Item", "Teaches", "Value"]
+                data = []
+                for n in names:
+                    spell = re.sub(r"\s*(Spell\s+)?[Bb]ook$", "", n).strip()
+                    data.append([n, spell, str((items.get(n) or {}).get("value") or 0)])
+            elif title == "Keys":
+                cols = ["Item", "Kind", "Value"]
+                data = [[n, (items.get(n) or {}).get("kind") or "-", str((items.get(n) or {}).get("value") or 0)] for n in names]
+            else:
+                cols = ["Item", "Kind", "Value"]
+                data = [[n, (items.get(n) or {}).get("kind") or "-", str((items.get(n) or {}).get("value") or 0)] for n in names]
+            out.append({"id": slug(title), "title": title, "columns": cols, "rows": data})
+            continue
         if len(rows) < 2:
             continue
         header = rows[0]
         data = [r for r in rows[1:] if len(r) == len(header)]
-        if not data or "Item" not in header[0]:
+        if not data:
+            continue
+        if "Object" in header[0]:
+            out.append({
+                "id": slug(title),
+                "title": title,
+                "columns": header,
+                "rows": data,
+            })
+            continue
+        if "Item" not in header[0]:
             continue
         if title in ("Weapons and tools", "Armour and accessories"):
             idx = header.index("Value") if "Value" in header else len(header) - 1
@@ -156,7 +221,7 @@ def parse_items():
             for r in data:
                 raw_name = re.sub(r"^\[|\]\(.*$", "", r[0]).lower()
                 lvl = levels.get(raw_name)
-                raw = r[:idx] + ([str(lvl)] if lvl else ["—"]) + r[idx:]
+                raw = r[:idx] + ([str(lvl)] if lvl else ["-"]) + r[idx:]
                 upgraded.append(raw)
             data = upgraded
         out.append({
@@ -165,47 +230,6 @@ def parse_items():
             "columns": header,
             "rows": data,
         })
-
-    def simple(kind, title, extra=None):
-        names = sorted(n for n, v in items.items() if v.get("kind") == kind)
-        rows = []
-        for n in names:
-            v = items[n]
-            if kind == "consumable":
-                heal = v.get("heal") or {}
-                hp = heal.get("hp")
-                effect = f"+{hp[0]}-{hp[0] + hp[1] - 1} HP" if hp else "—"
-                rows.append([n, effect, str(v.get("value") or 0)])
-            else:
-                rows.append([n, "Yes" if v.get("stackable") else "No", str(v.get("value") or 0)])
-        if rows:
-            out.append({
-                "id": slug(title),
-                "title": title,
-                "columns": ["Item", "Effect" if kind == "consumable" else "Stacks", "Value"],
-                "rows": rows,
-            })
-
-    # spell books: Holy Shield and friends are items that teach a spell
-    books = []
-    for n in sorted(n for n, v in items.items() if v.get("kind") == "misc"):
-        if not n.endswith("Book") and not n.endswith("Spell Book"):
-            continue
-        spell = re.sub(r"\s*(Spell\s+)?Book$", "", n).strip()
-        books.append([n, spell, str(items[n].get("value") or 0)])
-    if books:
-        out.append({
-            "id": "spell-books",
-            "title": "Spell books",
-            "columns": ["Item", "Teaches", "Value"],
-            "rows": books,
-        })
-
-    simple("consumable", "Food and potions")
-    simple("material", "Materials and ingredients")
-    simple("key", "Keys")
-    simple("ammo", "Ammunition")
-    simple("tool", "Tools")
     return {"sections": out}
 
 
@@ -214,17 +238,31 @@ REGION_ART = {
     "palm": "regions/palm.png",
     "plantsville": "regions/plantsville.png",
     "guarania": "regions/guarania.png",
+    "emberfall": "regions/emberfall-map.png",
+}
+
+REGION_SCENE = {
+    slug: f"screens/world/regions/{slug}.jpg"
+    for slug in ("armory", "city", "emberfall", "guarania", "palm", "paradise",
+                 "plantsville", "river", "sewers", "star", "trade")
+}
+
+# NPCs whose art files use a different spelling from the display name.
+NPC_ART_ALIASES = {
+    "Krista": "christa",
+    "Mirra": "mira",
+    "Qieros": "qeiros",
 }
 
 REGION_COPY = {
-    "star": ("Starting Vale", "Where every new shaman wakes. Star town holds the chapel, bank, farm, fishing docks and the first shops, and the forest and Westmarch Road outside it are the tutorial hunting grounds."),
+    "star": ("The High Town", "A northern town far from Spawn Point, with a chapel, bank, farm, fishing docks and shops around the Star Forest. Its wilds are high-level hunting grounds."),
     "plantsville": ("Farming Country", "Thatch, orchards and lumber yards. Plantsville is the farming and carpentry heart of the world, with soil to till, trees to fell and a prison nobody talks about."),
-    "guarania": ("The Old Kingdom", "Guarania's mall, bridge and outskirts are the busiest crossroads in the game — a walled town of merchants, an alchemist, a blacksmith and the road to the Royal Castle."),
+    "guarania": ("The Old Kingdom", "Guarania's mall, bridge and outskirts are the busiest crossroads in the game: a walled town of merchants, an alchemist, a blacksmith and the road to the Royal Castle."),
     "palm": ("Palm City", "White sand, docks and a merchant quarter. Palm is where the boats come in, the trading is sharpest and the monsters are a step above the mainland."),
     "trade": ("Trade Road", "The long haul between towns: caravans, bandits and the roadside camps that grew up around them."),
     "river": ("The River Strait", "Water, reeds and the ferry crossings. Boats and battleships launch here, and fishing is the local trade."),
     "city": ("The City", "Cobbled streets, lamps and five kinds of trouble after dark. The city's alleys hide more than the guards admit."),
-    "emberfall": ("Emberfall", "Ash, obsidian and things that were dragons. Emberfall is the endgame region — the Emberfall Dragon and its brood guard the best gear in the game."),
+    "emberfall": ("Emberfall", "Ash, obsidian and things that were dragons. Emberfall is the endgame region: the Emberfall Dragon and its brood guard the best gear in the game."),
     "sewers": ("The Sewers", "Brick tunnels under the towns, thick with rats, slimes and worse. Benolio the healer keeps a post down here for a reason."),
     "paradise": ("Paradise", "An island of palms and warm water reached by boat. Quiet, pretty, and full of creatures that would like to keep it that way."),
     "armory": ("The Armory", "Racks, anvils and the smell of oil. The armory quarter is where smiths repair damaged gear and fighters compare blades."),
@@ -252,6 +290,7 @@ def parse_world():
         if key not in REGION_COPY:
             continue
         art = REGION_ART.get(key)
+        scene = REGION_SCENE.get(key)
         title, copy = REGION_COPY.get(key, (name, ""))
         regions.append({
             "name": name,
@@ -263,6 +302,7 @@ def parse_world():
             "monsters": int(d.get("monsters", 0)),
             "npcs": int(d.get("npcs", 0)),
             "art": art if art and os.path.exists(os.path.join(ROOT, "assets", "img", art)) else None,
+            "scene": scene if scene and os.path.exists(os.path.join(ROOT, "assets", "img", scene)) else None,
         })
 
     for region in regions:
@@ -329,7 +369,8 @@ def parse_world():
                 continue
             if place not in places:
                 places.append(place)
-        art_path = os.path.join(ROOT, "assets", "img", "npc", slug(name) + ".png")
+        art_slug = NPC_ART_ALIASES.get(name, slug(name))
+        art_path = os.path.join(ROOT, "assets", "img", "npc", art_slug + ".png")
 
         # per-NPC section: current quest, spoken line, shop stock
         body = npc_sections.get(name, "")
@@ -367,7 +408,7 @@ def parse_world():
             "talk": talk,
             "sells": sells,
             "buys": buys,
-            "art": f"npc/{slug(name)}.png" if os.path.exists(art_path) else None,
+            "art": f"npc/{art_slug}.png" if os.path.exists(art_path) else None,
         })
     return {"regions": regions, "npcs": npcs}
 

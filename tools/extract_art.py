@@ -355,7 +355,7 @@ def portrait_from_fx(folder, height=420):
 SHEETS = {
     "Adventurer Faction Member": "Adventurer_Faction_Member_Sheet.png",
     "Angela": "Angela_Sheet.png",
-    "Assasin": "Assasin_Sheet.png",
+    "Assassin": "Assasin_Sheet.png",
     "Centaur": "Centaur_Sheet.png",
     "Corin": "Corin_Sheet.png",
     "Cow": "Cow_Sheet.png",
@@ -416,8 +416,7 @@ SINGLE_ALPHA = {
 
 SINGLE_FILES = {
     "Hellhound": ("file", os.path.join(CA, "Hellhound_N.jpg")),
-    "Web": ("fx", "web"),
-    "Illusionary Spikes": ("fx", "illusionary-spikes"),
+    # Web and Illusionary Spikes are spell effects (fx-hd), not creatures.
 }
 
 NPCS = [

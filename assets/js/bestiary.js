@@ -8,7 +8,7 @@ const modal = document.querySelector("#beast-modal");
 const modalBody = document.querySelector("#beast-modal-body");
 
 function odds(chance) {
-  if (!chance) return "—";
+  if (!chance) return "-";
   return chance === 1 ? "always" : `1 in ${chance}`;
 }
 
@@ -30,7 +30,7 @@ function card(m) {
     <div class="meta">
       <h3>${esc(m.name)}</h3>
       <div class="line">
-        <span>Lv ${m.level ?? "—"}</span>
+        <span>Lv ${m.level ?? "-"}</span>
         <span>${m.hp} HP</span>
         <span>${m.exp} XP</span>
       </div>
@@ -70,10 +70,10 @@ function openModal(slug) {
 
   const drops = m.drops.length
     ? m.drops.map((d) => `<div class="drop-row"><span>${esc(d.item)}</span><span class="odds">${odds(d.chance)}</span></div>`).join("")
-    : `<div class="drop-row"><span>Nothing</span><span class="odds">—</span></div>`;
+    : `<div class="drop-row"><span>Nothing</span><span class="odds">-</span></div>`;
 
   const damage = Object.keys(m.damage || {}).length
-    ? `<h4>Damage taken, by your armour</h4>
+    ? `<h4>Damage taken at each armour value</h4>
        <div class="tag-list">${Object.entries(m.damage).map(([armour, range]) =>
          `<span class="tag">armour ${armour}: ${esc(range)}</span>`).join("")}</div>`
     : "";
@@ -81,7 +81,7 @@ function openModal(slug) {
   const shown = m.regions.filter((r) => !/^admin/i.test(r));
   const regions = shown.length
     ? `<h4>Found in</h4><div class="tag-list">${shown.map((r) => `<span class="tag">${esc(r)}</span>`).join("")}</div>`
-    : `<p class="small muted">Not placed in the world &mdash; summoned by staff, quests or faction swaps.</p>`;
+    : `<p class="small muted">Not found in the wild: these creatures appear only through quests, faction changes or the game's staff.</p>`;
 
   modalBody.innerHTML = `
     <div class="modal-grid">
@@ -89,14 +89,13 @@ function openModal(slug) {
       <div class="modal-main">
         <p class="kicker">${esc(tierLabel(m))}</p>
         <h2>${esc(m.name)}</h2>
-        <p class="small muted">${esc(m.behaviour || (m.aggressive ? "Aggressive" : "Passive"))}</p>
+        <p class="small muted">${m.aggressive ? "Aggressive: attacks travellers who come too close." : "Passive: keeps to itself unless attacked."}</p>
         <div class="stat-grid">
-          <div><span>Level</span><b>${m.level ?? "—"}</b></div>
+          <div><span>Level</span><b>${m.level ?? "-"}</b></div>
           <div><span>Hit points</span><b>${m.hp}</b></div>
           <div><span>Attack</span><b>${m.attack}</b></div>
           <div><span>Defence</span><b>${m.defense}</b></div>
           <div><span>Experience</span><b>${m.exp}</b></div>
-          <div><span>Spawn points</span><b>${m.spawns}</b></div>
         </div>
         ${m.chat && m.chat.length ? `<blockquote class="quote">“${esc(m.chat[0])}”</blockquote>` : ""}
         ${damage}

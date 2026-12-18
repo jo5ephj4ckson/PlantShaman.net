@@ -25,36 +25,9 @@
    ],
    "level": 1,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/cow.png"
-  },
-  {
-   "name": "Illusionary Spikes",
-   "slug": "illusionary-spikes",
-   "hp": 60,
-   "attack": 29,
-   "defense": 1,
-   "exp": 5,
-   "aggressive": true,
-   "notices": "5 tiles",
-   "spawns": 0,
-   "size": "1 tile",
-   "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
-   "drops": [],
-   "damage": {
-    "0": "30\u201332",
-    "5": "25\u201327",
-    "10": "20\u201322",
-    "20": "10\u201312",
-    "30": "1\u20133"
-   },
-   "regions": [
-    "admin /spawn, faction swaps or quests only"
-   ],
-   "level": 1,
-   "tier": 1,
-   "chat": [],
-   "art": "monsters/illusionary-spikes.png"
   },
   {
    "name": "Pig",
@@ -81,16 +54,17 @@
    ],
    "level": 1,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/pig.png"
   },
   {
    "name": "Slime",
    "slug": "slime",
-   "hp": 14,
-   "attack": 1,
-   "defense": 2,
-   "exp": 14,
+   "hp": 10,
+   "attack": 5,
+   "defense": 3,
+   "exp": 10,
    "aggressive": true,
    "notices": "3 tiles",
    "spawns": 298,
@@ -111,19 +85,15 @@
     },
     {
      "item": "Leather Cap",
-     "chance": 30
-    },
-    {
-     "item": "Small Shield",
-     "chance": 50
+     "chance": 20
     },
     {
      "item": "Leather Armor",
-     "chance": 80
+     "chance": 25
     }
    ],
    "damage": {
-    "0": "2\u20134",
+    "0": "6\u20138",
     "5": "1\u20133",
     "10": "1\u20133",
     "20": "1\u20133",
@@ -137,46 +107,19 @@
    ],
    "level": 1,
    "tier": 1,
+   "dynamic": false,
    "chat": [
     "oobligoogliboo!"
    ],
    "art": "monsters/slime.png"
   },
   {
-   "name": "Web",
-   "slug": "web",
-   "hp": 80,
-   "attack": 5,
-   "defense": 1,
-   "exp": 5,
-   "aggressive": true,
-   "notices": "5 tiles",
-   "spawns": 0,
-   "size": "1 tile",
-   "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
-   "drops": [],
-   "damage": {
-    "0": "6\u20138",
-    "5": "1\u20133",
-    "10": "1\u20133",
-    "20": "1\u20133",
-    "30": "1\u20133"
-   },
-   "regions": [
-    "admin /spawn, faction swaps or quests only"
-   ],
-   "level": 1,
-   "tier": 1,
-   "chat": [],
-   "art": "monsters/web.png"
-  },
-  {
    "name": "Giant Rat",
    "slug": "giant-rat",
-   "hp": 15,
-   "attack": 3,
+   "hp": 12,
+   "attack": 6,
    "defense": 3,
-   "exp": 15,
+   "exp": 28,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 171,
@@ -184,8 +127,8 @@
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [],
    "damage": {
-    "0": "4\u20136",
-    "5": "1\u20133",
+    "0": "7\u20139",
+    "5": "2\u20134",
     "10": "1\u20133",
     "20": "1\u20133",
     "30": "1\u20133"
@@ -198,60 +141,9 @@
    ],
    "level": 2,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/giant-rat.png"
-  },
-  {
-   "name": "Wolf",
-   "slug": "wolf",
-   "hp": 21,
-   "attack": 3,
-   "defense": 4,
-   "exp": 22,
-   "aggressive": true,
-   "notices": "5 tiles",
-   "spawns": 530,
-   "size": "1 tile",
-   "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
-   "drops": [
-    {
-     "item": "10 Gold",
-     "chance": 2
-    },
-    {
-     "item": "15 Gold",
-     "chance": 2
-    },
-    {
-     "item": "Leather Boots",
-     "chance": 20
-    },
-    {
-     "item": "Dagger",
-     "chance": 30
-    },
-    {
-     "item": "Ruby Ring",
-     "chance": 150
-    }
-   ],
-   "damage": {
-    "0": "4\u20136",
-    "5": "1\u20133",
-    "10": "1\u20133",
-    "20": "1\u20133",
-    "30": "1\u20133"
-   },
-   "regions": [
-    "Westmarch Road",
-    "Saltmarsh Way",
-    "Greenway",
-    "Northwood Trail"
-   ],
-   "level": 2,
-   "tier": 1,
-   "chat": [],
-   "art": "monsters/wolf.png"
   },
   {
    "name": "Angela",
@@ -276,6 +168,7 @@
    "regions": [],
    "level": 3,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/angela.png"
   },
@@ -302,6 +195,7 @@
    "regions": [],
    "level": 3,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/corin.png"
   },
@@ -349,11 +243,12 @@
    "regions": [
     "Palm Tavern and Alchemist",
     "Palm Office and Guild Center",
-    "Palm Archery Supplier and Hardware Store",
-    "Palm Bank"
+    "Palm Bank",
+    "Palm Farm Supplies"
    ],
    "level": 3,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/officer.png"
   },
@@ -378,21 +273,71 @@
     "30": "6\u20138"
    },
    "regions": [
-    "The Royal Chamer",
+    "The Royal Chamber",
     "Guarania's Abandoned castle"
    ],
    "level": 3,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/trianus.png"
   },
   {
+   "name": "Wolf",
+   "slug": "wolf",
+   "hp": 14,
+   "attack": 7,
+   "defense": 3,
+   "exp": 52,
+   "aggressive": true,
+   "notices": "5 tiles",
+   "spawns": 530,
+   "size": "1 tile",
+   "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
+   "drops": [
+    {
+     "item": "10 Gold",
+     "chance": 2
+    },
+    {
+     "item": "15 Gold",
+     "chance": 2
+    },
+    {
+     "item": "Leather Boots",
+     "chance": 20
+    },
+    {
+     "item": "Dagger",
+     "chance": 20
+    }
+   ],
+   "damage": {
+    "0": "8\u201310",
+    "5": "3\u20135",
+    "10": "1\u20133",
+    "20": "1\u20133",
+    "30": "1\u20133"
+   },
+   "regions": [
+    "Westmarch Road",
+    "Saltmarsh Way",
+    "Greenway",
+    "Northwood Trail"
+   ],
+   "level": 3,
+   "tier": 1,
+   "dynamic": false,
+   "chat": [],
+   "art": "monsters/wolf.png"
+  },
+  {
    "name": "Imp",
    "slug": "imp",
-   "hp": 24,
-   "attack": 5,
-   "defense": 9,
-   "exp": 38,
+   "hp": 20,
+   "attack": 9,
+   "defense": 4,
+   "exp": 112,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 220,
@@ -413,7 +358,7 @@
     },
     {
      "item": "Leather Armor",
-     "chance": 30
+     "chance": 20
     },
     {
      "item": "Damaged Armor",
@@ -425,12 +370,12 @@
     },
     {
      "item": "Short Sword",
-     "chance": 40
+     "chance": 125
     }
    ],
    "damage": {
-    "0": "6\u20138",
-    "5": "1\u20133",
+    "0": "10\u201312",
+    "5": "5\u20137",
     "10": "1\u20133",
     "20": "1\u20133",
     "30": "1\u20133"
@@ -441,8 +386,9 @@
     "Berkana Road",
     "Northwood Trail"
    ],
-   "level": 4,
+   "level": 5,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/imp.png"
   },
@@ -450,9 +396,9 @@
    "name": "Orc",
    "slug": "orc",
    "hp": 26,
-   "attack": 5,
-   "defense": 6,
-   "exp": 44,
+   "attack": 11,
+   "defense": 4,
+   "exp": 185,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 759,
@@ -473,7 +419,7 @@
     },
     {
      "item": "Chain Armor",
-     "chance": 30
+     "chance": 80
     },
     {
      "item": "Damaged Armor",
@@ -485,13 +431,13 @@
     },
     {
      "item": "Long Sword",
-     "chance": 40
+     "chance": 200
     }
    ],
    "damage": {
-    "0": "6\u20138",
-    "5": "1\u20133",
-    "10": "1\u20133",
+    "0": "12\u201314",
+    "5": "7\u20139",
+    "10": "2\u20134",
     "20": "1\u20133",
     "30": "1\u20133"
    },
@@ -501,18 +447,19 @@
     "Berkana Road",
     "Guarania Outskirts"
    ],
-   "level": 5,
+   "level": 7,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/orc.png"
   },
   {
    "name": "Cyclops",
    "slug": "cyclops",
-   "hp": 38,
-   "attack": 8,
-   "defense": 9,
-   "exp": 59,
+   "hp": 33,
+   "attack": 13,
+   "defense": 5,
+   "exp": 270,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 285,
@@ -537,17 +484,17 @@
     },
     {
      "item": "Chain Boots",
-     "chance": 50
+     "chance": 20
     },
     {
      "item": "Chain Helm",
-     "chance": 40
+     "chance": 20
     }
    ],
    "damage": {
-    "0": "9\u201311",
-    "5": "4\u20136",
-    "10": "1\u20133",
+    "0": "14\u201316",
+    "5": "9\u201311",
+    "10": "4\u20136",
     "20": "1\u20133",
     "30": "1\u20133"
    },
@@ -557,18 +504,19 @@
     "Saltmarsh Way",
     "King's Highroad"
    ],
-   "level": 6,
+   "level": 9,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/cyclops.png"
   },
   {
    "name": "Squid",
    "slug": "squid",
-   "hp": 122,
-   "attack": 20,
-   "defense": 10,
-   "exp": 60,
+   "hp": 37,
+   "attack": 14,
+   "defense": 5,
+   "exp": 316,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 0,
@@ -585,27 +533,28 @@
     }
    ],
    "damage": {
-    "0": "21\u201323",
-    "5": "16\u201318",
-    "10": "11\u201313",
+    "0": "15\u201317",
+    "5": "10\u201312",
+    "10": "5\u20137",
     "20": "1\u20133",
     "30": "1\u20133"
    },
    "regions": [
     "admin /spawn, faction swaps or quests only"
    ],
-   "level": 6,
+   "level": 10,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/squid.png"
   },
   {
    "name": "Elf",
    "slug": "elf",
-   "hp": 44,
-   "attack": 14,
-   "defense": 10,
-   "exp": 65,
+   "hp": 42,
+   "attack": 15,
+   "defense": 5,
+   "exp": 365,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 173,
@@ -622,7 +571,7 @@
     },
     {
      "item": "Wooden Crossbow",
-     "chance": 50
+     "chance": 100
     },
     {
      "item": "Ring Of Quickness",
@@ -630,13 +579,13 @@
     },
     {
      "item": "Red Arrows",
-     "chance": 80
+     "chance": 20
     }
    ],
    "damage": {
-    "0": "15\u201317",
-    "5": "10\u201312",
-    "10": "5\u20137",
+    "0": "16\u201318",
+    "5": "11\u201313",
+    "10": "6\u20138",
     "20": "1\u20133",
     "30": "1\u20133"
    },
@@ -646,8 +595,9 @@
     "Saltmarsh Way",
     "Berkana Road"
    ],
-   "level": 7,
+   "level": 11,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/elf.png"
   },
@@ -655,9 +605,9 @@
    "name": "Poison Frog",
    "slug": "poison-frog",
    "hp": 47,
-   "attack": 14,
-   "defense": 8,
-   "exp": 70,
+   "attack": 16,
+   "defense": 6,
+   "exp": 416,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 342,
@@ -673,26 +623,18 @@
      "chance": 4
     },
     {
-     "item": "Chain Boots",
-     "chance": 40
-    },
-    {
      "item": "Wooden Bow",
-     "chance": 50
+     "chance": 60
     },
     {
      "item": "Wooden Staff",
      "chance": 30
-    },
-    {
-     "item": "Broad Sword",
-     "chance": 150
     }
    ],
    "damage": {
-    "0": "15\u201317",
-    "5": "10\u201312",
-    "10": "5\u20137",
+    "0": "17\u201319",
+    "5": "12\u201314",
+    "10": "7\u20139",
     "20": "1\u20133",
     "30": "1\u20133"
    },
@@ -702,18 +644,19 @@
     "Sunward Road",
     "Saltmarsh Way"
    ],
-   "level": 7,
+   "level": 12,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/poison-frog.png"
   },
   {
    "name": "Shark",
    "slug": "shark",
-   "hp": 150,
-   "attack": 36,
-   "defense": 10,
-   "exp": 70,
+   "hp": 52,
+   "attack": 17,
+   "defense": 6,
+   "exp": 469,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 4,
@@ -754,25 +697,26 @@
     }
    ],
    "damage": {
-    "0": "37\u201339",
-    "5": "32\u201334",
-    "10": "27\u201329",
-    "20": "17\u201319",
-    "30": "7\u20139"
+    "0": "18\u201320",
+    "5": "13\u201315",
+    "10": "8\u201310",
+    "20": "1\u20133",
+    "30": "1\u20133"
    },
    "regions": [],
-   "level": 7,
+   "level": 13,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/shark.png"
   },
   {
    "name": "Mega Slime",
    "slug": "mega-slime",
-   "hp": 54,
-   "attack": 15,
-   "defense": 10,
-   "exp": 72,
+   "hp": 64,
+   "attack": 19,
+   "defense": 7,
+   "exp": 581,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 112,
@@ -797,35 +741,36 @@
     },
     {
      "item": "Steel Shield",
-     "chance": 90
+     "chance": 20
     },
     {
      "item": "Plate Helm",
-     "chance": 60
+     "chance": 20
     }
    ],
    "damage": {
-    "0": "16\u201318",
-    "5": "11\u201313",
-    "10": "6\u20138",
+    "0": "20\u201322",
+    "5": "15\u201317",
+    "10": "10\u201312",
     "20": "1\u20133",
     "30": "1\u20133"
    },
    "regions": [
     "Guarania Plains"
    ],
-   "level": 8,
+   "level": 15,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/mega-slime.png"
   },
   {
    "name": "Zombie",
    "slug": "zombie",
-   "hp": 67,
-   "attack": 18,
-   "defense": 8,
-   "exp": 78,
+   "hp": 70,
+   "attack": 20,
+   "defense": 7,
+   "exp": 640,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 24,
@@ -846,21 +791,17 @@
     },
     {
      "item": "Necromancer's Robe",
-     "chance": 80
-    },
-    {
-     "item": "Dark Sword",
-     "chance": 100
+     "chance": 20
     },
     {
      "item": "Plate Armor",
-     "chance": 50
+     "chance": 125
     }
    ],
    "damage": {
-    "0": "19\u201321",
-    "5": "14\u201316",
-    "10": "9\u201311",
+    "0": "21\u201323",
+    "5": "16\u201318",
+    "10": "11\u201313",
     "20": "1\u20133",
     "30": "1\u20133"
    },
@@ -870,18 +811,19 @@
     "Sewers..",
     "Paradise"
    ],
-   "level": 8,
+   "level": 16,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/zombie.png"
   },
   {
    "name": "Adventurer Faction Member",
    "slug": "adventurer-faction-member",
-   "hp": 70,
-   "attack": 17,
-   "defense": 13,
-   "exp": 80,
+   "hp": 76,
+   "attack": 22,
+   "defense": 7,
+   "exp": 701,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 41,
@@ -898,10 +840,10 @@
     }
    ],
    "damage": {
-    "0": "18\u201320",
-    "5": "13\u201315",
-    "10": "8\u201310",
-    "20": "1\u20133",
+    "0": "23\u201325",
+    "5": "18\u201320",
+    "10": "13\u201315",
+    "20": "3\u20135",
     "30": "1\u20133"
    },
    "regions": [
@@ -910,122 +852,19 @@
     "The Dormitory",
     "The Laundry Room"
    ],
-   "level": 9,
+   "level": 17,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/adventurer-faction-member.png"
   },
   {
-   "name": "Gazer",
-   "slug": "gazer",
-   "hp": 82,
-   "attack": 19,
-   "defense": 15,
-   "exp": 85,
-   "aggressive": true,
-   "notices": "5 tiles",
-   "spawns": 61,
-   "size": "1 tile",
-   "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
-   "drops": [
-    {
-     "item": "20 Gold",
-     "chance": 2
-    },
-    {
-     "item": "40 Gold",
-     "chance": 8
-    },
-    {
-     "item": "White Robe",
-     "chance": 80
-    },
-    {
-     "item": "Titanium Armor",
-     "chance": 120
-    },
-    {
-     "item": "Parry book",
-     "chance": 400
-    }
-   ],
-   "damage": {
-    "0": "20\u201322",
-    "5": "15\u201317",
-    "10": "10\u201312",
-    "20": "1\u20133",
-    "30": "1\u20133"
-   },
-   "regions": [
-    "Stoneback Mines",
-    "( blank",
-    "Sandworm Caverns",
-    "Saltmarsh Way Hollow"
-   ],
-   "level": 9,
-   "tier": 1,
-   "chat": [],
-   "art": "monsters/gazer.png"
-  },
-  {
-   "name": "Lizard Warrior",
-   "slug": "lizard-warrior",
-   "hp": 82,
-   "attack": 25,
-   "defense": 11,
-   "exp": 87,
-   "aggressive": true,
-   "notices": "5 tiles",
-   "spawns": 199,
-   "size": "1 tile",
-   "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
-   "drops": [
-    {
-     "item": "20 Gold",
-     "chance": 2
-    },
-    {
-     "item": "50 Gold",
-     "chance": 4
-    },
-    {
-     "item": "Steel Shield",
-     "chance": 75
-    },
-    {
-     "item": "Damaged Helm",
-     "chance": null
-    },
-    {
-     "item": "Plate",
-     "chance": 80
-    }
-   ],
-   "damage": {
-    "0": "26\u201328",
-    "5": "21\u201323",
-    "10": "16\u201318",
-    "20": "6\u20138",
-    "30": "1\u20133"
-   },
-   "regions": [
-    "Sunward Road",
-    "King's Highroad",
-    "Coastline Path",
-    "Guarania Outskirts"
-   ],
-   "level": 9,
-   "tier": 1,
-   "chat": [],
-   "art": "monsters/lizard-warrior.png"
-  },
-  {
    "name": "Shaman Faction Member",
    "slug": "shaman-faction-member",
-   "hp": 70,
-   "attack": 17,
-   "defense": 13,
-   "exp": 80,
+   "hp": 76,
+   "attack": 22,
+   "defense": 7,
+   "exp": 701,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 37,
@@ -1042,10 +881,10 @@
     }
    ],
    "damage": {
-    "0": "18\u201320",
-    "5": "13\u201315",
-    "10": "8\u201310",
-    "20": "1\u20133",
+    "0": "23\u201325",
+    "5": "18\u201320",
+    "10": "13\u201315",
+    "20": "3\u20135",
     "30": "1\u20133"
    },
    "regions": [
@@ -1054,18 +893,19 @@
     "Armory",
     "Library"
    ],
-   "level": 9,
+   "level": 17,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/shaman-faction-member.png"
   },
   {
    "name": "Skeleton",
    "slug": "skeleton",
-   "hp": 69,
-   "attack": 28,
-   "defense": 9,
-   "exp": 80,
+   "hp": 76,
+   "attack": 22,
+   "defense": 7,
+   "exp": 701,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 117,
@@ -1081,23 +921,19 @@
      "chance": 3
     },
     {
-     "item": "Dark Scimitar",
-     "chance": 50
-    },
-    {
      "item": "Steel Staff",
-     "chance": 40
+     "chance": 150
     },
     {
      "item": "Steel Bow",
-     "chance": 80
+     "chance": 400
     }
    ],
    "damage": {
-    "0": "29\u201331",
-    "5": "24\u201326",
-    "10": "19\u201321",
-    "20": "9\u201311",
+    "0": "23\u201325",
+    "5": "18\u201320",
+    "10": "13\u201315",
+    "20": "3\u20135",
     "30": "1\u20133"
    },
    "regions": [
@@ -1106,18 +942,19 @@
     "Sandworm Caverns",
     "Guarania Outskirts"
    ],
-   "level": 9,
+   "level": 17,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/skeleton.png"
   },
   {
    "name": "Warrior Faction Member",
    "slug": "warrior-faction-member",
-   "hp": 70,
-   "attack": 17,
-   "defense": 13,
-   "exp": 80,
+   "hp": 76,
+   "attack": 22,
+   "defense": 7,
+   "exp": 701,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 41,
@@ -1134,10 +971,10 @@
     }
    ],
    "damage": {
-    "0": "18\u201320",
-    "5": "13\u201315",
-    "10": "8\u201310",
-    "20": "1\u20133",
+    "0": "23\u201325",
+    "5": "18\u201320",
+    "10": "13\u201315",
+    "20": "3\u20135",
     "30": "1\u20133"
    },
    "regions": [
@@ -1145,18 +982,121 @@
     "The Winery",
     "Bank"
    ],
-   "level": 9,
+   "level": 17,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/warrior-faction-member.png"
   },
   {
+   "name": "Gazer",
+   "slug": "gazer",
+   "hp": 83,
+   "attack": 23,
+   "defense": 8,
+   "exp": 764,
+   "aggressive": true,
+   "notices": "5 tiles",
+   "spawns": 61,
+   "size": "1 tile",
+   "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
+   "drops": [
+    {
+     "item": "20 Gold",
+     "chance": 2
+    },
+    {
+     "item": "40 Gold",
+     "chance": 8
+    },
+    {
+     "item": "White Robe",
+     "chance": 20
+    },
+    {
+     "item": "Parry book",
+     "chance": 400
+    }
+   ],
+   "damage": {
+    "0": "24\u201326",
+    "5": "19\u201321",
+    "10": "14\u201316",
+    "20": "4\u20136",
+    "30": "1\u20133"
+   },
+   "regions": [
+    "Stoneback Mines",
+    "( blank",
+    "Sandworm Caverns",
+    "Saltmarsh Way Hollow"
+   ],
+   "level": 18,
+   "tier": 1,
+   "dynamic": false,
+   "chat": [],
+   "art": "monsters/gazer.png"
+  },
+  {
+   "name": "Lizard Warrior",
+   "slug": "lizard-warrior",
+   "hp": 90,
+   "attack": 24,
+   "defense": 8,
+   "exp": 828,
+   "aggressive": true,
+   "notices": "5 tiles",
+   "spawns": 194,
+   "size": "1 tile",
+   "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
+   "drops": [
+    {
+     "item": "20 Gold",
+     "chance": 2
+    },
+    {
+     "item": "50 Gold",
+     "chance": 4
+    },
+    {
+     "item": "Steel Shield",
+     "chance": 20
+    },
+    {
+     "item": "Damaged Helm",
+     "chance": null
+    },
+    {
+     "item": "Plate",
+     "chance": 80
+    }
+   ],
+   "damage": {
+    "0": "25\u201327",
+    "5": "20\u201322",
+    "10": "15\u201317",
+    "20": "5\u20137",
+    "30": "1\u20133"
+   },
+   "regions": [
+    "Sunward Road",
+    "King's Highroad",
+    "Coastline Path",
+    "Guarania Outskirts"
+   ],
+   "level": 19,
+   "tier": 1,
+   "dynamic": false,
+   "chat": [],
+   "art": "monsters/lizard-warrior.png"
+  },
+  {
    "name": "Death",
    "slug": "death",
-   "hp": 96,
-   "attack": 23,
-   "defense": 13,
-   "exp": 90,
+   "hp": 105,
+   "attack": 26,
+   "defense": 9,
+   "exp": 962,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 111,
@@ -1173,14 +1113,14 @@
     },
     {
      "item": "White Robe",
-     "chance": 80
+     "chance": 20
     }
    ],
    "damage": {
-    "0": "24\u201326",
-    "5": "19\u201321",
-    "10": "14\u201316",
-    "20": "4\u20136",
+    "0": "27\u201329",
+    "5": "22\u201324",
+    "10": "17\u201319",
+    "20": "7\u20139",
     "30": "1\u20133"
    },
    "regions": [
@@ -1189,18 +1129,19 @@
     "Guarania Outskirts",
     "Sandworm Caverns"
    ],
-   "level": 10,
+   "level": 21,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/death.png"
   },
   {
    "name": "Dwarf",
    "slug": "dwarf",
-   "hp": 94,
+   "hp": 113,
    "attack": 27,
-   "defense": 7,
-   "exp": 89,
+   "defense": 9,
+   "exp": 1032,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 23,
@@ -1217,7 +1158,7 @@
     },
     {
      "item": "Plate Boots",
-     "chance": 100
+     "chance": 25
     }
    ],
    "damage": {
@@ -1233,18 +1174,19 @@
     "Sewers..",
     "Sewers..."
    ],
-   "level": 10,
+   "level": 22,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/dwarf.png"
   },
   {
    "name": "Orc Lord",
    "slug": "orc-lord",
-   "hp": 90,
-   "attack": 21,
-   "defense": 19,
-   "exp": 90,
+   "hp": 122,
+   "attack": 28,
+   "defense": 9,
+   "exp": 1103,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 250,
@@ -1281,10 +1223,10 @@
     }
    ],
    "damage": {
-    "0": "22\u201324",
-    "5": "17\u201319",
-    "10": "12\u201314",
-    "20": "2\u20134",
+    "0": "29\u201331",
+    "5": "24\u201326",
+    "10": "19\u201321",
+    "20": "9\u201311",
     "30": "1\u20133"
    },
    "regions": [
@@ -1293,18 +1235,19 @@
     "Saltmarsh Way",
     "King's Highroad"
    ],
-   "level": 10,
+   "level": 23,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/orc-lord.png"
   },
   {
    "name": "Snared Loah",
    "slug": "snared-loah",
-   "hp": 70,
-   "attack": 18,
-   "defense": 19,
-   "exp": 90,
+   "hp": 130,
+   "attack": 29,
+   "defense": 10,
+   "exp": 1176,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 0,
@@ -1321,7 +1264,7 @@
     },
     {
      "item": "Plate Boots",
-     "chance": 50
+     "chance": 25
     },
     {
      "item": "Watermelon",
@@ -1333,31 +1276,32 @@
     },
     {
      "item": "Blue Arrows",
-     "chance": 30
+     "chance": 125
     }
    ],
    "damage": {
-    "0": "19\u201321",
-    "5": "14\u201316",
-    "10": "9\u201311",
-    "20": "1\u20133",
+    "0": "30\u201332",
+    "5": "25\u201327",
+    "10": "20\u201322",
+    "20": "10\u201312",
     "30": "1\u20133"
    },
    "regions": [
     "admin /spawn, faction swaps or quests only"
    ],
-   "level": 10,
+   "level": 24,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/snared-loah.png"
   },
   {
    "name": "Ghost",
    "slug": "ghost",
-   "hp": 102,
-   "attack": 19,
+   "hp": 158,
+   "attack": 32,
    "defense": 11,
-   "exp": 115,
+   "exp": 1403,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 26,
@@ -1370,28 +1314,29 @@
     }
    ],
    "damage": {
-    "0": "20\u201322",
-    "5": "15\u201317",
-    "10": "10\u201312",
-    "20": "1\u20133",
-    "30": "1\u20133"
+    "0": "33\u201335",
+    "5": "28\u201330",
+    "10": "23\u201325",
+    "20": "13\u201315",
+    "30": "3\u20135"
    },
    "regions": [
     "Sandworm Caverns",
     "( blank"
    ],
-   "level": 12,
+   "level": 27,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/ghost.png"
   },
   {
    "name": "Demon",
    "slug": "demon",
-   "hp": 121,
-   "attack": 29,
-   "defense": 18,
-   "exp": 120,
+   "hp": 188,
+   "attack": 34,
+   "defense": 12,
+   "exp": 1643,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 73,
@@ -1412,7 +1357,7 @@
     },
     {
      "item": "Dark Sword",
-     "chance": 80
+     "chance": 400
     },
     {
      "item": "Demon Armor",
@@ -1420,11 +1365,11 @@
     }
    ],
    "damage": {
-    "0": "30\u201332",
-    "5": "25\u201327",
-    "10": "20\u201322",
-    "20": "10\u201312",
-    "30": "1\u20133"
+    "0": "35\u201337",
+    "5": "30\u201332",
+    "10": "25\u201327",
+    "20": "15\u201317",
+    "30": "5\u20137"
    },
    "regions": [
     "King's Highroad",
@@ -1432,18 +1377,19 @@
     "Royal Castle Outskirts",
     "Coastline Path"
    ],
-   "level": 13,
+   "level": 30,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/demon.png"
   },
   {
-   "name": "Assasin",
-   "slug": "assasin",
-   "hp": 128,
-   "attack": 38,
-   "defense": 12,
-   "exp": 135,
+   "name": "Assassin",
+   "slug": "assassin",
+   "hp": 220,
+   "attack": 39,
+   "defense": 13,
+   "exp": 1896,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 0,
@@ -1460,68 +1406,74 @@
     },
     {
      "item": "Titanium Armor",
-     "chance": 250
+     "chance": 200
+    },
+    {
+     "item": "Dagger",
+     "chance": 20
     }
    ],
    "damage": {
-    "0": "39\u201341",
-    "5": "34\u201336",
-    "10": "29\u201331",
-    "20": "19\u201321",
-    "30": "9\u201311"
+    "0": "40\u201342",
+    "5": "35\u201337",
+    "10": "30\u201332",
+    "20": "20\u201322",
+    "30": "10\u201312"
    },
    "regions": [
     "admin /spawn, faction swaps or quests only"
    ],
-   "level": 14,
+   "level": 33,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
-   "art": "monsters/assasin.png"
+   "art": "monsters/assassin.png"
   },
   {
    "name": "Mutant Fly",
    "slug": "mutant-fly",
-   "hp": 180,
-   "attack": 27,
-   "defense": 18,
-   "exp": 150,
+   "hp": 256,
+   "attack": 43,
+   "defense": 14,
+   "exp": 2160,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 2,
+   "spawns": 1,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
     {
      "item": "Silver Boots",
-     "chance": 70
+     "chance": 100
     },
     {
      "item": "Plate Helm",
-     "chance": 90
+     "chance": 20
     }
    ],
    "damage": {
-    "0": "28\u201330",
-    "5": "23\u201325",
-    "10": "18\u201320",
-    "20": "8\u201310",
-    "30": "1\u20133"
+    "0": "44\u201346",
+    "5": "39\u201341",
+    "10": "34\u201336",
+    "20": "24\u201326",
+    "30": "14\u201316"
    },
    "regions": [
     "Palm City Outskirts"
    ],
-   "level": 16,
+   "level": 36,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/mutant-fly.png"
   },
   {
    "name": "Stone Skull",
    "slug": "stone-skull",
-   "hp": 172,
-   "attack": 36,
-   "defense": 25,
-   "exp": 165,
+   "hp": 307,
+   "attack": 48,
+   "defense": 15,
+   "exp": 2530,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 8,
@@ -1530,119 +1482,36 @@
    "drops": [
     {
      "item": "War Helm",
-     "chance": 120
+     "chance": 40
+    },
+    {
+     "item": "Dark Shield",
+     "chance": 100
     }
    ],
    "damage": {
-    "0": "37\u201339",
-    "5": "32\u201334",
-    "10": "27\u201329",
-    "20": "17\u201319",
-    "30": "7\u20139"
+    "0": "49\u201351",
+    "5": "44\u201346",
+    "10": "39\u201341",
+    "20": "29\u201331",
+    "30": "19\u201321"
    },
    "regions": [
     "Stoneback Mines"
    ],
-   "level": 18,
+   "level": 40,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/stone-skull.png"
   },
   {
-   "name": "Dark Fairy",
-   "slug": "dark-fairy",
-   "hp": 182,
-   "attack": 36,
-   "defense": 18,
-   "exp": 180,
-   "aggressive": true,
-   "notices": "5 tiles",
-   "spawns": 78,
-   "size": "1 tile",
-   "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
-   "drops": [
-    {
-     "item": "50 Gold",
-     "chance": 10
-    },
-    {
-     "item": "150 Gold",
-     "chance": 30
-    },
-    {
-     "item": "Lord's Staff",
-     "chance": 200
-    }
-   ],
-   "damage": {
-    "0": "37\u201339",
-    "5": "32\u201334",
-    "10": "27\u201329",
-    "20": "17\u201319",
-    "30": "7\u20139"
-   },
-   "regions": [
-    "Coastline Path",
-    "King's Highroad",
-    "Emberfall",
-    "Royal Castle Outskirts"
-   ],
-   "level": 19,
-   "tier": 1,
-   "chat": [],
-   "art": "monsters/dark-fairy.png"
-  },
-  {
-   "name": "Dragon Snake",
-   "slug": "dragon-snake",
-   "hp": 142,
-   "attack": 38,
-   "defense": 17,
-   "exp": 175,
-   "aggressive": true,
-   "notices": "5 tiles",
-   "spawns": 119,
-   "size": "1 tile",
-   "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
-   "drops": [
-    {
-     "item": "100 Gold",
-     "chance": 3
-    },
-    {
-     "item": "200 Gold",
-     "chance": 6
-    },
-    {
-     "item": "Ceramic Armor",
-     "chance": 20
-    }
-   ],
-   "damage": {
-    "0": "39\u201341",
-    "5": "34\u201336",
-    "10": "29\u201331",
-    "20": "19\u201321",
-    "30": "9\u201311"
-   },
-   "regions": [
-    "Coastline Path",
-    "King's Highroad",
-    "Guarania Outskirts",
-    "Palm City Outskirts"
-   ],
-   "level": 19,
-   "tier": 1,
-   "chat": [],
-   "art": "monsters/dragon-snake.png"
-  },
-  {
    "name": "Yeti",
    "slug": "yeti",
-   "hp": 151,
-   "attack": 39,
+   "hp": 357,
+   "attack": 52,
    "defense": 16,
-   "exp": 175,
+   "exp": 2919,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 1,
@@ -1664,67 +1533,171 @@
     {
      "item": "Chunk of Ice",
      "chance": 60
+    },
+    {
+     "item": "Ice Sword",
+     "chance": 400
     }
    ],
    "damage": {
-    "0": "40\u201342",
-    "5": "35\u201337",
-    "10": "30\u201332",
-    "20": "20\u201322",
-    "30": "10\u201312"
+    "0": "53\u201355",
+    "5": "48\u201350",
+    "10": "43\u201345",
+    "20": "33\u201335",
+    "30": "23\u201325"
    },
    "regions": [
     "Brrrr its cold in here!"
    ],
-   "level": 19,
+   "level": 44,
    "tier": 1,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/yeti.png"
   },
   {
-   "name": "Centaur",
-   "slug": "centaur",
-   "hp": 200,
-   "attack": 41,
-   "defense": 20,
-   "exp": 200,
+   "name": "Dragon Snake",
+   "slug": "dragon-snake",
+   "hp": 412,
+   "attack": 56,
+   "defense": 17,
+   "exp": 3326,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 8,
+   "spawns": 108,
+   "size": "1 tile",
+   "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
+   "drops": [
+    {
+     "item": "100 Gold",
+     "chance": 3
+    },
+    {
+     "item": "200 Gold",
+     "chance": 6
+    },
+    {
+     "item": "Ceramic Armor",
+     "chance": 20
+    },
+    {
+     "item": "Gold Shield",
+     "chance": 100
+    }
+   ],
+   "damage": {
+    "0": "57\u201359",
+    "5": "52\u201354",
+    "10": "47\u201349",
+    "20": "37\u201339",
+    "30": "27\u201329"
+   },
+   "regions": [
+    "Coastline Path",
+    "King's Highroad",
+    "Guarania Outskirts",
+    "Brinkston Outskirts"
+   ],
+   "level": 48,
+   "tier": 1,
+   "dynamic": false,
+   "chat": [],
+   "art": "monsters/dragon-snake.png"
+  },
+  {
+   "name": "Dark Fairy",
+   "slug": "dark-fairy",
+   "hp": 473,
+   "attack": 59,
+   "defense": 18,
+   "exp": 3750,
+   "aggressive": true,
+   "notices": "5 tiles",
+   "spawns": 78,
+   "size": "1 tile",
+   "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
+   "drops": [
+    {
+     "item": "50 Gold",
+     "chance": 10
+    },
+    {
+     "item": "150 Gold",
+     "chance": 30
+    },
+    {
+     "item": "Lord's Staff",
+     "chance": 400
+    },
+    {
+     "item": "Death Shield",
+     "chance": 400
+    }
+   ],
+   "damage": {
+    "0": "60\u201362",
+    "5": "55\u201357",
+    "10": "50\u201352",
+    "20": "40\u201342",
+    "30": "30\u201332"
+   },
+   "regions": [
+    "Coastline Path",
+    "King's Highroad",
+    "Emberfall",
+    "Royal Castle Outskirts"
+   ],
+   "level": 52,
+   "tier": 1,
+   "dynamic": false,
+   "chat": [],
+   "art": "monsters/dark-fairy.png"
+  },
+  {
+   "name": "Centaur",
+   "slug": "centaur",
+   "hp": 542,
+   "attack": 61,
+   "defense": 20,
+   "exp": 4191,
+   "aggressive": true,
+   "notices": "5 tiles",
+   "spawns": 1,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
     {
      "item": "Gold Sword",
-     "chance": 120
+     "chance": 400
     },
     {
-     "item": "Star Helm",
-     "chance": 150
+     "item": "Gold Shield",
+     "chance": 125
     }
    ],
    "damage": {
-    "0": "42\u201344",
-    "5": "37\u201339",
-    "10": "32\u201334",
-    "20": "22\u201324",
-    "30": "12\u201314"
+    "0": "62\u201364",
+    "5": "57\u201359",
+    "10": "52\u201354",
+    "20": "42\u201344",
+    "30": "32\u201334"
    },
    "regions": [
     "Palm City Outskirts"
    ],
-   "level": 21,
+   "level": 56,
    "tier": 2,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/centaur.png"
   },
   {
    "name": "Ghoul",
    "slug": "ghoul",
-   "hp": 202,
-   "attack": 36,
-   "defense": 18,
-   "exp": 200,
+   "hp": 615,
+   "attack": 63,
+   "defense": 21,
+   "exp": 4648,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 72,
@@ -1741,7 +1714,7 @@
     },
     {
      "item": "Broad Sword",
-     "chance": 30
+     "chance": 125
     },
     {
      "item": "Damaged Helm",
@@ -1768,20 +1741,16 @@
      "chance": 200
     },
     {
-     "item": "Rune Sword",
-     "chance": 200
-    },
-    {
      "item": "Rune Armor",
-     "chance": 250
+     "chance": 400
     }
    ],
    "damage": {
-    "0": "37\u201339",
-    "5": "32\u201334",
-    "10": "27\u201329",
-    "20": "17\u201319",
-    "30": "7\u20139"
+    "0": "64\u201366",
+    "5": "59\u201361",
+    "10": "54\u201356",
+    "20": "44\u201346",
+    "30": "34\u201336"
    },
    "regions": [
     "King's Highroad",
@@ -1789,18 +1758,19 @@
     "Emberfall",
     "Royal Castle Outskirts"
    ],
-   "level": 21,
+   "level": 60,
    "tier": 2,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/ghoul.png"
   },
   {
    "name": "Mutant Worm",
    "slug": "mutant-worm",
-   "hp": 242,
-   "attack": 34,
-   "defense": 13,
-   "exp": 240,
+   "hp": 700,
+   "attack": 66,
+   "defense": 22,
+   "exp": 5120,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 12,
@@ -1816,37 +1786,38 @@
      "chance": 3
     },
     {
-     "item": "Star Sword",
-     "chance": 150
+     "item": "Star Armor",
+     "chance": 400
     },
     {
-     "item": "Star Armor",
-     "chance": 200
+     "item": "Star Helm",
+     "chance": 400
     }
    ],
    "damage": {
-    "0": "35\u201337",
-    "5": "30\u201332",
-    "10": "25\u201327",
-    "20": "15\u201317",
-    "30": "5\u20137"
+    "0": "67\u201369",
+    "5": "62\u201364",
+    "10": "57\u201359",
+    "20": "47\u201349",
+    "30": "37\u201339"
    },
    "regions": [
     "Sandworm Caverns",
     "Berkana Road Hollow"
    ],
-   "level": 26,
+   "level": 64,
    "tier": 2,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/mutant-worm.png"
   },
   {
    "name": "Dragon",
    "slug": "dragon",
-   "hp": 320,
-   "attack": 44,
-   "defense": 37,
-   "exp": 295,
+   "hp": 791,
+   "attack": 70,
+   "defense": 24,
+   "exp": 5607,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 67,
@@ -1855,23 +1826,19 @@
    "drops": [
     {
      "item": "Dragon Shield",
-     "chance": 150
+     "chance": 400
     },
     {
-     "item": "Dragon Sword",
-     "chance": 600
-    },
-    {
-     "item": "Verdant Blade",
-     "chance": 200
+     "item": "Ice Shield",
+     "chance": 400
     }
    ],
    "damage": {
-    "0": "45\u201347",
-    "5": "40\u201342",
-    "10": "35\u201337",
-    "20": "25\u201327",
-    "30": "15\u201317"
+    "0": "71\u201373",
+    "5": "66\u201368",
+    "10": "61\u201363",
+    "20": "51\u201353",
+    "30": "41\u201343"
    },
    "regions": [
     "King's Highroad",
@@ -1879,18 +1846,19 @@
     "Coastline Path",
     "Emberfall"
    ],
-   "level": 32,
+   "level": 68,
    "tier": 2,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/dragon.png"
   },
   {
    "name": "Dragon Hatchling",
    "slug": "dragon-hatchling",
-   "hp": 322,
-   "attack": 45,
-   "defense": 13,
-   "exp": 300,
+   "hp": 886,
+   "attack": 73,
+   "defense": 26,
+   "exp": 6109,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 84,
@@ -1910,24 +1878,20 @@
      "chance": 5
     },
     {
-     "item": "Plate Armor",
-     "chance": 150
+     "item": "Gold Helm",
+     "chance": 400
     },
     {
-     "item": "Verdant Blade",
-     "chance": 180
-    },
-    {
-     "item": "Dragon Shield",
-     "chance": 300
+     "item": "Ice Shield",
+     "chance": 400
     }
    ],
    "damage": {
-    "0": "46\u201348",
-    "5": "41\u201343",
-    "10": "36\u201338",
-    "20": "26\u201328",
-    "30": "16\u201318"
+    "0": "74\u201376",
+    "5": "69\u201371",
+    "10": "64\u201366",
+    "20": "54\u201356",
+    "30": "44\u201346"
    },
    "regions": [
     "King's Highroad",
@@ -1935,18 +1899,19 @@
     "Emberfall",
     "Royal Castle Outskirts"
    ],
-   "level": 32,
+   "level": 72,
    "tier": 2,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/dragon-hatchling.png"
   },
   {
    "name": "Snow Serpent",
    "slug": "snow-serpent",
-   "hp": 392,
-   "attack": 55,
-   "defense": 18,
-   "exp": 330,
+   "hp": 987,
+   "attack": 75,
+   "defense": 27,
+   "exp": 6626,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 1,
@@ -1963,43 +1928,40 @@
     },
     {
      "item": "Ice Sword",
-     "chance": 100
+     "chance": 300
     },
     {
      "item": "Chunk of Ice",
      "chance": 50
     },
     {
-     "item": "Verdant Mail",
-     "chance": 180
-    },
-    {
      "item": "Ice Shield",
-     "chance": 200
+     "chance": 400
     }
    ],
    "damage": {
-    "0": "56\u201358",
-    "5": "51\u201353",
-    "10": "46\u201348",
-    "20": "36\u201338",
-    "30": "26\u201328"
+    "0": "76\u201378",
+    "5": "71\u201373",
+    "10": "66\u201368",
+    "20": "56\u201358",
+    "30": "46\u201348"
    },
    "regions": [
     "Brrrr its cold in here!"
    ],
-   "level": 35,
+   "level": 76,
    "tier": 2,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/snow-serpent.png"
   },
   {
    "name": "Snow Demon",
    "slug": "snow-demon",
-   "hp": 555,
-   "attack": 59,
-   "defense": 19,
-   "exp": 360,
+   "hp": 1094,
+   "attack": 77,
+   "defense": 29,
+   "exp": 7155,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 0,
@@ -2007,36 +1969,37 @@
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
     {
-     "item": "Emberfall Plate",
-     "chance": 300
+     "item": "Chunk of Ice",
+     "chance": 20
     },
     {
-     "item": "Moonsteel Saber",
+     "item": "Ice Armor",
      "chance": 400
     }
    ],
    "damage": {
-    "0": "60\u201362",
-    "5": "55\u201357",
-    "10": "50\u201352",
-    "20": "40\u201342",
-    "30": "30\u201332"
+    "0": "78\u201380",
+    "5": "73\u201375",
+    "10": "68\u201370",
+    "20": "58\u201360",
+    "30": "48\u201350"
    },
    "regions": [
     "admin /spawn, faction swaps or quests only"
    ],
-   "level": 39,
+   "level": 80,
    "tier": 2,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/snow-demon.png"
   },
   {
    "name": "Fire Demon",
    "slug": "fire-demon",
-   "hp": 622,
-   "attack": 65,
+   "hp": 1246,
+   "attack": 81,
    "defense": 31,
-   "exp": 400,
+   "exp": 7837,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 84,
@@ -2044,20 +2007,20 @@
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
     {
-     "item": "Emberfall Greatsword",
-     "chance": 300
+     "item": "Fire Helm",
+     "chance": 30
     },
     {
-     "item": "Emberfall Shield",
-     "chance": 350
+     "item": "Fire Armor",
+     "chance": 400
     }
    ],
    "damage": {
-    "0": "66\u201368",
-    "5": "61\u201363",
-    "10": "56\u201358",
-    "20": "46\u201348",
-    "30": "36\u201338"
+    "0": "82\u201384",
+    "5": "77\u201379",
+    "10": "72\u201374",
+    "20": "62\u201364",
+    "30": "52\u201354"
    },
    "regions": [
     "King's Highroad",
@@ -2065,18 +2028,19 @@
     "Emberfall",
     "Royal Castle Outskirts"
    ],
-   "level": 43,
+   "level": 85,
    "tier": 2,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/fire-demon.png"
   },
   {
    "name": "Gryphon",
    "slug": "gryphon",
-   "hp": 420,
-   "attack": 60,
-   "defense": 13,
-   "exp": 400,
+   "hp": 1407,
+   "attack": 84,
+   "defense": 33,
+   "exp": 8538,
    "aggressive": false,
    "notices": "\u2013",
    "spawns": 2,
@@ -2084,37 +2048,38 @@
    "behaviour": "passive: only fights back",
    "drops": [
     {
-     "item": "Moonsteel Armor",
-     "chance": 400
+     "item": "Gold Helm",
+     "chance": 300
     },
     {
-     "item": "Moonsteel Helm",
-     "chance": 400
+     "item": "Star Helm",
+     "chance": 300
     }
    ],
    "damage": {
-    "0": "61\u201363",
-    "5": "56\u201358",
-    "10": "51\u201353",
-    "20": "41\u201343",
-    "30": "31\u201333"
+    "0": "85\u201387",
+    "5": "80\u201382",
+    "10": "75\u201377",
+    "20": "65\u201367",
+    "30": "55\u201357"
    },
    "regions": [
     "Global Jail",
     "The Tower!"
    ],
-   "level": 43,
+   "level": 90,
    "tier": 2,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/gryphon.png"
   },
   {
    "name": "Hellhound",
    "slug": "hellhound",
-   "hp": 670,
-   "attack": 47,
-   "defense": 12,
-   "exp": 470,
+   "hp": 1566,
+   "attack": 88,
+   "defense": 35,
+   "exp": 9259,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 107,
@@ -2142,20 +2107,20 @@
      "chance": 7
     },
     {
-     "item": "Worldroot Staff",
-     "chance": 500
+     "item": "Gold Helm",
+     "chance": 300
     },
     {
-     "item": "Worldroot Boots",
-     "chance": 450
+     "item": "Ice Helm",
+     "chance": 400
     }
    ],
    "damage": {
-    "0": "48\u201350",
-    "5": "43\u201345",
-    "10": "38\u201340",
-    "20": "28\u201330",
-    "30": "18\u201320"
+    "0": "89\u201391",
+    "5": "84\u201386",
+    "10": "79\u201381",
+    "20": "69\u201371",
+    "30": "59\u201361"
    },
    "regions": [
     "King's Highroad",
@@ -2163,18 +2128,81 @@
     "Royal Castle Outskirts",
     "Emberfall"
    ],
-   "level": 50,
+   "level": 95,
    "tier": 3,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/hellhound.png"
   },
   {
+   "name": "Emberfall Dragon",
+   "slug": "emberfall-dragon",
+   "hp": 24000,
+   "attack": 155,
+   "defense": 55,
+   "exp": 112500,
+   "aggressive": true,
+   "notices": "5 tiles",
+   "spawns": 0,
+   "size": "1 tile",
+   "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
+   "drops": [
+    {
+     "item": "6000 Gold",
+     "chance": 1
+    },
+    {
+     "item": "Verdant Mail",
+     "chance": 150
+    },
+    {
+     "item": "Verdant Shield",
+     "chance": 200
+    },
+    {
+     "item": "Verdant Boots",
+     "chance": 250
+    },
+    {
+     "item": "Verdant Ring",
+     "chance": 250
+    },
+    {
+     "item": "Green Laser Sword",
+     "chance": 300
+    },
+    {
+     "item": "Verdant Blade",
+     "chance": 300
+    },
+    {
+     "item": "Verdant Helm",
+     "chance": 300
+    }
+   ],
+   "damage": {
+    "0": "156\u2013158",
+    "5": "151\u2013153",
+    "10": "146\u2013148",
+    "20": "136\u2013138",
+    "30": "126\u2013128"
+   },
+   "regions": [
+    "admin /spawn, faction swaps or quests only"
+   ],
+   "level": 100,
+   "tier": 4,
+   "dynamic": false,
+   "chat": [],
+   "art": "monsters/emberfall-dragon.png"
+  },
+  {
    "name": "Overlord",
    "slug": "overlord",
-   "hp": 812,
-   "attack": 77,
-   "defense": 29,
-   "exp": 925,
+   "hp": 8000,
+   "attack": 145,
+   "defense": 45,
+   "exp": 300000,
    "aggressive": true,
    "notices": "5 tiles",
    "spawns": 0,
@@ -2182,42 +2210,31 @@
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
     {
-     "item": "3000 Gold",
+     "item": "4000 Gold",
      "chance": 1
-    },
-    {
-     "item": "5000 Gold",
-     "chance": 2
     },
     {
      "item": "Fortress Guild Hall Deed",
      "chance": 4
     },
     {
-     "item": "Shaman's End",
-     "chance": 150
-    },
-    {
-     "item": "Shaman's Mantle",
-     "chance": 200
-    },
-    {
-     "item": "Shaman's Aegis",
-     "chance": 200
+     "item": "Verdant Helm",
+     "chance": 250
     }
    ],
    "damage": {
-    "0": "78\u201380",
-    "5": "73\u201375",
-    "10": "68\u201370",
-    "20": "58\u201360",
-    "30": "48\u201350"
+    "0": "146\u2013148",
+    "5": "141\u2013143",
+    "10": "136\u2013138",
+    "20": "126\u2013128",
+    "30": "116\u2013118"
    },
    "regions": [
     "admin /spawn, faction swaps or quests only"
    ],
-   "level": 99,
+   "level": 100,
    "tier": 4,
+   "dynamic": false,
    "chat": [],
    "art": "monsters/overlord.png"
   }

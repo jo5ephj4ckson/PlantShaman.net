@@ -37,10 +37,10 @@ function openNPC(n) {
     : emblem(n.name);
   const places = n.places.length
     ? `<div class="tag-list">${n.places.map((p) => `<span class="tag">${esc(p)}</span>`).join("")}</div>`
-    : `<p class="small muted">The atlas records no named location for ${esc(n.name)} — only screen codes.</p>`;
+    : `<p class="small muted">The records do not say where ${esc(n.name)} can be found.</p>`;
   const talk = n.talk ? `<blockquote class="quote">“${esc(n.talk)}”</blockquote>` : "";
   const quest = n.quest
-    ? `<div class="callout green" style="margin:1.2rem 0 0"><span class="mark">✦</span><p><strong>Current quest.</strong> ${esc(n.quest)}</p></div>`
+    ? `<div class="callout green" style="margin:1.2rem 0 0"><span class="mark">✦</span><p><strong>Open request:</strong> ${esc(n.quest)}</p></div>`
     : "";
 
   modalBody.innerHTML = `
@@ -86,8 +86,14 @@ async function main() {
 
   const regions = document.querySelector("#region-list");
   regions.innerHTML = data.regions.map((r, i) => {
-    const art = r.art
-      ? `<div class="region-thumb"><img src="${ASSET}${r.art}" alt="${esc(r.name)} survey map" loading="lazy"></div>`
+    const scene = r.scene
+      ? `<div class="region-thumb scene"><img src="${ASSET}${r.scene}" alt="${esc(r.name)} in game" loading="lazy"></div>`
+      : "";
+    const map = r.art
+      ? `<div class="region-thumb map"><img src="${ASSET}${r.art}" alt="${esc(r.name)} survey map" loading="lazy"></div>`
+      : "";
+    const art = scene || map
+      ? `<div class="region-media">${scene}${map}</div>`
       : `<div class="region-thumb empty-thumb">${emblem(r.name)}</div>`;
     const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
     const chips = [

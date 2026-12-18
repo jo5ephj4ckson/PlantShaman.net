@@ -3,8 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Items &amp; Equipment — Plant Shaman Online</title>
-<meta name="description" content="Every weapon, armour piece, potion, material and world object in Plant Shaman Online, with damage, defence, strength requirements and values.">
+<title>Items &amp; Equipment | Plant Shaman Online</title>
+<meta name="description" content="Every weapon, armour piece, potion, material and world object in Plant Shaman Online, with damage, defence, strength requirements and value.">
+<meta property="og:image" content="assets/img/brand/og-default.jpg">
+<link rel="icon" href="assets/img/brand/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
@@ -28,7 +32,11 @@
   <div class="wrap">
     <p class="kicker">Compendium</p>
     <h1 style="max-width:22ch">Everything you can carry</h1>
-    <p class="lede">383 items and 42 placeable world objects. Weapons list the damage they roll, armour its defence, and both the strength they ask for. A “+n” after a name is a smith-improved copy.</p>
+    <p class="lede">425 items and 42 placeable objects of the world. Weapons show the damage they deal, armour shows the protection it offers, and both list the strength and level they demand. A “+n” after a name marks a smith's improved copy. Weapon and armour tables now include the level needed to equip each piece.</p>
+    <figure class="figure" style="margin-bottom:0">
+      <img src="assets/img/screens/home/paperdoll-gear.jpg" alt="Close character shot of a winged fighter in blue enchanted armour with a glowing sword">
+      <figcaption>A fighter in full kit: wings, helm, armour, shield and a drawn blade.</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -47,6 +55,9 @@
       <figure><img src="assets/img/items/books.png" alt="Books"><figcaption>Books</figcaption></figure>
       <figure><img src="assets/img/items/orbs.png" alt="Orbs"><figcaption>Orbs</figcaption></figure>
       <figure><img src="assets/img/items/crystals.png" alt="Crystals"><figcaption>Crystals</figcaption></figure>
+      <figure><img src="assets/img/items/keys.png" alt="Keys"><figcaption>Keys</figcaption></figure>
+      <figure><img src="assets/img/items/arrows.png" alt="Arrows"><figcaption>Arrows</figcaption></figure>
+      <figure><img src="assets/img/items/wings.png" alt="Wings"><figcaption>Wings</figcaption></figure>
     </div>
   </div>
 </section>
@@ -59,7 +70,7 @@
       <span class="small muted" id="item-count" style="margin-left:auto"></span>
     </div>
     <div id="item-table"></div>
-    <p class="small muted" style="margin-top:1rem">Damage is listed as the range a weapon rolls before your strength and the target's defence are applied. Two-handed weapons occupy the weapon slot; shields and ammunition go in the off hand.</p>
+    <p class="small muted" style="margin-top:1rem">Damage is the weapon's base range before your strength and the enemy's defence come into play. Two-handed weapons fill the weapon slot; shields and ammunition go in the off hand.</p>
   </div>
 </section>
 
@@ -68,7 +79,7 @@
     <div class="section-head">
       <p class="kicker">Crafting materials</p>
       <h2>Where the good metal comes from</h2>
-      <p class="lede">Mining breaks rocks into crystals and metal chunks; the rarer the chunk, the deeper you had to go and the better the Mining roll that found it.</p>
+      <p class="lede">Mining breaks rock into crystals and metal chunks. The rarer the metal, the deeper it lies and the more Mining skill it takes to bring it up.</p>
     </div>
     <div class="split">
       <div class="table-wrap" style="max-height:none">
@@ -85,11 +96,15 @@
         </table>
       </div>
       <div>
-        <p><strong>Potion sand.</strong> Alchemy needs a colour of sand in your off hand and one matching crystal: red, blue, green, yellow, purple or white. The sand decides the potion, the crystal pays for it.</p>
-        <p><strong>Seeds.</strong> Corn, nectar, watermelon, flowers and roses each need watering to grow. The bucket is a peaceful tool — it never hurts anything, and neither does the hoe or the fishing pole.</p>
-        <p><strong>Books.</strong> Spell books are items: Minor Heal, Fireball, Wind Wave, Firebolt and the rest. Reading one teaches a caster the spell.</p>
+        <p><strong>Potion sand.</strong> Brewing a potion needs a colour of sand in your off hand and one matching crystal: red, blue, green, yellow, purple or white. The sand decides the potion; the crystal pays for it. Your combat level now decides the grade: base potions at levels 1–29, then <strong>+1, +2, +3, +4 and +5</strong> at levels 30, 40, 60, 80 and 100.</p>
+        <p><strong>Seeds.</strong> Corn, nectar, watermelon, flowers and roses each need watering to grow. The bucket is a peaceful tool: it never hurts anything, and neither do the hoe or the fishing pole.</p>
+        <p><strong>Books and gear.</strong> Books teach all 22 spells, from Minor Heal and Fireball to Firebolt, Meteor, Recall and Create Food. The endgame sets (Verdant, Emberfall, Moonsteel, Worldroot and Shaman) cover levels 100–255 and drop from the high-tier monsters; the Emberfall Dragon and Overlord drop Verdant pieces.</p>
       </div>
     </div>
+    <figure class="figure">
+      <img src="assets/img/screens/items/damaged-broken.jpg" alt="Inventory showing damaged and broken equipment">
+      <figcaption>Damaged and broken gear: gear can now shatter in battle, and a damaged piece has no stats until a Blacksmith Hammer and a metal chunk repair it at an anvil.</figcaption>
+    </figure>
   </div>
 </section>
 </main>
@@ -99,14 +114,14 @@
     <div class="footer-grid">
       <div>
         <a class="brand" href="index.html"><img src="assets/img/brand/mark.png" alt=""><span>Plant Shaman <b>Online</b></span></a>
-        <p style="margin-top:1rem">Item statistics come from the game's item table; the plates above are its own painted inventory art.</p>
+        <p style="margin-top:1rem">Statistics reflect the current game of Plant Shaman Online. The icons and plates are its own painted inventory art.</p>
       </div>
       <div><h5>Guide</h5><a href="guide.html">Getting started</a><a href="guide.html#combat">Combat</a><a href="guide.html#skills">Life skills</a><a href="guide.html#commands">Commands</a></div>
       <div><h5>Compendium</h5><a href="bestiary.html">Bestiary</a><a href="items.html">Items</a><a href="world.html">World atlas</a><a href="world.html#people">People</a></div>
-      <div><h5>At a glance</h5><a href="bestiary.html">49 creatures</a><a href="items.html">425 items</a><a href="world.html">11 regions</a><a href="world.html#factions">Factions</a></div>
+      <div><h5>At a glance</h5>        <a href="bestiary.html">48 creatures</a><a href="items.html">467 items</a><a href="world.html">11 regions</a><a href="world.html#factions">Factions</a></div>
     </div>
     <div class="footer-bottom">
-      <span>Plant Shaman Online — unofficial world guide</span>
+      <span>Plant Shaman Online · unofficial world guide</span>
       <span>Art and game content &copy; their creators</span>
     </div>
   </div>

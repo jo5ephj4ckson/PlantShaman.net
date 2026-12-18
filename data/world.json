@@ -10,6 +10,7 @@
    "monsters": 2,
    "npcs": 1,
    "art": null,
+   "scene": "screens/world/regions/armory.jpg",
    "landmarks": [
     "Armory and Weaponry",
     "Armory",
@@ -33,6 +34,7 @@
    "monsters": 5,
    "npcs": 0,
    "art": null,
+   "scene": "screens/world/regions/city.jpg",
    "landmarks": [
     "City",
     "City Bank",
@@ -56,12 +58,13 @@
    "name": "Emberfall",
    "slug": "emberfall",
    "title": "Emberfall",
-   "copy": "Ash, obsidian and things that were dragons. Emberfall is the endgame region \u2014 the Emberfall Dragon and its brood guard the best gear in the game.",
+   "copy": "Ash, obsidian and things that were dragons. Emberfall is the endgame region: the Emberfall Dragon and its brood guard the best gear in the game.",
    "screens": 21,
    "onFoot": 1,
    "monsters": 7,
    "npcs": 0,
-   "art": null,
+   "art": "regions/emberfall-map.png",
+   "scene": "screens/world/regions/emberfall.jpg",
    "landmarks": [],
    "services": []
   },
@@ -69,12 +72,13 @@
    "name": "Guarania",
    "slug": "guarania",
    "title": "The Old Kingdom",
-   "copy": "Guarania's mall, bridge and outskirts are the busiest crossroads in the game \u2014 a walled town of merchants, an alchemist, a blacksmith and the road to the Royal Castle.",
+   "copy": "Guarania's mall, bridge and outskirts are the busiest crossroads in the game: a walled town of merchants, an alchemist, a blacksmith and the road to the Royal Castle.",
    "screens": 93,
    "onFoot": 89,
    "monsters": 5,
-   "npcs": 11,
+   "npcs": 13,
    "art": "regions/guarania.png",
+   "scene": "screens/world/regions/guarania.jpg",
    "landmarks": [
     "Guarania Plains",
     "PvP Ahead",
@@ -100,10 +104,11 @@
    "title": "Palm City",
    "copy": "White sand, docks and a merchant quarter. Palm is where the boats come in, the trading is sharpest and the monsters are a step above the mainland.",
    "screens": 64,
-   "onFoot": 60,
+   "onFoot": 59,
    "monsters": 13,
    "npcs": 21,
    "art": "regions/palm.png",
+   "scene": "screens/world/regions/palm.jpg",
    "landmarks": [
     "Palm Bank",
     "Palm Office and Guild Center",
@@ -133,6 +138,7 @@
    "monsters": 4,
    "npcs": 1,
    "art": null,
+   "scene": "screens/world/regions/paradise.jpg",
    "landmarks": [
     "Paradise"
    ],
@@ -147,11 +153,12 @@
    "slug": "plantsville",
    "title": "Farming Country",
    "copy": "Thatch, orchards and lumber yards. Plantsville is the farming and carpentry heart of the world, with soil to till, trees to fell and a prison nobody talks about.",
-   "screens": 73,
-   "onFoot": 67,
+   "screens": 76,
+   "onFoot": 70,
    "monsters": 7,
-   "npcs": 15,
+   "npcs": 21,
    "art": "regions/plantsville.png",
+   "scene": "screens/world/regions/plantsville.jpg",
    "landmarks": [
     "Plantsville Outskirts",
     "Plantsville Arena",
@@ -161,14 +168,14 @@
     "Plantsville Weaponary"
    ],
    "services": [
+    "Acrostia",
     "Agavar",
     "Akadius",
     "Alchemy Lab",
+    "Amber",
     "Andero",
     "Anvil",
-    "Auction Board",
-    "Barnum",
-    "Cril"
+    "Auction Board"
    ]
   },
   {
@@ -181,6 +188,7 @@
    "monsters": 3,
    "npcs": 0,
    "art": null,
+   "scene": "screens/world/regions/river.jpg",
    "landmarks": [
     "The River Strait",
     "The River Straight",
@@ -198,6 +206,7 @@
    "monsters": 8,
    "npcs": 1,
    "art": null,
+   "scene": "screens/world/regions/sewers.jpg",
    "landmarks": [
     "Sewers",
     "Sewers..",
@@ -213,13 +222,14 @@
   {
    "name": "Star",
    "slug": "star",
-   "title": "Starting Vale",
-   "copy": "Where every new shaman wakes. Star town holds the chapel, bank, farm, fishing docks and the first shops, and the forest and Westmarch Road outside it are the tutorial hunting grounds.",
-   "screens": 48,
-   "onFoot": 34,
+   "title": "The High Town",
+   "copy": "A northern town far from Spawn Point, with a chapel, bank, farm, fishing docks and shops around the Star Forest. Its wilds are high-level hunting grounds.",
+   "screens": 46,
+   "onFoot": 36,
    "monsters": 3,
-   "npcs": 17,
+   "npcs": 18,
    "art": "regions/star.png",
+   "scene": "screens/world/regions/star.jpg",
    "landmarks": [
     "Star Fishing Docks",
     "Star Fishing Shop",
@@ -233,10 +243,10 @@
     "Agavar",
     "Akadius",
     "Alchemy Lab",
+    "Alex",
     "Anvil",
     "Assassin Statue",
-    "Beldros",
-    "Blackjack Table"
+    "Auction Board"
    ]
   },
   {
@@ -244,11 +254,12 @@
    "slug": "trade",
    "title": "Trade Road",
    "copy": "The long haul between towns: caravans, bandits and the roadside camps that grew up around them.",
-   "screens": 54,
-   "onFoot": 54,
-   "monsters": 5,
-   "npcs": 1,
+   "screens": 71,
+   "onFoot": 71,
+   "monsters": 6,
+   "npcs": 2,
    "art": null,
+   "scene": "screens/world/regions/trade.jpg",
    "landmarks": [
     "Trade road",
     "Secret Hideaway",
@@ -258,6 +269,7 @@
    "services": [
     "Acrostia",
     "High Score Statue",
+    "Kanta",
     "Vault"
    ]
   }
@@ -268,9 +280,11 @@
    "slug": "acrostia",
    "role": "healer (Minor Heal), quest giver",
    "places": [
-    "The Chapel"
+    "The Chapel",
+    "Welcome to the game, please read signs",
+    "Welcome to Star"
    ],
-   "where": "x20007y20025, x20021y20025 (The Chapel), x20022y20025, x20063y20000 +6",
+   "where": "x20021y20025 (The Chapel), x20063y20000, x4998y4999 (Welcome to the game, please read signs), x5004y4969 (Welcome to Star) +3",
    "quest": "wants Steel Key, rewards Knight Shield.",
    "talk": null,
    "sells": [],
@@ -302,11 +316,11 @@
    "buys": [
     [
      "Hoe",
-     "100"
+     "80"
     ],
     [
      "Watering Bucket",
-     "25"
+     "20"
     ]
    ],
    "art": "npc/agavar.png"
@@ -350,7 +364,7 @@
     ],
     [
      "Squid Platter",
-     "15"
+     "12"
     ]
    ],
    "art": "npc/akadius.png"
@@ -367,20 +381,16 @@
    "talk": null,
    "sells": [
     [
+     "Steel Bow",
+     "2730"
+    ],
+    [
      "Blue Arrows",
      "2000"
     ],
     [
      "Red Arrows",
      "2000"
-    ],
-    [
-     "Wooden Bow",
-     "18000"
-    ],
-    [
-     "Wooden CrossBow",
-     "25000"
     ]
    ],
    "buys": [
@@ -390,15 +400,19 @@
     ],
     [
      "Red Arrows",
-     "500"
+     "50"
     ],
     [
      "Wooden Bow",
-     "2000"
+     "250"
     ],
     [
      "Wooden CrossBow",
      "300"
+    ],
+    [
+     "Steel Bow",
+     "1365"
     ]
    ],
    "art": "npc/akiro.png"
@@ -431,11 +445,17 @@
    "name": "Alex",
    "slug": "alex",
    "role": "merchant, quest giver",
-   "places": [],
-   "where": "not placed",
+   "places": [
+    "Star Weaponry"
+   ],
+   "where": "xnoobwynoobw (Star Weaponry)",
    "quest": null,
    "talk": null,
    "sells": [
+    [
+     "Power Sword",
+     "160380"
+    ],
     [
      "Red Arrows",
      "100"
@@ -443,22 +463,6 @@
     [
      "Yellow Arrows",
      "300"
-    ],
-    [
-     "Steel Bow",
-     "2000"
-    ],
-    [
-     "Broad Sword",
-     "3000"
-    ],
-    [
-     "Thor's Hammer",
-     "3000"
-    ],
-    [
-     "Dark Sword",
-     "9000"
     ]
    ],
    "buys": [
@@ -476,15 +480,15 @@
     ],
     [
      "Broad Sword",
-     "1500"
-    ],
-    [
-     "Thor's Hammer",
-     "1500"
+     "1425"
     ],
     [
      "Dark Sword",
      "4500"
+    ],
+    [
+     "Power Sword",
+     "80190"
     ]
    ],
    "art": null
@@ -496,7 +500,7 @@
    "places": [
     "Guarania Mall"
    ],
-   "where": "x20031y20024 (Guarania Mall), x20088y20032, xh124yh118",
+   "where": "x20031y20024 (Guarania Mall), x5040y5022, xh124yh118",
    "quest": null,
    "talk": null,
    "sells": [
@@ -516,15 +520,15 @@
    "buys": [
     [
      "Apple",
-     "5"
+     "1"
     ],
     [
      "Ale",
-     "5"
+     "4"
     ],
     [
      "Pie",
-     "5"
+     "4"
     ]
    ],
    "art": "npc/amber.png"
@@ -540,7 +544,7 @@
    "sells": [
     [
      "Yellow Crystals",
-     "1"
+     "23"
     ]
    ],
    "buys": [],
@@ -573,7 +577,7 @@
    "buys": [
     [
      "Canvas",
-     "50"
+     "40"
     ],
     [
      "Camera",
@@ -629,7 +633,7 @@
     ],
     [
      "Axe",
-     "100"
+     "330"
     ],
     [
      "Minning hammer",
@@ -651,7 +655,47 @@
     ],
     [
      "Logs",
-     "6"
+     "8"
+    ],
+    [
+     "Blue Crystals",
+     "12"
+    ],
+    [
+     "Red Crystals",
+     "16"
+    ],
+    [
+     "Yellow Crystals",
+     "22"
+    ],
+    [
+     "Green Crystals",
+     "28"
+    ],
+    [
+     "Purple Crystals",
+     "40"
+    ],
+    [
+     "White Crystals",
+     "60"
+    ],
+    [
+     "Trout",
+     "8"
+    ],
+    [
+     "Smallmouth Bass",
+     "10"
+    ],
+    [
+     "Largemouth Bass",
+     "10"
+    ],
+    [
+     "Catfish",
+     "14"
     ]
    ],
    "art": "npc/beldros.png"
@@ -746,22 +790,18 @@
    "talk": null,
    "sells": [
     [
-     "Unholy Lance",
-     "1200"
+     "White Robe",
+     "140"
     ],
     [
-     "White Robe",
-     "800"
+     "Shamanic Shield",
+     "70"
     ]
    ],
    "buys": [
     [
-     "Unholy Lance",
-     "600"
-    ],
-    [
      "White Robe",
-     "400"
+     "70"
     ],
     [
      "Steel Staff",
@@ -770,9 +810,13 @@
     [
      "Dark Sword",
      "500"
+    ],
+    [
+     "Shamanic Shield",
+     "35"
     ]
    ],
-   "art": null
+   "art": "npc/dantan.png"
   },
   {
    "name": "Darwin",
@@ -823,11 +867,11 @@
    "sells": [
     [
      "Red Crystals",
-     "1"
+     "17"
     ]
    ],
    "buys": [],
-   "art": null
+   "art": "npc/earth-elemental.png"
   },
   {
    "name": "Earth God",
@@ -845,17 +889,52 @@
    "name": "Fire God",
    "slug": "fire-god",
    "role": "merchant, quest giver",
-   "places": [],
-   "where": "not placed",
+   "places": [
+    "Guarania Mines"
+   ],
+   "where": "x20056y20024 (Guarania Mines)",
    "quest": null,
    "talk": "Standing this close makes you feel warm, but cautios.",
    "sells": [
     [
      "Fireball Book",
      "100"
+    ],
+    [
+     "Meteor Book",
+     "20000"
+    ],
+    [
+     "Summon Creature Book",
+     "20000"
+    ],
+    [
+     "Firesword Book",
+     "20000"
+    ],
+    [
+     "Stone Skin Book",
+     "20000"
     ]
    ],
-   "buys": [],
+   "buys": [
+    [
+     "Meteor Book",
+     "8000"
+    ],
+    [
+     "Summon Creature Book",
+     "8000"
+    ],
+    [
+     "Firesword Book",
+     "8000"
+    ],
+    [
+     "Stone Skin Book",
+     "8000"
+    ]
+   ],
    "art": null
   },
   {
@@ -881,6 +960,30 @@
     [
      "Blue Sand",
      "600"
+    ],
+    [
+     "Blue Potion",
+     "20"
+    ],
+    [
+     "Green Potion",
+     "30"
+    ],
+    [
+     "Purple Potion",
+     "30"
+    ],
+    [
+     "Red Potion",
+     "20"
+    ],
+    [
+     "White Potion",
+     "35"
+    ],
+    [
+     "Yellow Potion",
+     "28"
     ]
    ],
    "buys": [
@@ -894,11 +997,11 @@
     ],
     [
      "Red Potion",
-     "22"
+     "8"
     ],
     [
      "Blue Potion",
-     "22"
+     "8"
     ],
     [
      "Blue Sand",
@@ -907,6 +1010,22 @@
     [
      "Red Sand",
      "300"
+    ],
+    [
+     "Green Potion",
+     "12"
+    ],
+    [
+     "Purple Potion",
+     "12"
+    ],
+    [
+     "White Potion",
+     "14"
+    ],
+    [
+     "Yellow Potion",
+     "11"
     ]
    ],
    "art": "npc/galor.png"
@@ -923,30 +1042,118 @@
    "talk": null,
    "sells": [
     [
-     "Chain Boots",
-     "10000"
+     "Leather Cap",
+     "20"
     ],
     [
      "Chain Helm",
-     "15000"
+     "60"
     ],
     [
-     "Chain Armor",
-     "20000"
+     "Plate Helm",
+     "140"
+    ],
+    [
+     "Knight Helm",
+     "280"
+    ],
+    [
+     "Murder Helm",
+     "290"
+    ],
+    [
+     "Small Shield",
+     "20"
+    ],
+    [
+     "Cherry Shield",
+     "50"
+    ],
+    [
+     "Steel Shield",
+     "60"
+    ],
+    [
+     "Shamanic Shield",
+     "70"
+    ],
+    [
+     "CHampions Shield",
+     "270"
+    ],
+    [
+     "Knight Shield",
+     "170"
+    ],
+    [
+     "Leather Boots",
+     "20"
+    ],
+    [
+     "Chain Boots",
+     "50"
+    ],
+    [
+     "Plate Boots",
+     "330"
     ]
    ],
    "buys": [
     [
      "Chain Boots",
-     "150"
+     "25"
     ],
     [
      "Chain Helm",
-     "150"
+     "30"
     ],
     [
      "Chain Armor",
-     "250"
+     "110"
+    ],
+    [
+     "Leather Boots",
+     "10"
+    ],
+    [
+     "Leather Cap",
+     "10"
+    ],
+    [
+     "Ninja Gloves",
+     "10"
+    ],
+    [
+     "Small Shield",
+     "10"
+    ],
+    [
+     "Cherry Shield",
+     "25"
+    ],
+    [
+     "Steel Shield",
+     "30"
+    ],
+    [
+     "Plate Helm",
+     "70"
+    ],
+    [
+     "Shamanic Shield",
+     "35"
+    ],
+    [
+     "CHampions Shield",
+     "135"
+    ],
+    [
+     "Knight Helm",
+     "140"
+    ],
+    [
+     "Murder Helm",
+     "145"
     ]
    ],
    "art": "npc/helum.png"
@@ -962,11 +1169,11 @@
    "sells": [
     [
      "Blue Crystals",
-     "1"
+     "13"
     ],
     [
      "White Crystals",
-     "1"
+     "61"
     ]
    ],
    "buys": [],
@@ -1008,15 +1215,15 @@
     ],
     [
      "Nectar",
-     "14"
+     "12"
     ],
     [
      "Flowers",
-     "20"
+     "8"
     ],
     [
      "Roses",
-     "50"
+     "14"
     ]
    ],
    "art": "npc/jim.png"
@@ -1040,30 +1247,30 @@
    "places": [
     "Palm Merchant Sores"
    ],
-   "where": "x20089y20032, xh125yh121 (Palm Merchant Sores)",
+   "where": "x5041y5022, xh125yh121 (Palm Merchant Sores)",
    "quest": null,
    "talk": "Hey there, I'm Kanta. I'm a sailor who trades all over the world and would be more than happy to buy anything you have for sale. I can't offer much as i have little money, but it should get you started!",
    "sells": [],
    "buys": [
     [
      "Chair",
-     "2"
+     "16"
     ],
     [
      "Stool",
-     "4"
+     "16"
     ],
     [
      "Table",
-     "5"
+     "16"
     ],
     [
      "Crate",
-     "10"
+     "16"
     ],
     [
      "Cabinet",
-     "15"
+     "16"
     ],
     [
      "Wind Cabinet",
@@ -1089,7 +1296,7 @@
    "slug": "katks",
    "role": "townsperson",
    "places": [],
-   "where": "x20087y20032",
+   "where": "x5039y5022",
    "quest": null,
    "talk": "To leave here you must first buy a ticket for mainland.",
    "sells": [],
@@ -1108,42 +1315,84 @@
    "talk": "What you doin in here kid? You dont want to hang around people like this, they are dangerous!",
    "sells": [],
    "buys": [],
-   "art": null
+   "art": "npc/kin.png"
   },
   {
    "name": "Krist",
    "slug": "krist",
    "role": "merchant, quest giver",
-   "places": [],
-   "where": "not placed",
+   "places": [
+    "Guarania Mall"
+   ],
+   "where": "x20033y20024 (Guarania Mall)",
    "quest": null,
    "talk": null,
    "sells": [
     [
-     "Argon's Plate",
-     "40000"
+     "Star Sword",
+     "68600"
     ],
     [
-     "War Helm",
-     "30000"
+     "Pharaoh Sword",
+     "98010"
     ],
     [
-     "Knight Shield",
-     "35000"
+     "Star Armor",
+     "22360"
+    ],
+    [
+     "Star Helm",
+     "10150"
+    ],
+    [
+     "Gold Helm",
+     "16390"
+    ],
+    [
+     "Ice Shield",
+     "18920"
+    ],
+    [
+     "Living Lance",
+     "124130"
     ]
    ],
    "buys": [
     [
-     "Argon's Plate",
-     "20000"
-    ],
-    [
      "War Helm",
-     "15000"
+     "435"
     ],
     [
      "Knight Shield",
-     "17500"
+     "85"
+    ],
+    [
+     "Star Helm",
+     "5075"
+    ],
+    [
+     "Star Sword",
+     "34300"
+    ],
+    [
+     "Star Armor",
+     "11180"
+    ],
+    [
+     "Ice Shield",
+     "9460"
+    ],
+    [
+     "Pharaoh Sword",
+     "49005"
+    ],
+    [
+     "Gold Helm",
+     "8195"
+    ],
+    [
+     "Living Lance",
+     "62065"
     ]
    ],
    "art": null
@@ -1156,7 +1405,7 @@
     "General Food Store",
     "Star Fishing Shop"
    ],
-   "where": "x20088y20032, xh124yh118, xnoobcoynoobco (General Food Store), xnoobfisynoobfis (Star Fishing Shop)",
+   "where": "x5040y5022, xh124yh118, xnoobcoynoobco (General Food Store), xnoobfisynoobfis (Star Fishing Shop)",
    "quest": null,
    "talk": null,
    "sells": [
@@ -1179,7 +1428,7 @@
      "5"
     ]
    ],
-   "art": null
+   "art": "npc/christa.png"
   },
   {
    "name": "Krommie",
@@ -1206,7 +1455,7 @@
    "sells": [
     [
      "Squid",
-     "20"
+     "25"
     ],
     [
      "Squid Platter",
@@ -1232,19 +1481,19 @@
     ],
     [
      "Squid Platter",
-     "15"
+     "12"
     ],
     [
      "Orc Burger",
-     "20"
+     "16"
     ],
     [
      "Orc Pot Pie",
-     "30"
+     "6"
     ],
     [
      "Cyclops Burger",
-     "30"
+     "24"
     ]
    ],
    "art": "npc/lir.png"
@@ -1285,11 +1534,44 @@
    "talk": null,
    "sells": [
     [
+     "Fire Armor",
+     "37180"
+    ],
+    [
+     "Ice Armor",
+     "45710"
+    ],
+    [
+     "Ice Helm",
+     "34850"
+    ],
+    [
      "Chunk of Iron",
      "200"
     ]
    ],
-   "buys": [],
+   "buys": [
+    [
+     "Chunk of Iron",
+     "10"
+    ],
+    [
+     "Fire Armor",
+     "18590"
+    ],
+    [
+     "Dragon Shield",
+     "19335"
+    ],
+    [
+     "Ice Armor",
+     "22855"
+    ],
+    [
+     "Ice Helm",
+     "17425"
+    ]
+   ],
    "art": "npc/mellanie.png"
   },
   {
@@ -1300,12 +1582,7 @@
    "where": "not placed",
    "quest": null,
    "talk": null,
-   "sells": [
-    [
-     "Damaged Armor",
-     "10"
-    ]
-   ],
+   "sells": [],
    "buys": [],
    "art": null
   },
@@ -1321,7 +1598,7 @@
    "buys": [
     [
      "Ale",
-     "50"
+     "4"
     ]
    ],
    "art": null
@@ -1330,36 +1607,86 @@
    "name": "Miqa",
    "slug": "miqa",
    "role": "merchant, quest giver",
-   "places": [],
-   "where": "not placed",
+   "places": [
+    "Plantsville Armory"
+   ],
+   "where": "x20107y20001 (Plantsville Armory)",
    "quest": null,
    "talk": null,
    "sells": [
     [
-     "Plate Boots",
-     "1200"
+     "Plate Helm",
+     "140"
     ],
     [
-     "Plate Helm",
-     "1200"
+     "Plate Boots",
+     "330"
     ],
     [
      "Steel Shield",
-     "1500"
+     "60"
+    ],
+    [
+     "Leather Boots",
+     "20"
+    ],
+    [
+     "Leather Cap",
+     "20"
+    ],
+    [
+     "Small Shield",
+     "20"
+    ],
+    [
+     "Chain Boots",
+     "50"
+    ],
+    [
+     "Cherry Shield",
+     "50"
+    ],
+    [
+     "Chain Helm",
+     "60"
     ]
    ],
    "buys": [
     [
      "Plate Boots",
-     "600"
+     "165"
     ],
     [
      "Plate Helm",
-     "600"
+     "70"
     ],
     [
      "Steel Shield",
-     "750"
+     "30"
+    ],
+    [
+     "Leather Boots",
+     "10"
+    ],
+    [
+     "Leather Cap",
+     "10"
+    ],
+    [
+     "Small Shield",
+     "10"
+    ],
+    [
+     "Chain Boots",
+     "25"
+    ],
+    [
+     "Cherry Shield",
+     "25"
+    ],
+    [
+     "Chain Helm",
+     "30"
     ]
    ],
    "art": null
@@ -1394,31 +1721,55 @@
     [
      "Web Book",
      "5000"
+    ],
+    [
+     "Wind Wave Book",
+     "500"
+    ],
+    [
+     "Dispel Illusions Book",
+     "5000"
+    ],
+    [
+     "Recall Book",
+     "5000"
     ]
    ],
    "buys": [
     [
      "Create Food Book",
-     "500"
-    ],
-    [
-     "Inxition Book",
-     "600"
-    ],
-    [
-     "Fireball Book",
-     "700"
-    ],
-    [
-     "Minor Heal",
      "400"
     ],
     [
+     "Inxition Book",
+     "320"
+    ],
+    [
+     "Fireball Book",
+     "40"
+    ],
+    [
+     "Minor Heal",
+     "320"
+    ],
+    [
      "Web Book",
-     "2500"
+     "2000"
+    ],
+    [
+     "Wind Wave Book",
+     "200"
+    ],
+    [
+     "Dispel Illusions Book",
+     "2000"
+    ],
+    [
+     "Recall Book",
+     "2000"
     ]
    ],
-   "art": null
+   "art": "npc/mira.png"
   },
   {
    "name": "Missie",
@@ -1432,25 +1783,121 @@
    "talk": null,
    "sells": [
     [
-     "Steel Shield",
-     "25000"
+     "Titanium Armor",
+     "3800"
     ],
     [
-     "Gauntlets",
-     "10000"
+     "Death Armor",
+     "1760"
+    ],
+    [
+     "Lizard Armor",
+     "5710"
+    ],
+    [
+     "Silver Armor",
+     "7880"
+    ],
+    [
+     "War Helm",
+     "870"
+    ],
+    [
+     "Fire Helm",
+     "890"
+    ],
+    [
+     "Death Helm",
+     "910"
+    ],
+    [
+     "Pharaoh Helm",
+     "930"
+    ],
+    [
+     "Silver Helm",
+     "1970"
+    ],
+    [
+     "Dark Shield",
+     "1480"
+    ],
+    [
+     "Gold Shield",
+     "2530"
+    ],
+    [
+     "Fire Shield",
+     "4280"
+    ],
+    [
+     "Silver Boots",
+     "2040"
+    ],
+    [
+     "Ruby Ring",
+     "990"
     ]
    ],
    "buys": [
     [
      "Steel Shield",
-     "300"
+     "30"
     ],
     [
      "Gauntlets",
-     "5000"
+     "1125"
+    ],
+    [
+     "Dark Shield",
+     "740"
+    ],
+    [
+     "War Helm",
+     "435"
+    ],
+    [
+     "Fire Helm",
+     "445"
+    ],
+    [
+     "Death Helm",
+     "455"
+    ],
+    [
+     "Gold Shield",
+     "1265"
+    ],
+    [
+     "Pharaoh Helm",
+     "465"
+    ],
+    [
+     "Titanium Armor",
+     "1900"
+    ],
+    [
+     "Death Armor",
+     "880"
+    ],
+    [
+     "Ruby Ring",
+     "495"
+    ],
+    [
+     "Lizard Armor",
+     "2855"
+    ],
+    [
+     "Fire Shield",
+     "2140"
+    ],
+    [
+     "Silver Armor",
+     "3940"
     ]
    ],
-   "art": null
+   "art": "npc/missie.png"
   },
   {
    "name": "Mizella",
@@ -1530,8 +1977,10 @@
    "name": "Plone",
    "slug": "plone",
    "role": "merchant, quest giver",
-   "places": [],
-   "where": "not placed",
+   "places": [
+    "The Chapel"
+   ],
+   "where": "x20021y20025 (The Chapel)",
    "quest": null,
    "talk": null,
    "sells": [
@@ -1545,27 +1994,51 @@
     ],
     [
      "Blue Crystals",
-     "7"
+     "13"
     ],
     [
      "Red Crystals",
-     "15"
+     "17"
     ],
     [
      "Green Crystals",
-     "18"
+     "29"
     ],
     [
      "Yellow Crystals",
-     "20"
-    ],
-    [
-     "Purple Crystals",
      "23"
     ],
     [
+     "Purple Crystals",
+     "41"
+    ],
+    [
      "White Crystals",
-     "26"
+     "61"
+    ],
+    [
+     "Blue Potion",
+     "20"
+    ],
+    [
+     "Green Potion",
+     "30"
+    ],
+    [
+     "Purple Potion",
+     "30"
+    ],
+    [
+     "Red Potion",
+     "20"
+    ],
+    [
+     "White Potion",
+     "35"
+    ],
+    [
+     "Yellow Potion",
+     "28"
     ]
    ],
    "buys": [
@@ -1603,7 +2076,27 @@
     ],
     [
      "White Potion",
-     "35"
+     "14"
+    ],
+    [
+     "Blue Potion",
+     "8"
+    ],
+    [
+     "Green Potion",
+     "12"
+    ],
+    [
+     "Purple Potion",
+     "12"
+    ],
+    [
+     "Red Potion",
+     "8"
+    ],
+    [
+     "Yellow Potion",
+     "11"
     ]
    ],
    "art": null
@@ -1615,13 +2108,13 @@
    "places": [
     "Welcome to Star"
    ],
-   "where": "x20087y20031, x5004y4969 (Welcome to Star), xh122yh120",
+   "where": "x5004y4969 (Welcome to Star), x5039y5021, xh122yh120",
    "quest": null,
    "talk": null,
    "sells": [
     [
      "Axe",
-     "200"
+     "330"
     ],
     [
      "Saw",
@@ -1631,7 +2124,7 @@
    "buys": [
     [
      "Axe",
-     "100"
+     "50"
     ],
     [
      "Saw",
@@ -1664,27 +2157,43 @@
     [
      "Inxition Book",
      "800"
+    ],
+    [
+     "Splash Book",
+     "100"
+    ],
+    [
+     "Whirlwind Book",
+     "100"
     ]
    ],
    "buys": [
     [
      "Wooden Staff",
-     "150"
+     "75"
     ],
     [
      "Minor Heal Book",
-     "250"
+     "200"
     ],
     [
      "Fireball Book",
-     "600"
+     "40"
     ],
     [
      "Inxition Book",
-     "400"
+     "320"
+    ],
+    [
+     "Splash Book",
+     "40"
+    ],
+    [
+     "Whirlwind Book",
+     "40"
     ]
    ],
-   "art": null
+   "art": "npc/qeiros.png"
   },
   {
    "name": "Ratmas",
@@ -1699,54 +2208,94 @@
    "talk": null,
    "sells": [
     [
-     "Leather Boots",
-     "400"
-    ],
-    [
-     "Leather Cap",
-     "400"
-    ],
-    [
      "Leather Armor",
-     "500"
+     "50"
     ],
     [
-     "Small Shield",
-     "600"
+     "Wizard's Robe",
+     "20"
     ],
     [
      "Chain Armor",
-     "1000"
+     "220"
     ],
     [
-     "Chain Helm",
-     "700"
+     "Ninja Outfit",
+     "360"
+    ],
+    [
+     "White Robe",
+     "140"
+    ],
+    [
+     "Plate Armor",
+     "810"
+    ],
+    [
+     "Necromancer's Robe",
+     "70"
+    ],
+    [
+     "Royal Uniform",
+     "450"
+    ],
+    [
+     "Dark Armor",
+     "1780"
     ]
    ],
    "buys": [
     [
      "Leather Boots",
-     "200"
+     "10"
     ],
     [
      "Leather Cap",
-     "200"
+     "10"
     ],
     [
      "Leather Armor",
-     "250"
+     "25"
     ],
     [
      "Small Shield",
-     "300"
+     "10"
     ],
     [
      "Chain Armor",
-     "500"
+     "110"
     ],
     [
      "Chain Helm",
-     "350"
+     "30"
+    ],
+    [
+     "Wizard's Robe",
+     "10"
+    ],
+    [
+     "Ninja Outfit",
+     "180"
+    ],
+    [
+     "White Robe",
+     "70"
+    ],
+    [
+     "Plate Armor",
+     "405"
+    ],
+    [
+     "Necromancer's Robe",
+     "35"
+    ],
+    [
+     "Royal Uniform",
+     "225"
+    ],
+    [
+     "Dark Armor",
+     "890"
     ]
    ],
    "art": "npc/ratmas.png"
@@ -1769,8 +2318,10 @@
    "name": "Rutxon",
    "slug": "rutxon",
    "role": "merchant, quest giver",
-   "places": [],
-   "where": "not placed",
+   "places": [
+    "Coastline Path"
+   ],
+   "where": "x5053y4992 (Coastline Path)",
    "quest": null,
    "talk": null,
    "sells": [
@@ -1790,15 +2341,15 @@
    "buys": [
     [
      "Firebolt Book",
-     "5000"
+     "4000"
     ],
     [
      "Web Book",
-     "5000"
+     "2000"
     ],
     [
      "Morph Book",
-     "4000"
+     "3200"
     ]
    ],
    "art": null
@@ -1866,11 +2417,11 @@
    "buys": [
     [
      "House Key",
-     "150"
+     "120"
     ],
     [
      "Guild Key",
-     "250"
+     "200"
     ]
    ],
    "art": "npc/smithy.png"
@@ -1906,27 +2457,27 @@
     ],
     [
      "Blue Crystals",
-     "7"
+     "13"
     ],
     [
      "Red Crystals",
-     "15"
+     "17"
     ],
     [
      "Green Crystals",
-     "18"
+     "29"
     ],
     [
      "Yellow Crystals",
-     "20"
-    ],
-    [
-     "Purple Crystals",
      "23"
     ],
     [
+     "Purple Crystals",
+     "41"
+    ],
+    [
      "White Crystals",
-     "26"
+     "61"
     ]
    ],
    "buys": [
@@ -1956,11 +2507,11 @@
     ],
     [
      "Purple Sand",
-     "65"
+     "62"
     ],
     [
      "Purple Potion",
-     "32"
+     "12"
     ]
    ],
    "art": null
@@ -1992,19 +2543,19 @@
     ],
     [
      "Blue Crystals",
-     "7"
+     "13"
     ],
     [
      "Red Crystals",
-     "15"
+     "17"
     ],
     [
      "Yellow Crystals",
-     "20"
+     "23"
     ],
     [
      "Green Crystals",
-     "18"
+     "29"
     ],
     [
      "Yellow Sand",
@@ -2013,6 +2564,30 @@
     [
      "Green Sand",
      "1500"
+    ],
+    [
+     "Blue Potion",
+     "20"
+    ],
+    [
+     "Green Potion",
+     "30"
+    ],
+    [
+     "Purple Potion",
+     "30"
+    ],
+    [
+     "Red Potion",
+     "20"
+    ],
+    [
+     "White Potion",
+     "35"
+    ],
+    [
+     "Yellow Potion",
+     "28"
     ]
    ],
    "buys": [
@@ -2038,7 +2613,7 @@
     ],
     [
      "Yellow Sand",
-     "65"
+     "62"
     ],
     [
      "Green Sand",
@@ -2046,11 +2621,27 @@
     ],
     [
      "Yellow Potion",
-     "28"
+     "11"
     ],
     [
      "Green Potion",
-     "32"
+     "12"
+    ],
+    [
+     "Blue Potion",
+     "8"
+    ],
+    [
+     "Purple Potion",
+     "12"
+    ],
+    [
+     "Red Potion",
+     "8"
+    ],
+    [
+     "White Potion",
+     "14"
     ]
    ],
    "art": "npc/tela.png"
@@ -2095,15 +2686,15 @@
    "buys": [
     [
      "Apple",
-     "5"
+     "1"
     ],
     [
      "Ale",
-     "5"
+     "4"
     ],
     [
      "Pie",
-     "5"
+     "4"
     ]
    ],
    "art": "npc/teral.png"
@@ -2137,10 +2728,10 @@
    "slug": "trianus",
    "role": "Warrior's faction leader",
    "places": [
-    "The Royal Chamer",
+    "The Royal Chamber",
     "Guarania's Abandoned castle"
    ],
-   "where": "x20022y20024 (The Royal Chamer), x20109y20024, xcloudycloud (Guarania's Abandoned castle)",
+   "where": "x20022y20024 (The Royal Chamber), x20109y20024, xcloudycloud (Guarania's Abandoned castle)",
    "quest": null,
    "talk": null,
    "sells": [],
@@ -2152,21 +2743,53 @@
    "slug": "trimble",
    "role": "merchant, quest giver",
    "places": [],
-   "where": "not placed",
+   "where": "x20044y20031",
    "quest": null,
    "talk": null,
    "sells": [
     [
+     "Gold Sword",
+     "32380"
+    ],
+    [
+     "Rune Sword",
+     "48320"
+    ],
+    [
+     "Lord's Staff",
+     "19200"
+    ],
+    [
+     "Gold Armor",
+     "7760"
+    ],
+    [
+     "Rune Armor",
+     "17160"
+    ],
+    [
+     "Dark Helm",
+     "3410"
+    ],
+    [
+     "Rune Helm",
+     "5700"
+    ],
+    [
+     "Death Shield",
+     "6680"
+    ],
+    [
+     "Pharaoh Shield",
+     "9860"
+    ],
+    [
      "Gauntlets",
-     "1500"
+     "2250"
     ],
     [
      "Ring of Quickness",
      "2000"
-    ],
-    [
-     "Shamanic Shield",
-     "6000"
     ]
    ],
    "buys": [
@@ -2180,7 +2803,43 @@
     ],
     [
      "Shamanic Shield",
-     "3000"
+     "35"
+    ],
+    [
+     "Dark Helm",
+     "1705"
+    ],
+    [
+     "Death Shield",
+     "3340"
+    ],
+    [
+     "Lord's Staff",
+     "9600"
+    ],
+    [
+     "Gold Sword",
+     "16190"
+    ],
+    [
+     "Pharaoh Shield",
+     "4930"
+    ],
+    [
+     "Gold Armor",
+     "3880"
+    ],
+    [
+     "Rune Helm",
+     "2850"
+    ],
+    [
+     "Rune Sword",
+     "24160"
+    ],
+    [
+     "Rune Armor",
+     "8580"
     ]
    ],
    "art": "npc/trimble.png"
@@ -2197,12 +2856,40 @@
    "talk": null,
    "sells": [
     [
-     "Long Sword",
-     "15000"
+     "Scimitar",
+     "2980"
     ],
     [
-     "Short Sword",
-     "10000"
+     "War Hammer",
+     "4640"
+    ],
+    [
+     "Gold Staff",
+     "4090"
+    ],
+    [
+     "Steel Scimitar",
+     "4710"
+    ],
+    [
+     "Gold Axe",
+     "6470"
+    ],
+    [
+     "Dark Sword",
+     "9270"
+    ],
+    [
+     "Fire Sword",
+     "8580"
+    ],
+    [
+     "Ice Sword",
+     "11710"
+    ],
+    [
+     "Knight's Sword",
+     "14750"
     ]
    ],
    "buys": [
@@ -2217,6 +2904,38 @@
     [
      "Dark Sword",
      "500"
+    ],
+    [
+     "Scimitar",
+     "1490"
+    ],
+    [
+     "War Hammer",
+     "2320"
+    ],
+    [
+     "Gold Staff",
+     "2045"
+    ],
+    [
+     "Steel Scimitar",
+     "2355"
+    ],
+    [
+     "Gold Axe",
+     "3235"
+    ],
+    [
+     "Fire Sword",
+     "4290"
+    ],
+    [
+     "Ice Sword",
+     "5855"
+    ],
+    [
+     "Knight's Sword",
+     "7375"
     ]
    ],
    "art": "npc/trixin.png"
@@ -2234,19 +2953,59 @@
    "sells": [
     [
      "Knife",
-     "20"
-    ],
-    [
-     "Dagger",
-     "50"
+     "140"
     ],
     [
      "Short Sword",
+     "510"
+    ],
+    [
+     "Wooden Staff",
+     "150"
+    ],
+    [
+     "Axe",
+     "330"
+    ],
+    [
+     "Dagger",
+     "340"
+    ],
+    [
+     "Spear",
+     "600"
+    ],
+    [
+     "Katana",
+     "550"
+    ],
+    [
+     "Bo",
+     "1290"
+    ],
+    [
+     "Steel Staff",
+     "1490"
+    ],
+    [
+     "Wooden Bow",
      "500"
     ],
     [
+     "Wooden Crossbow",
+     "740"
+    ],
+    [
      "Long Sword",
-     "800"
+     "1470"
+    ],
+    [
+     "Cherry Staff",
+     "2060"
+    ],
+    [
+     "Broad Sword",
+     "2850"
     ]
    ],
    "buys": [
@@ -2268,11 +3027,11 @@
     ],
     [
      "Chunk of Iron",
-     "30"
+     "20"
     ],
     [
      "Chunk of Steel",
-     "55"
+     "45"
     ],
     [
      "Chunk of Zirconium",
@@ -2280,15 +3039,31 @@
     ],
     [
      "Chunk of Star",
-     "135"
+     "130"
     ],
     [
      "Chunk of Silver",
-     "175"
+     "80"
     ],
     [
      "Chunk of Rune",
-     "200"
+     "170"
+    ],
+    [
+     "Chunk of Ice",
+     "90"
+    ],
+    [
+     "Chunk of Fire",
+     "110"
+    ],
+    [
+     "Wooden Staff",
+     "75"
+    ],
+    [
+     "Axe",
+     "165"
     ]
    ],
    "art": "npc/vin.png"
@@ -2297,17 +3072,36 @@
    "name": "Water God",
    "slug": "water-god",
    "role": "merchant, quest giver",
-   "places": [],
-   "where": "not placed",
+   "places": [
+    "Star Fishing Docks"
+   ],
+   "where": "x5002y4967 (Star Fishing Docks)",
    "quest": null,
    "talk": "Standing before you is the being that controls all water in the world.",
    "sells": [
     [
      "Splash Book",
      "100"
+    ],
+    [
+     "Major Heal Book",
+     "40000"
+    ],
+    [
+     "Spirit Shield Spell Book",
+     "40000"
     ]
    ],
-   "buys": [],
+   "buys": [
+    [
+     "Major Heal Book",
+     "16000"
+    ],
+    [
+     "Spirit Shield Spell Book",
+     "16000"
+    ]
+   ],
    "art": null
   },
   {
@@ -2347,11 +3141,11 @@
     ],
     [
      "Chunk of Iron",
-     "100"
+     "20"
     ],
     [
      "Shovel",
-     "150"
+     "120"
     ]
    ],
    "art": "npc/wenslas.png"
@@ -2360,8 +3154,10 @@
    "name": "Wind God",
    "slug": "wind-god",
    "role": "merchant, quest giver",
-   "places": [],
-   "where": "not placed",
+   "places": [
+    "Brinkston"
+   ],
+   "where": "x4980y5040 (Brinkston)",
    "quest": null,
    "talk": "The Wind Shaman controls the mightiest storms, to the calm breeze.",
    "sells": [
@@ -2372,22 +3168,47 @@
     [
      "Wind Wave Book",
      "500"
+    ],
+    [
+     "Bolt Book",
+     "10000"
+    ],
+    [
+     "Crush Book",
+     "10000"
+    ],
+    [
+     "Hold Book",
+     "10000"
     ]
    ],
-   "buys": [],
+   "buys": [
+    [
+     "Bolt Book",
+     "4000"
+    ],
+    [
+     "Crush Book",
+     "4000"
+    ],
+    [
+     "Hold Book",
+     "4000"
+    ]
+   ],
    "art": null
   },
   {
    "name": "Wrel",
    "slug": "wrel",
-   "role": "healer (Minor Heal), quest giver",
+   "role": "quest giver",
    "places": [
     "Plantsville Church",
     "Palm Chapel"
    ],
    "where": "x20012y20024 (Plantsville Church), x20038y20024 (Palm Chapel)",
    "quest": null,
-   "talk": "When you find the one you love I would love to marry you both, just check with my Curate for a free place in my diary.",
+   "talk": "When you find the one you love I would love to marry you both, just check with Teli for a free place in my schedule.",
    "sells": [],
    "buys": [],
    "art": "npc/wrel.png"

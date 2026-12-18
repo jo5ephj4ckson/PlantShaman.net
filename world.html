@@ -3,8 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>World Atlas — Plant Shaman Online</title>
+<title>World Atlas | Plant Shaman Online</title>
 <meta name="description" content="The regions, towns, people, factions, quests and buried treasure of Plant Shaman Online.">
+<meta property="og:image" content="assets/img/brand/og-default.jpg">
+<link rel="icon" href="assets/img/brand/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
@@ -27,13 +31,17 @@
 <section class="section" style="padding-bottom:2rem">
   <div class="wrap">
     <p class="kicker">The atlas</p>
-    <h1 style="max-width:20ch">Eleven regions, one road out of Star</h1>
-    <p class="lede">Every screen in the world is 17 × 12 tiles of 32 pixels, and most of them join edge to edge without a loading break. Walking from the starting vale to the ash fields of Emberfall is a single uninterrupted journey — if you survive it.</p>
+    <h1 style="max-width:20ch">Eleven regions, one long road ahead</h1>
+    <p class="lede">The world is walked on foot, screen by screen, and most screens join edge to edge with no break between. A traveller can set out from Spawn Point and keep walking to the ash fields of Emberfall, if the road lets them.</p>
+    <figure class="figure">
+      <img src="assets/img/world/world-map.png" alt="Full world map showing Guarania, Star, Plantsville, Palm City, Royal Castle and Paradise">
+      <figcaption>The full world map: settlements, roads, docks, sea lanes and the landmarks between them.</figcaption>
+    </figure>
     <div class="stat-strip" style="margin-top:2rem">
-      <div class="stat"><b>2,535</b><span>Screens</span></div>
-      <div class="stat"><b>1,658</b><span>Reachable on foot</span></div>
-      <div class="stat"><b>78</b><span>NPCs</span></div>
-      <div class="stat"><b>42</b><span>Quest givers</span></div>
+      <div class="stat"><b>2,529</b><span>Screens</span></div>
+      <div class="stat"><b>1,668</b><span>Reachable on foot</span></div>
+      <div class="stat"><b>78</b><span>People</span></div>
+      <div class="stat"><b>43</b><span>Quest givers</span></div>
     </div>
   </div>
 </section>
@@ -43,9 +51,53 @@
     <div class="section-head">
       <p class="kicker">Regions</p>
       <h2>Where you are, and what lives there</h2>
-      <p class="lede">The survey maps below are the game's own: the coloured shape is walkable ground, the white dots are towns and the small markers are shops, caves and shrines.</p>
+      <p class="lede">Each region is shown as it appears in the game. Where a survey map exists, it sits beside the scene: the coloured shape is walkable ground, the white dots are towns, and the small marks are shops, caves and shrines.</p>
     </div>
     <div id="region-list"></div>
+    <div class="section-head" style="margin-top:2.6rem">
+      <h3>Monsters by region</h3>
+      <p class="small muted">Since December 2026 each settlement is the centre of its own level range. Every ordinary hunting screen holds one species, and roads climb gently from one range to the next.</p>
+    </div>
+    <div class="table-wrap" style="max-height:none">
+      <table>
+        <thead><tr><th>Region or road</th><th>Levels</th><th>Notable creatures</th></tr></thead>
+        <tbody>
+          <tr><td>New Player Spawn Area</td><td class="num">1–20</td><td>Slime, Wolf</td></tr>
+          <tr><td>Plantsville</td><td class="num">1–20</td><td>Slime, Wolf, Imp, Orc, Cyclops, Elf, Mega Slime</td></tr>
+          <tr><td>Palm City</td><td class="num">20–40</td><td>Lizard Warrior, Snared Loah, Demon</td></tr>
+          <tr><td>Berkana</td><td class="num">25–45</td><td>Assassin, Demon, Orc Lord, Yeti, Snared Loah</td></tr>
+          <tr><td>Brinkston</td><td class="num">40–60</td><td>Stone Skull, Yeti, Dragon Snake, Dark Fairy, Centaur</td></tr>
+          <tr><td>Paradise</td><td class="num">45–65</td><td>Dragon Snake, Yeti, Dark Fairy</td></tr>
+          <tr><td>Guarania</td><td class="num">60–80</td><td>Dragon, Dragon Hatchling, Mutant Worm, Centaur, Snow Serpent</td></tr>
+          <tr><td>Star</td><td class="num">80–90</td><td>Snow Demon, Fire Demon, Gryphon, Snow Serpent</td></tr>
+          <tr><td>Royal Castle</td><td class="num">90–100</td><td>Gryphon, Hellhound</td></tr>
+          <tr><td>The Graveyard (east of Guarania)</td><td class="num">16–30</td><td>Zombie, Skeleton, Death, Ghost</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section-head" style="margin-top:2.6rem">
+      <h3>More places on the road</h3>
+      <p class="small muted">The Royal Castle, Berkana, Brinkston, the New Player Spawn Area and the Graveyard are part of the same connected world. Eight roads join the settlements: Greenway, Northwood Trail, Westmarch Road, Saltmarsh Way, Berkana Road, Sunward Road, Coastline Path and King's Highroad. Two sea lanes connect Palm City to Brinkston (Southern Reach) and Paradise (Eastern Sound).</p>
+    </div>
+    <div class="figure-grid">
+      <figure class="figure">
+        <img src="assets/img/screens/world/regions/royal-castle.jpg" alt="Royal Castle grounds in game" loading="lazy">
+        <figcaption>Royal Castle</figcaption>
+      </figure>
+      <figure class="figure">
+        <img src="assets/img/screens/world/regions/berkana.jpg" alt="Berkana town in game" loading="lazy">
+        <figcaption>Berkana</figcaption>
+      </figure>
+      <figure class="figure">
+        <img src="assets/img/screens/world/regions/brinkston.jpg" alt="Brinkston in game" loading="lazy">
+        <figcaption>Brinkston</figcaption>
+      </figure>
+      <figure class="figure">
+        <img src="assets/img/screens/world/regions/new-player-spawn.jpg" alt="New Player Spawn Area in game" loading="lazy">
+        <figcaption>New Player Spawn Area</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
@@ -54,7 +106,7 @@
     <div class="section-head">
       <p class="kicker">People</p>
       <h2>The seventy-eight who live here</h2>
-      <p class="lede">Shopkeepers, bankers, healers, faction leaders and townsfolk. Most of them will also give you an errand if you ask.</p>
+      <p class="lede">Shopkeepers, bankers, healers, faction leaders and townsfolk. Most will set you an errand if you ask.</p>
     </div>
     <div class="toolbar" style="position:static">
       <input class="search" id="npc-search" type="search" placeholder="Search a name, role or place…" aria-label="Search people">
@@ -78,7 +130,7 @@
       <div>
         <p class="kicker">Factions</p>
         <h2>Three heads on a table</h2>
-        <p class="lede">Faction membership is bought with the heads of rivals. Kill a member of another faction, carry the head to your leader, and your faction gains a point of power while you gain about two hours of membership.</p>
+        <p class="lede">A place in a faction is paid for with the head of a rival. Kill a member of another faction and carry the head to a leader: your faction gains a point of power, and you gain about two hours of membership. The Warrior faction starts at 150 power; the Shaman and Adventurer factions start at 0.</p>
         <div class="table-wrap" style="max-height:none;margin-top:1.4rem">
           <table>
             <thead><tr><th>Faction</th><th>Leader</th><th>Head</th><th>Min. HP</th></tr></thead>
@@ -89,9 +141,15 @@
             </tbody>
           </table>
         </div>
-        <p style="margin-top:1.2rem">Ask a leader <kbd>who is in power</kbd> to hear the standings. The bonus scales with power up to 9 and then resets past 200 — see the <a href="guide.html#factions">play guide</a> for the full table.</p>
+        <p style="margin-top:1.2rem">Ask a leader <kbd>who is in power</kbd> to hear the standings. Power brings a growing bonus to every member of the faction, but past 200 the bonus falls away and the count begins again. Fights between opposing factions, inside the PK church and on the Palm Arena floor are sanctioned: they count as no murder and cost no reputation. Same-faction and faction-against-neutral kills still cost reputation. The <a href="guide.html#factions">play guide</a> shows what each level of power grants.</p>
       </div>
-      <img src="assets/img/monsters/angela.png" alt="Angela, leader of the Shaman faction" style="max-height:460px;object-fit:contain;background:radial-gradient(60% 60% at 50% 45%,rgba(111,174,95,.16),transparent 70%);border-radius:12px">
+      <div>
+        <div class="gallery">
+          <figure><img src="assets/img/npc/angela.png" alt="Angela, leader of the Shaman faction"><figcaption>Angela · Shaman</figcaption></figure>
+          <figure><img src="assets/img/npc/trianus.png" alt="Trianus, leader of the Warrior's faction"><figcaption>Trianus · Warrior's</figcaption></figure>
+          <figure><img src="assets/img/npc/corin.png" alt="Corin, leader of the Adventurer's faction"><figcaption>Corin · Adventurer's</figcaption></figure>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -99,33 +157,33 @@
 <section class="section alt" id="treasure">
   <div class="wrap">
     <div class="section-head">
-      <p class="kicker">Small systems</p>
+      <p class="kicker">Curiosities</p>
       <h2>Chests, rumours and buried gold</h2>
-      <p class="lede">The parts of the world that reward curiosity more than levels.</p>
+      <p class="lede">The corners of the world that reward curiosity more than levels.</p>
     </div>
     <div class="grid cols-3">
       <article class="card"><div class="card-body">
         <h3>Quest chests</h3>
-        <p>Six named chests — Gold, Emerald, Steel, Wind, Water and Dark — restock from their own lists. The Dark Chest can hold a Laser Sword or a Gold Staff; the Gold Chest a Hammer or Thor's Hammer.</p>
+        <p>Six named chests (Gold, Emerald, Steel, Wind, Water and Dark) restock from time to time. The Dark Chest can hold a Laser Sword or a Gold Staff; the Gold Chest a Hammer or Thor's Hammer.</p>
       </div></article>
       <article class="card"><div class="card-body">
         <h3>Buried treasure</h3>
-        <p>One item is buried on one of twenty-one screens at any moment. Ask an NPC about treasure for a rumour, then dig with a shovel. Past finds include a Ruby Ring, a Ring of Experience, or several hundred gold.</p>
+        <p>A single treasure is buried somewhere among twenty-one screens at any time. Ask an NPC about treasure for a rumour, then dig with a shovel. Past finds include a Ruby Ring, a Ring of Experience, or several hundred gold.</p>
       </div></article>
       <article class="card"><div class="card-body">
         <h3>Errands</h3>
-        <p>Say “quest” near any NPC and they will ask for an item. Deliver it and they thank you and pick a new request. The chain of wants and rewards rotates forever.</p>
+        <p>Say “quest” near any NPC and they will ask for an item. Deliver it, and they thank you and pick a new request. The chain of wants and rewards never ends.</p>
       </div></article>
     </div>
 
     <div class="split" style="margin-top:2.6rem">
       <figure class="figure" style="margin:0">
-        <img src="assets/img/screens/snowfield.jpg" alt="Snow-covered forest screens">
-        <figcaption>Winter changes the world: rain falls as snow, owls and winter rabbits appear, and the lakes freeze over.</figcaption>
+        <img src="assets/img/screens/guide/season-winter.jpg" alt="Snow-covered forest in winter">
+        <figcaption>When winter comes, rain falls as snow, owls and winter rabbits appear, and the lakes freeze over.</figcaption>
       </figure>
       <figure class="figure" style="margin:0">
-        <img src="assets/img/screens/boat.jpg" alt="A boat at the shoreline">
-        <figcaption>Boats launch facing water. Airships need a landing pad, and fly over everything except mountains.</figcaption>
+        <img src="assets/img/screens/world/regions/palm.jpg" alt="Boats at the Palm City docks">
+        <figcaption>Boats are launched toward open water. Airships need a landing pad and can cross everything but mountains.</figcaption>
       </figure>
     </div>
   </div>
@@ -137,14 +195,14 @@
     <div class="footer-grid">
       <div>
         <a class="brand" href="index.html"><img src="assets/img/brand/mark.png" alt=""><span>Plant Shaman <b>Online</b></span></a>
-        <p style="margin-top:1rem">Region counts, screen totals and NPC placements come from the game's world atlas; the maps are its own survey exports.</p>
+        <p style="margin-top:1rem">Regions, counts and maps reflect the current game of Plant Shaman Online.</p>
       </div>
       <div><h5>Guide</h5><a href="guide.html">Getting started</a><a href="guide.html#combat">Combat</a><a href="guide.html#skills">Life skills</a><a href="guide.html#commands">Commands</a></div>
       <div><h5>Compendium</h5><a href="bestiary.html">Bestiary</a><a href="items.html">Items</a><a href="world.html">World atlas</a><a href="world.html#people">People</a></div>
-      <div><h5>At a glance</h5><a href="bestiary.html">49 creatures</a><a href="items.html">425 items</a><a href="world.html">11 regions</a><a href="world.html#factions">Factions</a></div>
+      <div><h5>At a glance</h5>        <a href="bestiary.html">48 creatures</a><a href="items.html">467 items</a><a href="world.html">11 regions</a><a href="world.html#factions">Factions</a></div>
     </div>
     <div class="footer-bottom">
-      <span>Plant Shaman Online — unofficial world guide</span>
+      <span>Plant Shaman Online · unofficial world guide</span>
       <span>Art and game content &copy; their creators</span>
     </div>
   </div>
