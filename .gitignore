@@ -4,3 +4,7 @@ __pycache__/
 
 # Freebuff Desktop project metadata
 .freebuff/
+
+# Freebuff Sites deploy output and metadata
+.sites.json
+dist/
