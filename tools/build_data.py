@@ -154,57 +154,22 @@ def parse_items():
 
     sections = split_sections(text, "## ")
     out = []
+    def value_of(name):
+        v = items.get(name)
+        val = v.get("value") if v else None
+        return str(val) if val is not None else "-"
+
     for title, body in sections.items():
         title = clean(title)
         if title == "Contents":
             continue
         names = [clean(h) for h in re.findall(r"^### (.+)$", body, re.M)]
         rows = table_rows(body)
-        if names:
-            # Per-item sections: rows come from the game's item data.
-            if title == "Food and potions":
-                cols = ["Item", "Effect", "Value"]
-                data = []
-                for n in names:
-                    v = items.get(n) or {}
-                    hp = (v.get("heal") or {}).get("hp")
-                    sp = (v.get("heal") or {}).get("sp")
-                    parts = []
-                    if hp:
-                        parts.append(f"+{hp[0]}-{hp[0] + hp[1] - 1} HP")
-                    if sp:
-                        parts.append(f"+{sp[0]}-{sp[0] + sp[1] - 1} SP")
-                    data.append([n, ", ".join(parts) or "-", str(v.get("value") or 0)])
-            elif title == "Materials and ingredients":
-                cols = ["Item", "Kind", "Value"]
-                data = [[n, (items.get(n) or {}).get("kind") or "-", str((items.get(n) or {}).get("value") or 0)] for n in names]
-            elif title == "Quest and faction items":
-                cols = ["Item", "Kind", "Value"]
-                data = [[n, (items.get(n) or {}).get("kind") or "-", str((items.get(n) or {}).get("value") or 0)] for n in names]
-            elif title == "Deeds":
-                cols = ["Item", "Kind", "Value"]
-                data = [[n, (items.get(n) or {}).get("kind") or "-", str((items.get(n) or {}).get("value") or 0)] for n in names]
-            elif title == "Books":
-                cols = ["Item", "Teaches", "Value"]
-                data = []
-                for n in names:
-                    spell = re.sub(r"\s*(Spell\s+)?[Bb]ook$", "", n).strip()
-                    data.append([n, spell, str((items.get(n) or {}).get("value") or 0)])
-            elif title == "Keys":
-                cols = ["Item", "Kind", "Value"]
-                data = [[n, (items.get(n) or {}).get("kind") or "-", str((items.get(n) or {}).get("value") or 0)] for n in names]
-            else:
-                cols = ["Item", "Kind", "Value"]
-                data = [[n, (items.get(n) or {}).get("kind") or "-", str((items.get(n) or {}).get("value") or 0)] for n in names]
-            out.append({"id": slug(title), "title": title, "columns": cols, "rows": data})
-            continue
-        if len(rows) < 2:
-            continue
-        header = rows[0]
-        data = [r for r in rows[1:] if len(r) == len(header)]
-        if not data:
-            continue
-        if "Object" in header[0]:
+        header = rows[0] if rows else []
+        data = [r for r in rows[1:] if len(r) == len(header)] if rows else []
+
+        # Top-level summary tables win over the per-item sections beside them.
+        if data and "Object" in header[0]:
             out.append({
                 "id": slug(title),
                 "title": title,
@@ -212,24 +177,51 @@ def parse_items():
                 "rows": data,
             })
             continue
-        if "Item" not in header[0]:
+        if data and "Item" in header[0]:
+            if title in ("Weapons and tools", "Armour and accessories"):
+                idx = header.index("Value") if "Value" in header else len(header) - 1
+                header = header[:idx] + ["Level"] + header[idx:]
+                upgraded = []
+                for r in data:
+                    raw_name = re.sub(r"^\[|\]\(.*$", "", r[0]).lower()
+                    lvl = levels.get(raw_name)
+                    raw = r[:idx] + ([str(lvl)] if lvl else ["-"]) + r[idx:]
+                    upgraded.append(raw)
+                data = upgraded
+            out.append({
+                "id": slug(title),
+                "title": title,
+                "columns": header,
+                "rows": data,
+            })
             continue
-        if title in ("Weapons and tools", "Armour and accessories"):
-            idx = header.index("Value") if "Value" in header else len(header) - 1
-            header = header[:idx] + ["Level"] + header[idx:]
-            upgraded = []
-            for r in data:
-                raw_name = re.sub(r"^\[|\]\(.*$", "", r[0]).lower()
-                lvl = levels.get(raw_name)
-                raw = r[:idx] + ([str(lvl)] if lvl else ["-"]) + r[idx:]
-                upgraded.append(raw)
-            data = upgraded
-        out.append({
-            "id": slug(title),
-            "title": title,
-            "columns": header,
-            "rows": data,
-        })
+
+        if not names:
+            continue
+        # Per-item sections: rows come from the game's item data.
+        if title == "Food and potions":
+            cols = ["Item", "Effect", "Value"]
+            data = []
+            for n in names:
+                v = items.get(n) or {}
+                hp = (v.get("heal") or {}).get("hp")
+                sp = (v.get("heal") or {}).get("sp")
+                parts = []
+                if hp:
+                    parts.append(f"+{hp[0]}-{hp[0] + hp[1] - 1} HP")
+                if sp:
+                    parts.append(f"+{sp[0]}-{sp[0] + sp[1] - 1} SP")
+                data.append([n, ", ".join(parts) or "-", value_of(n)])
+        elif title == "Books":
+            cols = ["Item", "Teaches", "Value"]
+            data = []
+            for n in names:
+                spell = re.sub(r"\s*(Spell\s+)?[Bb]ook$", "", n).strip()
+                data.append([n, spell, value_of(n)])
+        else:
+            cols = ["Item", "Kind", "Value"]
+            data = [[n, (items.get(n) or {}).get("kind") or "-", value_of(n)] for n in names]
+        out.append({"id": slug(title), "title": title, "columns": cols, "rows": data})
     return {"sections": out}
 
 
