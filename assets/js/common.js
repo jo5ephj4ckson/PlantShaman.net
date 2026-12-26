@@ -74,6 +74,13 @@ export function initChrome() {
     });
   }
 
+  document.querySelectorAll(".toc-mobile a").forEach((link) => {
+    link.addEventListener("click", () => {
+      const box = link.closest("details");
+      if (box) box.open = false;
+    });
+  });
+
   watchReveals();
   // safety net: never leave content hidden if the observer misses it
   window.setTimeout(() => {
