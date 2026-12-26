@@ -1,16 +1,40 @@
 """Build the site's JSON from the PSO reference docs + game content files."""
 
+import argparse
 import json
 import os
 import re
 from collections import Counter
 
-GAME = r"C:/Users/PSNet Cannabis/Downloads/plant-shaman-online"
-# npm run docs in the game repo writes the current reference to docs/reference.
-REF = os.path.join(GAME, "docs", "reference")
-if not os.path.isdir(REF):
-    REF = r"C:/Users/PSNet Cannabis/Downloads/pso-reference-backup"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def resolve_paths():
+    """Find the game folder from --game, PSO_GAME, or the sibling folder."""
+    parser = argparse.ArgumentParser(description="Build data/*.json from the Plant Shaman Online game files.")
+    parser.add_argument("--game", default=os.environ.get("PSO_GAME"),
+                        help="Path to the plant-shaman-online folder (or set PSO_GAME).")
+    parser.add_argument("--reference", default=os.environ.get("PSO_REFERENCE"),
+                        help="Path to the reference docs (default: GAME/docs/reference).")
+    args = parser.parse_args()
+    game = args.game or os.path.join(os.path.dirname(ROOT), "plant-shaman-online")
+    game = os.path.abspath(game)
+    if not os.path.isdir(game):
+        raise SystemExit(
+            "Game folder not found: " + game + "\n"
+            "Pass --game /path/to/plant-shaman-online or set PSO_GAME."
+        )
+    ref = args.reference or os.environ.get("PSO_REFERENCE") or os.path.join(game, "docs", "reference")
+    ref = os.path.abspath(ref)
+    if not os.path.isdir(ref):
+        raise SystemExit(
+            "Reference docs not found: " + ref + "\n"
+            "Run 'npm run docs' in the game folder, or pass --reference /path/to/reference."
+        )
+    return game, ref
+
+
+GAME, REF = resolve_paths()
 DATA = os.path.join(ROOT, "data")
 
 IMG_ROOT = os.path.join(ROOT, "assets", "img")

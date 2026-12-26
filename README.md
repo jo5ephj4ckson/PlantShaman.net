@@ -1,4 +1,4 @@
-# Plant Shaman Online: world guide
+# Plant Shaman Online: official world guide
 
 An illustrated, static reference site for Plant Shaman Online: a play guide, a
 48-entry bestiary, item tables (425 items and 33 world objects), and a world
@@ -13,9 +13,9 @@ dependencies.
 node server.mjs          # http://127.0.0.1:4173
 ```
 
-Any static file server works; the pages fetch `data/*.json` at load, so opening
-`index.html` directly from disk (`file://`) will leave the bestiary, item tables
-and atlas empty.
+Any static file server works. The pages fetch `data/*.json` at load, so opening
+`index.html` directly from disk (`file://`) leaves the bestiary, item tables,
+world atlas and item icons empty.
 
 ## Pages
 
@@ -27,46 +27,88 @@ and atlas empty.
 | `items.html` | Weapons, armour, food, materials, keys, ammunition and tools |
 | `world.html` | 11 regions, the NPC directory, factions, chests and treasure |
 
+## Tools
+
+The Python tools need Python 3.10 or newer and the packages in
+`requirements.txt`:
+
+```bash
+pip install -r requirements.txt
+```
+
+The tools look for the game in the sibling folder `../plant-shaman-online` by
+default. On another PC, pass `--game /path/to/plant-shaman-online` or set the
+`PSO_GAME` environment variable. `extract_art.py` also needs the HD art folder:
+pass `--hd /path/to/HD Graphic PSO` or set `PSO_HD`. Both tools stop with a
+clear message when a folder is missing.
+
 ## Where the data comes from
 
-`tools/build_data.py` reads the game's own reference documents and content files
-and writes `data/bestiary.json`, `data/items.json` and `data/world.json`:
+`tools/build_data.py` reads the game's reference documents and content files and
+writes `data/bestiary.json`, `data/items.json` and `data/world.json`:
 
-- `Downloads/plant-shaman-online/docs/reference/`: MONSTERS.md, ITEMS.md, NPCS.md, WORLD-ATLAS.md
-- `Downloads/plant-shaman-online/content/`: monsters.json, items.json, world.json
+- `plant-shaman-online/docs/reference/`: MONSTERS.md, ITEMS.md, NPCS.md, WORLD-ATLAS.md
+- `plant-shaman-online/content/`: monsters.json, items.json, monster-regions.json
 
 Regenerate the game's reference docs first, then rebuild the site data:
 
 ```bash
 cd ../plant-shaman-online && npm run docs
-python tools/build_data.py
+cd ../PlantShaman.net && python tools/build_data.py
 ```
+
+On another PC:
+
+```bash
+python tools/build_data.py --game "D:/Games/plant-shaman-online"
+# or: PSO_GAME="D:/Games/plant-shaman-online" python tools/build_data.py
+```
+
+Wild spawns and regions come from `content/monster-regions.json`, which can be
+newer than the generated `MONSTERS.md`. `build_data.py` also reads
+`assets/img/image-sizes.json` so the JSON carries the WebP art paths and pixel
+sizes. Entries in `monsters.json` that are not creatures stay out of the
+bestiary: Ratite (removed from the game), Holy Shield (a spell, sold as the Holy
+Shield Book), and Web and Illusionary Spikes (spell effects). Unplaced NPCs and
+internal map-object names stay out of the world and item tables.
 
 ## Where the art comes from
 
-All of it is the game's own art. Nothing is generated. `tools/extract_art.py`
-cuts portraits from the painted sprite sheets and cut-outs from the HD asset
-folders in `Downloads/HD Graphic PSO` and
-`Downloads/plant-shaman-online/content/art`, and writes them to `assets/img/`:
-
-- **monsters**: one frame from each `*_Sheet.png`; Wolf, Snow Demon and Stone
-  Skull from the artist's facing sheets in `Downloads/`; Hellhound from its
-  single HD file
-- **npc**: the same treatment for the named character sheets
-- **items**: the painted category plates and the 128 px HD item icons
-- **regions**: the game's survey maps with the white background cut away
-- **screens**: in-game UI, region scenes and guide screenshots
-- **brand**: favicon, app icons, key art, poster and social card
-
-`tools/build_data.py` keeps entries from `content/monsters.json` out of the
-bestiary: Ratite (removed from the game), Holy Shield (a spell, sold as the
-Holy Shield Book; it now appears in the item tables' **Books** tab), and Web
-and Illusionary Spikes (spell effects, not creatures).
-
-Re-run after adding art:
+All of it is the game's own art. Nothing is generated. The original files live
+in `assets/originals/img/`. That folder is not deployed. The public WebP files
+live in `assets/img/` and are built with:
 
 ```bash
-python tools/extract_art.py
+python tools/optimize_images.py
 ```
 
-Requires Python with Pillow, numpy and scipy.
+The script resizes each image to about twice its displayed size, keeps
+transparency, writes `assets/img/image-sizes.json`, and updates the item icon
+paths in `assets/img/items/icons.json`. Browser icons and the social card stay
+in their original formats.
+
+`tools/extract_art.py` cuts some of the source art from the game library:
+
+- **monsters**: one frame from each sprite sheet, plus the artist's facing sheets
+- **npc**: the same treatment for named character sheets
+- **items**: the painted category plates
+- **regions**: the game's survey maps with the white background cut away
+- **screens**: a few scene and UI images
+- **brand**: logo and poster
+
+It writes the raw PNG/JPG files to `assets/originals/img/`. Run
+`tools/optimize_images.py` after it.
+
+`extract_art.py` does **not** create every image used on the site. It does not
+create the item icons or `assets/img/items/icons.json`, the region scene
+screenshots in `screens/world/regions/`, the UI and guide screenshots, the full
+world map, the social card or favicons/app icons, or the key-art crops. Those
+files are kept in `assets/originals/img/` and converted by
+`tools/optimize_images.py`.
+
+Example on another PC:
+
+```bash
+python tools/extract_art.py --game "D:/Games/plant-shaman-online" --hd "D:/Games/HD Graphic PSO"
+python tools/optimize_images.py
+```
