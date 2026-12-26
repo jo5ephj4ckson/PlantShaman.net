@@ -30,6 +30,8 @@ The script deletes and recreates `dist/` with only public files: the HTML pages,
 browser icons and social card). It leaves out `assets/originals`, `tools`,
 `README.md`, and the build-only `image-sizes.json`. `dist/` is ignored by git.
 The worker stays in `sites/worker.mjs`, as `sites-manifest.json` expects.
+Canonical links, social tags and `sitemap.xml` use `https://plantshaman.net`.
+`dist/` also gets `robots.txt` and the `404.html` page.
 
 ## Pages
 
