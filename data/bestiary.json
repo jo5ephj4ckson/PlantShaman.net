@@ -20,9 +20,7 @@
     "20": "1\u20133",
     "30": "1\u20133"
    },
-   "regions": [
-    "admin /spawn, faction swaps or quests only"
-   ],
+   "regions": [],
    "level": 1,
    "tier": 1,
    "dynamic": false,
@@ -49,9 +47,7 @@
     "20": "1\u20133",
     "30": "1\u20133"
    },
-   "regions": [
-    "admin /spawn, faction swaps or quests only"
-   ],
+   "regions": [],
    "level": 1,
    "tier": 1,
    "dynamic": false,
@@ -67,7 +63,7 @@
    "exp": 10,
    "aggressive": true,
    "notices": "3 tiles",
-   "spawns": 298,
+   "spawns": 14,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 3 tiles (2 for level \u2264 2), gives up beyond 6",
    "drops": [
@@ -100,10 +96,8 @@
     "30": "1\u20133"
    },
    "regions": [
-    "Greenway",
-    "Northwood Trail",
-    "Westmarch Road",
-    "Saltmarsh Way"
+    "New Player Spawn Area",
+    "Plantsville"
    ],
    "level": 1,
    "tier": 1,
@@ -122,7 +116,7 @@
    "exp": 28,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 171,
+   "spawns": 5,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [],
@@ -135,9 +129,7 @@
    },
    "regions": [
     "Greenway",
-    "Saltmarsh Way",
-    "Westmarch Road",
-    "Northwood Trail"
+    "Sunward Road"
    ],
    "level": 2,
    "tier": 1,
@@ -287,7 +279,7 @@
    "exp": 52,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 530,
+   "spawns": 121,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -316,10 +308,12 @@
     "30": "1\u20133"
    },
    "regions": [
-    "Westmarch Road",
-    "Saltmarsh Way",
     "Greenway",
-    "Northwood Trail"
+    "Plantsville",
+    "Westmarch Road",
+    "Sunward Road",
+    "Saltmarsh Way",
+    "New Player Spawn Area"
    ],
    "level": 3,
    "tier": 1,
@@ -336,7 +330,7 @@
    "exp": 112,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 220,
+   "spawns": 190,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -373,10 +367,12 @@
     "30": "1\u20133"
    },
    "regions": [
-    "Westmarch Road",
+    "Greenway",
+    "Sunward Road",
+    "Plantsville",
     "Saltmarsh Way",
     "Berkana Road",
-    "Northwood Trail"
+    "Westmarch Road"
    ],
    "level": 5,
    "tier": 1,
@@ -393,7 +389,7 @@
    "exp": 185,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 759,
+   "spawns": 198,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -430,10 +426,13 @@
     "30": "1\u20133"
    },
    "regions": [
-    "Saltmarsh Way",
-    "Westmarch Road",
+    "Greenway",
+    "Sunward Road",
     "Berkana Road",
-    "Guarania Outskirts"
+    "Plantsville",
+    "Westmarch Road",
+    "Saltmarsh Way",
+    "Northwood Trail"
    ],
    "level": 7,
    "tier": 1,
@@ -450,7 +449,7 @@
    "exp": 270,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 285,
+   "spawns": 82,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -487,10 +486,10 @@
     "30": "1\u20133"
    },
    "regions": [
-    "Guarania Outskirts",
     "Sunward Road",
+    "Berkana Road",
     "Saltmarsh Way",
-    "King's Highroad"
+    "Plantsville"
    ],
    "level": 9,
    "tier": 1,
@@ -527,9 +526,7 @@
     "20": "1\u20133",
     "30": "1\u20133"
    },
-   "regions": [
-    "admin /spawn, faction swaps or quests only"
-   ],
+   "regions": [],
    "level": 10,
    "tier": 1,
    "dynamic": false,
@@ -545,7 +542,7 @@
    "exp": 365,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 173,
+   "spawns": 130,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -578,10 +575,12 @@
     "30": "1\u20133"
    },
    "regions": [
-    "Guarania Outskirts",
-    "King's Highroad",
+    "Berkana Road",
     "Saltmarsh Way",
-    "Berkana Road"
+    "Westmarch Road",
+    "Sunward Road",
+    "Plantsville",
+    "Northwood Trail"
    ],
    "level": 11,
    "tier": 1,
@@ -598,7 +597,7 @@
    "exp": 416,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 342,
+   "spawns": 68,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -627,10 +626,8 @@
     "30": "1\u20133"
    },
    "regions": [
-    "Guarania Outskirts",
-    "King's Highroad",
     "Sunward Road",
-    "Saltmarsh Way"
+    "Westmarch Road"
    ],
    "level": 12,
    "tier": 1,
@@ -707,7 +704,7 @@
    "exp": 581,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 112,
+   "spawns": 134,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -744,7 +741,11 @@
     "30": "1\u20133"
    },
    "regions": [
-    "Guarania Plains"
+    "Saltmarsh Way",
+    "Berkana Road",
+    "Sunward Road",
+    "Plantsville",
+    "Northwood Trail"
    ],
    "level": 15,
    "tier": 1,
@@ -761,7 +762,7 @@
    "exp": 640,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 24,
+   "spawns": 3,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -794,10 +795,7 @@
     "30": "1\u20133"
    },
    "regions": [
-    "Sandworm Caverns",
-    "Berkana Road Hollow",
-    "Sewers..",
-    "Paradise"
+    "The Graveyard"
    ],
    "level": 16,
    "tier": 1,
@@ -814,7 +812,7 @@
    "exp": 701,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 41,
+   "spawns": 3,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -835,10 +833,7 @@
     "30": "1\u20133"
    },
    "regions": [
-    "Plantsville Prison",
-    "Dungeons",
-    "The Dormitory",
-    "The Laundry Room"
+    "Westmarch Road"
    ],
    "level": 17,
    "tier": 1,
@@ -855,7 +850,7 @@
    "exp": 701,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 37,
+   "spawns": 3,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -876,10 +871,7 @@
     "30": "1\u20133"
    },
    "regions": [
-    "Plantsville Prison",
-    "The Great Dining Hall",
-    "Armory",
-    "Library"
+    "Berkana Road"
    ],
    "level": 17,
    "tier": 1,
@@ -896,7 +888,7 @@
    "exp": 701,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 117,
+   "spawns": 2,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -925,10 +917,7 @@
     "30": "1\u20133"
    },
    "regions": [
-    "King's Highroad",
-    "Coastline Path",
-    "Sandworm Caverns",
-    "Guarania Outskirts"
+    "The Graveyard"
    ],
    "level": 17,
    "tier": 1,
@@ -945,7 +934,7 @@
    "exp": 701,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 41,
+   "spawns": 3,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -966,9 +955,7 @@
     "30": "1\u20133"
    },
    "regions": [
-    "Plantsville Prison",
-    "The Winery",
-    "Bank"
+    "Saltmarsh Way"
    ],
    "level": 17,
    "tier": 1,
@@ -985,7 +972,7 @@
    "exp": 764,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 61,
+   "spawns": 129,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1014,10 +1001,10 @@
     "30": "1\u20133"
    },
    "regions": [
-    "Stoneback Mines",
-    "( blank",
-    "Sandworm Caverns",
-    "Saltmarsh Way Hollow"
+    "Berkana Road",
+    "Saltmarsh Way",
+    "Westmarch Road",
+    "Northwood Trail"
    ],
    "level": 18,
    "tier": 1,
@@ -1034,7 +1021,7 @@
    "exp": 828,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 194,
+   "spawns": 88,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1064,9 +1051,10 @@
    },
    "regions": [
     "Sunward Road",
-    "King's Highroad",
-    "Coastline Path",
-    "Guarania Outskirts"
+    "Westmarch Road",
+    "Southern Reach",
+    "Palm City",
+    "Eastern Sound"
    ],
    "level": 19,
    "tier": 1,
@@ -1083,7 +1071,7 @@
    "exp": 962,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 111,
+   "spawns": 3,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1108,10 +1096,7 @@
     "30": "1\u20133"
    },
    "regions": [
-    "Coastline Path",
-    "King's Highroad",
-    "Guarania Outskirts",
-    "Sandworm Caverns"
+    "The Graveyard"
    ],
    "level": 21,
    "tier": 1,
@@ -1154,9 +1139,8 @@
    },
    "regions": [
     "Stoneback Mines",
-    "Sunward Road Hollow",
-    "Sewers..",
-    "Sewers..."
+    "Sewers",
+    "Sunward Road Hollow"
    ],
    "level": 22,
    "tier": 1,
@@ -1173,7 +1157,7 @@
    "exp": 1103,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 250,
+   "spawns": 201,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1214,10 +1198,12 @@
     "30": "1\u20133"
    },
    "regions": [
-    "Guarania Outskirts",
-    "Sunward Road",
+    "Westmarch Road",
     "Saltmarsh Way",
-    "King's Highroad"
+    "Northwood Trail",
+    "Southern Reach",
+    "Eastern Sound",
+    "Berkana"
    ],
    "level": 23,
    "tier": 1,
@@ -1234,7 +1220,7 @@
    "exp": 1176,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 0,
+   "spawns": 143,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1271,7 +1257,12 @@
     "30": "1\u20133"
    },
    "regions": [
-    "admin /spawn, faction swaps or quests only"
+    "Coastline Path",
+    "Southern Reach",
+    "Eastern Sound",
+    "Palm City",
+    "Northwood Trail",
+    "Berkana"
    ],
    "level": 24,
    "tier": 1,
@@ -1288,7 +1279,7 @@
    "exp": 1403,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 26,
+   "spawns": 2,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1305,8 +1296,7 @@
     "30": "3\u20135"
    },
    "regions": [
-    "Sandworm Caverns",
-    "( blank"
+    "The Graveyard"
    ],
    "level": 27,
    "tier": 1,
@@ -1323,7 +1313,7 @@
    "exp": 1643,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 73,
+   "spawns": 249,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1356,10 +1346,14 @@
     "30": "5\u20137"
    },
    "regions": [
-    "King's Highroad",
-    "Emberfall",
-    "Royal Castle Outskirts",
-    "Coastline Path"
+    "Saltmarsh Way",
+    "Westmarch Road",
+    "Palm City",
+    "Southern Reach",
+    "Coastline Path",
+    "Eastern Sound",
+    "Berkana",
+    "Northwood Trail"
    ],
    "level": 30,
    "tier": 1,
@@ -1376,7 +1370,7 @@
    "exp": 1896,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 0,
+   "spawns": 292,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1405,7 +1399,14 @@
     "30": "10\u201312"
    },
    "regions": [
-    "admin /spawn, faction swaps or quests only"
+    "Saltmarsh Way",
+    "Coastline Path",
+    "Westmarch Road",
+    "Berkana",
+    "Southern Reach",
+    "Northwood Trail",
+    "Eastern Sound",
+    "Guarania"
    ],
    "level": 33,
    "tier": 1,
@@ -1422,7 +1423,7 @@
    "exp": 2160,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 1,
+   "spawns": 146,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1443,7 +1444,10 @@
     "30": "14\u201316"
    },
    "regions": [
-    "Palm City Outskirts"
+    "Coastline Path",
+    "Southern Reach",
+    "Northwood Trail",
+    "Eastern Sound"
    ],
    "level": 36,
    "tier": 1,
@@ -1460,7 +1464,7 @@
    "exp": 2530,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 8,
+   "spawns": 90,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1481,7 +1485,14 @@
     "30": "19\u201321"
    },
    "regions": [
-    "Stoneback Mines"
+    "Coastline Path",
+    "Saltmarsh Way",
+    "Brinkston",
+    "Northwood Trail",
+    "Eastern Sound",
+    "Guarania",
+    "Westmarch Road",
+    "Southern Reach"
    ],
    "level": 40,
    "tier": 1,
@@ -1498,7 +1509,7 @@
    "exp": 2919,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 1,
+   "spawns": 85,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1531,7 +1542,13 @@
     "30": "23\u201325"
    },
    "regions": [
-    "Brrrr its cold in here!"
+    "Coastline Path",
+    "Brinkston",
+    "Northwood Trail",
+    "Guarania",
+    "Berkana",
+    "Eastern Sound",
+    "Paradise"
    ],
    "level": 44,
    "tier": 1,
@@ -1548,7 +1565,7 @@
    "exp": 3326,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 108,
+   "spawns": 48,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1577,10 +1594,11 @@
     "30": "27\u201329"
    },
    "regions": [
-    "Coastline Path",
-    "King's Highroad",
-    "Guarania Outskirts",
-    "Brinkston Outskirts"
+    "Paradise",
+    "Guarania",
+    "Brinkston",
+    "Northwood Trail",
+    "Eastern Sound"
    ],
    "level": 48,
    "tier": 1,
@@ -1597,7 +1615,7 @@
    "exp": 3750,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 78,
+   "spawns": 27,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1626,10 +1644,10 @@
     "30": "30\u201332"
    },
    "regions": [
-    "Coastline Path",
-    "King's Highroad",
-    "Emberfall",
-    "Royal Castle Outskirts"
+    "Northwood Trail",
+    "Paradise",
+    "Guarania",
+    "Brinkston"
    ],
    "level": 52,
    "tier": 1,
@@ -1646,7 +1664,7 @@
    "exp": 4191,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 1,
+   "spawns": 86,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1667,7 +1685,9 @@
     "30": "32\u201334"
    },
    "regions": [
-    "Palm City Outskirts"
+    "Guarania",
+    "Northwood Trail",
+    "Brinkston"
    ],
    "level": 56,
    "tier": 2,
@@ -1749,7 +1769,7 @@
    "exp": 5120,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 12,
+   "spawns": 90,
    "size": "large (3\u00d72 tiles)",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1778,8 +1798,8 @@
     "30": "37\u201339"
    },
    "regions": [
-    "Sandworm Caverns",
-    "Berkana Road Hollow"
+    "Guarania",
+    "Northwood Trail"
    ],
    "level": 64,
    "tier": 2,
@@ -1796,7 +1816,7 @@
    "exp": 5607,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 67,
+   "spawns": 144,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1817,10 +1837,8 @@
     "30": "41\u201343"
    },
    "regions": [
-    "King's Highroad",
-    "Royal Castle Outskirts",
-    "Coastline Path",
-    "Emberfall"
+    "Guarania",
+    "Northwood Trail"
    ],
    "level": 68,
    "tier": 2,
@@ -1837,7 +1855,7 @@
    "exp": 6109,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 84,
+   "spawns": 76,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1870,10 +1888,8 @@
     "30": "44\u201346"
    },
    "regions": [
-    "King's Highroad",
-    "Coastline Path",
-    "Emberfall",
-    "Royal Castle Outskirts"
+    "Guarania",
+    "Northwood Trail"
    ],
    "level": 72,
    "tier": 2,
@@ -1890,7 +1906,7 @@
    "exp": 6626,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 1,
+   "spawns": 16,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1923,7 +1939,9 @@
     "30": "46\u201348"
    },
    "regions": [
-    "Brrrr its cold in here!"
+    "Guarania",
+    "Star",
+    "Northwood Trail"
    ],
    "level": 76,
    "tier": 2,
@@ -1940,7 +1958,7 @@
    "exp": 7155,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 0,
+   "spawns": 187,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -1961,7 +1979,8 @@
     "30": "48\u201350"
    },
    "regions": [
-    "admin /spawn, faction swaps or quests only"
+    "King's Highroad",
+    "Star"
    ],
    "level": 80,
    "tier": 2,
@@ -1978,7 +1997,7 @@
    "exp": 7837,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 84,
+   "spawns": 136,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -2000,9 +2019,7 @@
    },
    "regions": [
     "King's Highroad",
-    "Coastline Path",
-    "Emberfall",
-    "Royal Castle Outskirts"
+    "Star"
    ],
    "level": 85,
    "tier": 2,
@@ -2019,7 +2036,7 @@
    "exp": 8538,
    "aggressive": false,
    "notices": "\u2013",
-   "spawns": 2,
+   "spawns": 318,
    "size": "1 tile",
    "behaviour": "passive: only fights back",
    "drops": [
@@ -2040,8 +2057,9 @@
     "30": "55\u201357"
    },
    "regions": [
-    "Global Jail",
-    "The Tower!"
+    "King's Highroad",
+    "Royal Castle",
+    "Star"
    ],
    "level": 90,
    "tier": 2,
@@ -2058,7 +2076,7 @@
    "exp": 9259,
    "aggressive": true,
    "notices": "5 tiles",
-   "spawns": 107,
+   "spawns": 65,
    "size": "1 tile",
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
@@ -2095,10 +2113,8 @@
     "30": "59\u201361"
    },
    "regions": [
-    "King's Highroad",
-    "Coastline Path",
-    "Royal Castle Outskirts",
-    "Emberfall"
+    "Royal Castle",
+    "King's Highroad"
    ],
    "level": 95,
    "tier": 3,
@@ -2159,9 +2175,7 @@
     "20": "136\u2013138",
     "30": "126\u2013128"
    },
-   "regions": [
-    "admin /spawn, faction swaps or quests only"
-   ],
+   "regions": [],
    "level": 100,
    "tier": 4,
    "dynamic": false,
@@ -2201,9 +2215,7 @@
     "20": "126\u2013128",
     "30": "116\u2013118"
    },
-   "regions": [
-    "admin /spawn, faction swaps or quests only"
-   ],
+   "regions": [],
    "level": 100,
    "tier": 4,
    "dynamic": false,

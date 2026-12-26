@@ -82,6 +82,6 @@ export function initChrome() {
 
 export function tierLabel(monster) {
   if (monster.name === "Emberfall Dragon") return "World boss";
-  if (monster.spawns === 0) return "Summoned";
+  if (monster.spawns === 0) return "Not in the wild";
   return monster.tier ? `Tier ${monster.tier}` : "Monster";
 }

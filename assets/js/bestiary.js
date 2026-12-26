@@ -14,7 +14,7 @@ function odds(chance) {
 
 function cleanRegion(m) {
   const r = (m.regions || []).find((x) => !/^admin/i.test(x));
-  return r || "Summoned only";
+  return r || "Not in the wild";
 }
 
 function card(m) {

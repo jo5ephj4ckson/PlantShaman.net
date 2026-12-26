@@ -69,9 +69,55 @@ DISPLAY_NAMES = {
 }
 
 
+# Friendly names for the regions in the game's current monster-regions.json.
+REGION_LABELS = {
+    "spawn": "New Player Spawn Area",
+    "plantsville": "Plantsville",
+    "palm": "Palm City",
+    "brinkston": "Brinkston",
+    "guarania": "Guarania",
+    "star": "Star",
+    "castle": "Royal Castle",
+    "berkana": "Berkana",
+    "paradise": "Paradise",
+    "graveyard": "The Graveyard",
+    "spawn-plantsville": "Greenway",
+    "spawn-star": "Northwood Trail",
+    "spawn-guarania": "Westmarch Road",
+    "spawn-brinkston": "Saltmarsh Way",
+    "plantsville-berkana": "Berkana Road",
+    "plantsville-palm": "Sunward Road",
+    "berkana-paradise": "Coastline Path",
+    "star-castle": "King's Highroad",
+    "lane-palm-brinkston": "Southern Reach",
+    "lane-palm-paradise": "Eastern Sound",
+}
+
+
+def wild_spawns_by_monster():
+    """Count the current overworld spawn points and regions per monster."""
+    path = os.path.join(GAME, "content", "monster-regions.json")
+    if not os.path.exists(path):
+        return {}, {}
+    maps = json.load(open(path, encoding="utf-8")).get("maps", {})
+    points = Counter()
+    regions = {}
+    for screen in maps.values():
+        base = screen.get("monster")
+        label = REGION_LABELS.get(screen.get("region"), screen.get("region"))
+        for place in screen.get("from", []):
+            monster = place[3] if len(place) > 3 else base
+            if not monster:
+                continue
+            points[monster] += 1
+            regions.setdefault(monster, Counter())[label] += 1
+    return points, regions
+
+
 def parse_monsters():
     text = open(os.path.join(REF, "MONSTERS.md"), encoding="utf-8").read()
     monster_json = json.load(open(os.path.join(GAME, "content", "monsters.json"), encoding="utf-8"))
+    regional_points, regional_regions = wild_spawns_by_monster()
     summary = table_rows(text.split("## Summary")[1].split("## Monsters")[0])
     cols = [c.lower() for c in summary[0]]
     summary_map = {}
@@ -133,10 +179,18 @@ def parse_monsters():
         regions = Counter()
         if spawn_line:
             for place in re.findall(r"\(([^)]{3,60})\)", spawn_line.group(1)):
-                if "[" in place or place.startswith("x"):
+                place = clean(place)
+                if "[" in place or place.startswith("x") or place.startswith("("):
                     continue
-                regions[clean(place)] += 1
-        entry["regions"] = [r for r, _ in regions.most_common(4)]
+                if re.search(r"blank|admin", place, re.I):
+                    continue
+                regions[place.rstrip(".")] += 1
+        # The game's regional placement (Dec 2026) is newer than MONSTERS.md.
+        if name in regional_points:
+            entry["spawns"] = regional_points[name]
+            entry["regions"] = [r for r, _ in regional_regions[name].most_common()]
+        else:
+            entry["regions"] = [r for r, _ in regions.most_common(4)]
 
         content = monster_json.get(source_name, {})
         entry["level"] = content.get("level")
