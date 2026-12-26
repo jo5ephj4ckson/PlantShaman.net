@@ -17,6 +17,20 @@ Any static file server works. The pages fetch `data/*.json` at load, so opening
 `index.html` directly from disk (`file://`) leaves the bestiary, item tables,
 world atlas and item icons empty.
 
+## Build the deploy folder
+
+`sites-manifest.json` serves the site from `dist/`. Build it with:
+
+```bash
+node tools/build_dist.mjs
+```
+
+The script deletes and recreates `dist/` with only public files: the HTML pages,
+`data/*.json`, `assets/css`, `assets/js`, and `assets/img` (WebP images plus the
+browser icons and social card). It leaves out `assets/originals`, `tools`,
+`README.md`, and the build-only `image-sizes.json`. `dist/` is ignored by git.
+The worker stays in `sites/worker.mjs`, as `sites-manifest.json` expects.
+
 ## Pages
 
 | Page | Contents |
