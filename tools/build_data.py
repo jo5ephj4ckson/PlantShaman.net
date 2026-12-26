@@ -212,6 +212,12 @@ def parse_items():
 
     sections = split_sections(text, "## ")
     out = []
+    # Technical map markers and internal object names, not player-facing items.
+    INTERNAL_OBJECTS = {
+        "AirshipPic", "BoatPic", "Exit", "Exit2", "cloud",
+        "LEFT RAY", "RIGHT RAY", "ON Switch", "Open Switch Door",
+    }
+
     def value_of(name):
         v = items.get(name)
         val = v.get("value") if v else None
@@ -228,6 +234,7 @@ def parse_items():
 
         # Top-level summary tables win over the per-item sections beside them.
         if data and "Object" in header[0]:
+            data = [r for r in data if r[0] not in INTERNAL_OBJECTS]
             out.append({
                 "id": slug(title),
                 "title": title,
@@ -419,6 +426,9 @@ def parse_world():
                 continue
             if place not in places:
                 places.append(place)
+        # Skip NPCs the game has not placed anywhere yet.
+        if not places:
+            continue
         art_slug = NPC_ART_ALIASES.get(name, slug(name))
         art_path = os.path.join(ROOT, "assets", "img", "npc", art_slug + ".png")
 

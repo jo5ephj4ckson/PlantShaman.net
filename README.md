@@ -1,8 +1,8 @@
 # Plant Shaman Online: world guide
 
 An illustrated, static reference site for Plant Shaman Online: a play guide, a
-48-entry bestiary, item tables (425 items and 42 world objects), and a world
-atlas with all 78 NPCs.
+48-entry bestiary, item tables (425 items and 33 world objects), and a world
+atlas with 42 placed NPCs.
 
 Everything is plain HTML, CSS and ES modules: no build step and no runtime
 dependencies.

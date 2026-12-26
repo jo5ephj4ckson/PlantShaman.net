@@ -3219,11 +3219,6 @@
    ],
    "rows": [
     [
-     "AirshipPic",
-     "\u2013",
-     "xgua2ygua2"
-    ],
-    [
      "Alchemy Lab",
      "\u2013",
      "7 screens"
@@ -3249,11 +3244,6 @@
      "x20032y20024, x20072y20031, x5004y4968"
     ],
     [
-     "BoatPic",
-     "\u2013",
-     "x20064y20031"
-    ],
-    [
      "Checkers Table",
      "click to play",
      "x20032y20024, x5004y4968"
@@ -3269,24 +3259,9 @@
      "x20013y20024"
     ],
     [
-     "cloud",
-     "\u2013",
-     "x20064y20031, x5002y4967, xgua2ygua2"
-    ],
-    [
      "Emerald Door",
      "opened with the matching key (see the key items)",
      "x20117y20000"
-    ],
-    [
-     "Exit",
-     "\u2013",
-     "166 screens"
-    ],
-    [
-     "Exit2",
-     "\u2013",
-     "68 screens"
     ],
     [
      "Fast Travel Portal",
@@ -3334,29 +3309,9 @@
      "x20012y20024, x20013y20024, x20021y20025, x20038y20024"
     ],
     [
-     "LEFT RAY",
-     "\u2013",
-     "15 screens"
-    ],
-    [
      "Message Boards",
      "click to read and post",
      "x20013y20024, x20106y20001, x4941y5001, x4963y4999, xh123yh118"
-    ],
-    [
-     "ON Switch",
-     "\u2013",
-     "x20036y20031"
-    ],
-    [
-     "Open Switch Door",
-     "opened with the matching key (see the key items)",
-     "x20036y20031"
-    ],
-    [
-     "RIGHT RAY",
-     "\u2013",
-     "16 screens"
     ],
     [
      "Sign 1",
