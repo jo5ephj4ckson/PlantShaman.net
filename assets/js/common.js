@@ -64,7 +64,14 @@ export function jumpToHash() {
   if (target) requestAnimationFrame(() => target.scrollIntoView({ block: "start" }));
 }
 
+export function showLoadError(host, what) {
+  if (!host) return;
+  host.innerHTML = `<div class="empty" role="alert">We could not load ${esc(what)}. Check your connection and refresh the page.</div>`;
+}
+
 export function initChrome() {
+  // Reveal animation only starts when the page script runs.
+  document.documentElement.classList.add("reveal-ready");
   const toggle = document.querySelector(".nav-toggle");
   const links = document.querySelector(".nav-links");
   if (toggle && links) {

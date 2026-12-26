@@ -543,8 +543,9 @@ button.npc:hover { border-color: rgba(201,162,39,.55); transform: translateY(-1p
 /* ---------- misc ---------- */
 
 .empty { padding: 2rem; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: 12px; }
-.reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.7s ease, transform 0.7s ease; }
-.reveal.in { opacity: 1; transform: none; }
+.reveal { opacity: 1; transform: none; }
+.reveal-ready .reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal-ready .reveal.in { opacity: 1; transform: none; }
 
 @media (max-width: 960px) {
   .guide-layout { grid-template-columns: minmax(0, 1fr); }
@@ -586,6 +587,6 @@ button.npc:hover { border-color: rgba(201,162,39,.55); transform: translateY(-1p
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
-  .reveal { opacity: 1; transform: none; }
+  .reveal, .reveal-ready .reveal { opacity: 1; transform: none; transition: none; }
   .card:hover, .beast:hover, .btn:hover, .region-card:hover img { transform: none; }
 }

@@ -1,4 +1,4 @@
-import { ASSET, loadJSON, esc, el, emblem, imgDims, initChrome, tierLabel, trapTab } from "./common.js";
+import { ASSET, loadJSON, esc, el, emblem, imgDims, initChrome, tierLabel, trapTab, showLoadError } from "./common.js";
 
 const state = { monsters: [], query: "", tier: "all", sort: "level", aggro: false, opener: null };
 
@@ -156,10 +156,15 @@ function wire() {
 
 async function main() {
   initChrome();
-  const data = await loadJSON("data/bestiary.json");
-  state.monsters = data.monsters;
-  wire();
-  render();
+  try {
+    const data = await loadJSON("data/bestiary.json");
+    state.monsters = data.monsters;
+    wire();
+    render();
+  } catch (err) {
+    console.error(err);
+    showLoadError(grid, "the bestiary");
+  }
 }
 
 main();

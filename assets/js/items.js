@@ -1,4 +1,4 @@
-import { ASSET, loadJSON, esc, initChrome } from "./common.js";
+import { ASSET, loadJSON, esc, initChrome, showLoadError } from "./common.js";
 
 const state = { sections: [], active: null, query: "", icons: {} };
 
@@ -58,25 +58,30 @@ function wire() {
 
 async function main() {
   initChrome();
-  const [data, iconData] = await Promise.all([
-    loadJSON("data/items.json"),
-    loadJSON(ASSET + "items/icons.json").catch(() => ({ icons: [] })),
-  ]);
-  for (const icon of iconData.icons || []) {
-    for (const key of [icon.name, icon.displayName]) {
-      if (key) state.icons[key.toLowerCase()] = icon;
+  try {
+    const [data, iconData] = await Promise.all([
+      loadJSON("data/items.json"),
+      loadJSON(ASSET + "items/icons.json").catch(() => ({ icons: [] })),
+    ]);
+    for (const icon of iconData.icons || []) {
+      for (const key of [icon.name, icon.displayName]) {
+        if (key) state.icons[key.toLowerCase()] = icon;
+      }
     }
+    state.sections = data.sections;
+    state.active = data.sections[0]?.id;
+
+    tabs.innerHTML = data.sections.map((s, i) => `
+      <button class="chip" type="button" data-section="${s.id}" aria-pressed="${i === 0}">
+        ${esc(s.title)} <span class="muted">${s.rows.length}</span>
+      </button>`).join("");
+
+    wire();
+    render();
+  } catch (err) {
+    console.error(err);
+    showLoadError(tableHost, "the item tables");
   }
-  state.sections = data.sections;
-  state.active = data.sections[0]?.id;
-
-  tabs.innerHTML = data.sections.map((s, i) => `
-    <button class="chip" type="button" data-section="${s.id}" aria-pressed="${i === 0}">
-      ${esc(s.title)} <span class="muted">${s.rows.length}</span>
-    </button>`).join("");
-
-  wire();
-  render();
 }
 
 main();

@@ -1,4 +1,4 @@
-import { ASSET, loadJSON, esc, emblem, imgDims, initChrome, watchReveals, jumpToHash, trapTab } from "./common.js";
+import { ASSET, loadJSON, esc, emblem, imgDims, initChrome, watchReveals, jumpToHash, trapTab, showLoadError } from "./common.js";
 
 const state = { npcs: [], query: "", role: "all", opener: null };
 
@@ -86,6 +86,16 @@ function renderNPCs() {
 
 async function main() {
   initChrome();
+  try {
+    await loadWorld();
+  } catch (err) {
+    console.error(err);
+    showLoadError(document.querySelector("#region-list"), "the world atlas");
+    showLoadError(npcGrid, "the NPC directory");
+  }
+}
+
+async function loadWorld() {
   const data = await loadJSON("data/world.json");
 
   const regions = document.querySelector("#region-list");
