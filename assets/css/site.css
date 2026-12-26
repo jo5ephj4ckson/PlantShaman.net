@@ -577,3 +577,15 @@ button.npc:hover { border-color: rgba(201,162,39,.55); transform: translateY(-1p
   .hero-inner { padding: 1.5rem 0 2.8rem; }
   .btn.play { width: 100%; justify-content: center; padding: 1.05rem 1.6rem; }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  .card:hover, .beast:hover, .btn:hover, .region-card:hover img { transform: none; }
+}

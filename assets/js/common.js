@@ -91,6 +91,34 @@ export function initChrome() {
   }, 1800);
 }
 
+export function focusableIn(root) {
+  return [...root.querySelectorAll(
+    'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+  )].filter((node) => node.offsetParent !== null || node === document.activeElement);
+}
+
+/* Keep Tab and Shift+Tab inside an open dialog. */
+export function trapTab(root, event) {
+  if (event.key !== "Tab") return;
+  const items = focusableIn(root);
+  if (!items.length) {
+    event.preventDefault();
+    return;
+  }
+  const first = items[0];
+  const last = items[items.length - 1];
+  const active = document.activeElement;
+  if (event.shiftKey) {
+    if (active === first || !root.contains(active)) {
+      event.preventDefault();
+      last.focus();
+    }
+  } else if (active === last || !root.contains(active)) {
+    event.preventDefault();
+    first.focus();
+  }
+}
+
 export function tierLabel(monster) {
   if (monster.name === "Emberfall Dragon") return "World boss";
   if (monster.spawns === 0) return "Not in the wild";

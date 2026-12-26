@@ -1,6 +1,6 @@
-import { ASSET, loadJSON, esc, emblem, imgDims, initChrome, watchReveals, jumpToHash } from "./common.js";
+import { ASSET, loadJSON, esc, emblem, imgDims, initChrome, watchReveals, jumpToHash, trapTab } from "./common.js";
 
-const state = { npcs: [], query: "", role: "all" };
+const state = { npcs: [], query: "", role: "all", opener: null };
 
 const npcGrid = document.querySelector("#npc-grid");
 const npcCount = document.querySelector("#npc-count");
@@ -32,6 +32,7 @@ function shopTable(title, rows) {
 }
 
 function openNPC(n) {
+  state.opener = document.activeElement;
   const art = n.art
     ? `<img src="${ASSET}${n.art}" alt="${esc(n.name)}"${imgDims(n.artW, n.artH)}>`
     : emblem(n.name);
@@ -63,8 +64,11 @@ function openNPC(n) {
 }
 
 function closeNPC() {
+  if (!modal.classList.contains("open")) return;
   modal.classList.remove("open");
   document.body.style.overflow = "";
+  if (state.opener && typeof state.opener.focus === "function") state.opener.focus();
+  state.opener = null;
 }
 
 function renderNPCs() {
@@ -141,7 +145,9 @@ async function main() {
     if (e.target === modal || e.target.closest(".modal-close")) closeNPC();
   });
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && modal.classList.contains("open")) closeNPC();
+    if (!modal.classList.contains("open")) return;
+    if (e.key === "Escape") closeNPC();
+    else trapTab(modal, e);
   });
 
   renderNPCs();

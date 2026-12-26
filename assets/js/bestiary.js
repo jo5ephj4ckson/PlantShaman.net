@@ -1,6 +1,6 @@
-import { ASSET, loadJSON, esc, el, emblem, imgDims, initChrome, tierLabel } from "./common.js";
+import { ASSET, loadJSON, esc, el, emblem, imgDims, initChrome, tierLabel, trapTab } from "./common.js";
 
-const state = { monsters: [], query: "", tier: "all", sort: "level", aggro: false };
+const state = { monsters: [], query: "", tier: "all", sort: "level", aggro: false, opener: null };
 
 const grid = document.querySelector("#bestiary-grid");
 const countEl = document.querySelector("#bestiary-count");
@@ -64,6 +64,7 @@ function render() {
 function openModal(slug) {
   const m = state.monsters.find((x) => x.slug === slug);
   if (!m) return;
+  state.opener = document.activeElement;
   const art = m.art
     ? `<img src="${ASSET}${m.art}" alt="${esc(m.name)}"${imgDims(m.artW, m.artH)}>`
     : emblem(m.name);
@@ -111,8 +112,11 @@ function openModal(slug) {
 }
 
 function closeModal() {
+  if (!modal.classList.contains("open")) return;
   modal.classList.remove("open");
   document.body.style.overflow = "";
+  if (state.opener && typeof state.opener.focus === "function") state.opener.focus();
+  state.opener = null;
 }
 
 function wire() {
@@ -144,7 +148,9 @@ function wire() {
     if (e.target === modal || e.target.closest(".modal-close")) closeModal();
   });
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
+    if (!modal.classList.contains("open")) return;
+    if (e.key === "Escape") closeModal();
+    else trapTab(modal, e);
   });
 }
 
