@@ -10,7 +10,11 @@
    "monsters": 2,
    "npcs": 1,
    "art": null,
-   "scene": "screens/world/regions/armory.jpg",
+   "artW": null,
+   "artH": null,
+   "scene": "screens/world/regions/armory.webp",
+   "sceneW": 1280,
+   "sceneH": 720,
    "landmarks": [
     "Armory and Weaponry",
     "Armory",
@@ -34,7 +38,11 @@
    "monsters": 5,
    "npcs": 0,
    "art": null,
-   "scene": "screens/world/regions/city.jpg",
+   "artW": null,
+   "artH": null,
+   "scene": "screens/world/regions/city.webp",
+   "sceneW": 1280,
+   "sceneH": 720,
    "landmarks": [
     "City",
     "City Bank",
@@ -63,8 +71,12 @@
    "onFoot": 1,
    "monsters": 7,
    "npcs": 0,
-   "art": "regions/emberfall-map.png",
-   "scene": "screens/world/regions/emberfall.jpg",
+   "art": "regions/emberfall-map.webp",
+   "artW": 779,
+   "artH": 440,
+   "scene": "screens/world/regions/emberfall.webp",
+   "sceneW": 1280,
+   "sceneH": 720,
    "landmarks": [],
    "services": []
   },
@@ -77,8 +89,12 @@
    "onFoot": 89,
    "monsters": 5,
    "npcs": 13,
-   "art": "regions/guarania.png",
-   "scene": "screens/world/regions/guarania.jpg",
+   "art": "regions/guarania.webp",
+   "artW": 850,
+   "artH": 440,
+   "scene": "screens/world/regions/guarania.webp",
+   "sceneW": 1280,
+   "sceneH": 720,
    "landmarks": [
     "Guarania Plains",
     "PvP Ahead",
@@ -107,8 +123,12 @@
    "onFoot": 59,
    "monsters": 13,
    "npcs": 21,
-   "art": "regions/palm.png",
-   "scene": "screens/world/regions/palm.jpg",
+   "art": "regions/palm.webp",
+   "artW": 850,
+   "artH": 440,
+   "scene": "screens/world/regions/palm.webp",
+   "sceneW": 1280,
+   "sceneH": 720,
    "landmarks": [
     "Palm Bank",
     "Palm Office and Guild Center",
@@ -138,7 +158,11 @@
    "monsters": 4,
    "npcs": 1,
    "art": null,
-   "scene": "screens/world/regions/paradise.jpg",
+   "artW": null,
+   "artH": null,
+   "scene": "screens/world/regions/paradise.webp",
+   "sceneW": 1280,
+   "sceneH": 720,
    "landmarks": [
     "Paradise"
    ],
@@ -157,8 +181,12 @@
    "onFoot": 70,
    "monsters": 7,
    "npcs": 21,
-   "art": "regions/plantsville.png",
-   "scene": "screens/world/regions/plantsville.jpg",
+   "art": "regions/plantsville.webp",
+   "artW": 850,
+   "artH": 440,
+   "scene": "screens/world/regions/plantsville.webp",
+   "sceneW": 1280,
+   "sceneH": 720,
    "landmarks": [
     "Plantsville Outskirts",
     "Plantsville Arena",
@@ -188,7 +216,11 @@
    "monsters": 3,
    "npcs": 0,
    "art": null,
-   "scene": "screens/world/regions/river.jpg",
+   "artW": null,
+   "artH": null,
+   "scene": "screens/world/regions/river.webp",
+   "sceneW": 1280,
+   "sceneH": 720,
    "landmarks": [
     "The River Strait",
     "The River Straight",
@@ -206,7 +238,11 @@
    "monsters": 8,
    "npcs": 1,
    "art": null,
-   "scene": "screens/world/regions/sewers.jpg",
+   "artW": null,
+   "artH": null,
+   "scene": "screens/world/regions/sewers.webp",
+   "sceneW": 1280,
+   "sceneH": 720,
    "landmarks": [
     "Sewers",
     "Sewers..",
@@ -228,8 +264,12 @@
    "onFoot": 36,
    "monsters": 3,
    "npcs": 18,
-   "art": "regions/star.png",
-   "scene": "screens/world/regions/star.jpg",
+   "art": "regions/star.webp",
+   "artW": 850,
+   "artH": 440,
+   "scene": "screens/world/regions/star.webp",
+   "sceneW": 1280,
+   "sceneH": 720,
    "landmarks": [
     "Star Fishing Docks",
     "Star Fishing Shop",
@@ -259,7 +299,11 @@
    "monsters": 6,
    "npcs": 2,
    "art": null,
-   "scene": "screens/world/regions/trade.jpg",
+   "artW": null,
+   "artH": null,
+   "scene": "screens/world/regions/trade.webp",
+   "sceneW": 1280,
+   "sceneH": 720,
    "landmarks": [
     "Trade road",
     "Secret Hideaway",
@@ -289,7 +333,9 @@
    "talk": null,
    "sells": [],
    "buys": [],
-   "art": "npc/acrostia.png"
+   "art": "npc/acrostia.webp",
+   "artW": 184,
+   "artH": 420
   },
   {
    "name": "Agavar",
@@ -323,7 +369,9 @@
      "20"
     ]
    ],
-   "art": "npc/agavar.png"
+   "art": "npc/agavar.webp",
+   "artW": 244,
+   "artH": 420
   },
   {
    "name": "Akadius",
@@ -367,7 +415,9 @@
      "12"
     ]
    ],
-   "art": "npc/akadius.png"
+   "art": "npc/akadius.webp",
+   "artW": 215,
+   "artH": 420
   },
   {
    "name": "Akiro",
@@ -415,7 +465,9 @@
      "1365"
     ]
    ],
-   "art": "npc/akiro.png"
+   "art": "npc/akiro.webp",
+   "artW": 219,
+   "artH": 420
   },
   {
    "name": "Alex",
@@ -467,7 +519,9 @@
      "80190"
     ]
    ],
-   "art": null
+   "art": null,
+   "artW": null,
+   "artH": null
   },
   {
    "name": "Amber",
@@ -507,7 +561,9 @@
      "4"
     ]
    ],
-   "art": "npc/amber.png"
+   "art": "npc/amber.webp",
+   "artW": 184,
+   "artH": 420
   },
   {
    "name": "Andero",
@@ -547,7 +603,9 @@
      "10"
     ]
    ],
-   "art": "npc/andero.png"
+   "art": "npc/andero.webp",
+   "artW": 220,
+   "artH": 420
   },
   {
    "name": "Barnum",
@@ -561,7 +619,9 @@
    "talk": "These guys arent as bad as people make out. If you get to know them you can learn a lot.",
    "sells": [],
    "buys": [],
-   "art": "npc/barnum.png"
+   "art": "npc/barnum.webp",
+   "artW": 215,
+   "artH": 420
   },
   {
    "name": "Beldros",
@@ -645,7 +705,9 @@
      "14"
     ]
    ],
-   "art": "npc/beldros.png"
+   "art": "npc/beldros.webp",
+   "artW": 224,
+   "artH": 420
   },
   {
    "name": "Benolio",
@@ -661,7 +723,9 @@
    "talk": null,
    "sells": [],
    "buys": [],
-   "art": "npc/benolio.png"
+   "art": "npc/benolio.webp",
+   "artW": 237,
+   "artH": 420
   },
   {
    "name": "Cril",
@@ -676,7 +740,9 @@
    "talk": "Your gold is safe with me. To withdraw $$$ type /withdraw $$$, to deposit $$$ type /deposit $$$ and to view your balance type /balance",
    "sells": [],
    "buys": [],
-   "art": "npc/cril.png"
+   "art": "npc/cril.webp",
+   "artW": 219,
+   "artH": 420
   },
   {
    "name": "Crushto",
@@ -713,7 +779,9 @@
     ]
    ],
    "buys": [],
-   "art": "npc/crushto.png"
+   "art": "npc/crushto.webp",
+   "artW": 215,
+   "artH": 420
   },
   {
    "name": "Divela",
@@ -727,7 +795,9 @@
    "talk": "I make boats for a living but I only sell to registered sailors, so, sorry I guess you will have to find someone else to buy one off!",
    "sells": [],
    "buys": [],
-   "art": "npc/divela.png"
+   "art": "npc/divela.webp",
+   "artW": 215,
+   "artH": 420
   },
   {
    "name": "Fire God",
@@ -779,7 +849,9 @@
      "8000"
     ]
    ],
-   "art": null
+   "art": null,
+   "artW": null,
+   "artH": null
   },
   {
    "name": "Galor",
@@ -872,7 +944,9 @@
      "11"
     ]
    ],
-   "art": "npc/galor.png"
+   "art": "npc/galor.webp",
+   "artW": 271,
+   "artH": 420
   },
   {
    "name": "Helum",
@@ -1000,7 +1074,9 @@
      "145"
     ]
    ],
-   "art": "npc/helum.png"
+   "art": "npc/helum.webp",
+   "artW": 289,
+   "artH": 420
   },
   {
    "name": "Jim",
@@ -1037,7 +1113,9 @@
      "14"
     ]
    ],
-   "art": "npc/jim.png"
+   "art": "npc/jim.webp",
+   "artW": 187,
+   "artH": 420
   },
   {
    "name": "Kanta",
@@ -1076,7 +1154,9 @@
      "20"
     ]
    ],
-   "art": "npc/kanta.png"
+   "art": "npc/kanta.webp",
+   "artW": 192,
+   "artH": 420
   },
   {
    "name": "Kin",
@@ -1090,7 +1170,9 @@
    "talk": "What you doin in here kid? You dont want to hang around people like this, they are dangerous!",
    "sells": [],
    "buys": [],
-   "art": "npc/kin.png"
+   "art": "npc/kin.webp",
+   "artW": 220,
+   "artH": 420
   },
   {
    "name": "Krist",
@@ -1170,7 +1252,9 @@
      "62065"
     ]
    ],
-   "art": null
+   "art": null,
+   "artW": null,
+   "artH": null
   },
   {
    "name": "Krista",
@@ -1203,7 +1287,9 @@
      "5"
     ]
    ],
-   "art": "npc/christa.png"
+   "art": "npc/christa.webp",
+   "artW": 205,
+   "artH": 420
   },
   {
    "name": "Lir",
@@ -1259,7 +1345,9 @@
      "24"
     ]
    ],
-   "art": "npc/lir.png"
+   "art": "npc/lir.webp",
+   "artW": 215,
+   "artH": 420
   },
   {
    "name": "Mellanie",
@@ -1311,7 +1399,9 @@
      "17425"
     ]
    ],
-   "art": "npc/mellanie.png"
+   "art": "npc/mellanie.webp",
+   "artW": 361,
+   "artH": 420
   },
   {
    "name": "Miqa",
@@ -1399,7 +1489,9 @@
      "30"
     ]
    ],
-   "art": null
+   "art": null,
+   "artW": null,
+   "artH": null
   },
   {
    "name": "Mirra",
@@ -1479,7 +1571,9 @@
      "2000"
     ]
    ],
-   "art": "npc/mira.png"
+   "art": "npc/mira.webp",
+   "artW": 196,
+   "artH": 420
   },
   {
    "name": "Missie",
@@ -1607,7 +1701,9 @@
      "3940"
     ]
    ],
-   "art": "npc/missie.png"
+   "art": "npc/missie.webp",
+   "artW": 292,
+   "artH": 420
   },
   {
    "name": "Oraku",
@@ -1621,7 +1717,9 @@
    "talk": null,
    "sells": [],
    "buys": [],
-   "art": "npc/oraku.png"
+   "art": "npc/oraku.webp",
+   "artW": 277,
+   "artH": 420
   },
   {
    "name": "Plone",
@@ -1749,7 +1847,9 @@
      "11"
     ]
    ],
-   "art": null
+   "art": null,
+   "artW": null,
+   "artH": null
   },
   {
    "name": "Prestin",
@@ -1781,7 +1881,9 @@
      "100"
     ]
    ],
-   "art": "npc/prestin.png"
+   "art": "npc/prestin.webp",
+   "artW": 313,
+   "artH": 420
   },
   {
    "name": "Qieros",
@@ -1843,7 +1945,9 @@
      "40"
     ]
    ],
-   "art": "npc/qeiros.png"
+   "art": "npc/qeiros.webp",
+   "artW": 229,
+   "artH": 420
   },
   {
    "name": "Ratmas",
@@ -1948,7 +2052,9 @@
      "890"
     ]
    ],
-   "art": "npc/ratmas.png"
+   "art": "npc/ratmas.webp",
+   "artW": 261,
+   "artH": 420
   },
   {
    "name": "Roulan",
@@ -1962,7 +2068,9 @@
    "talk": "You can keep all your valuables safe by using a vault. To use a vault just stand in front of it and drop the item. To remove items press ctrl to open vault. All vaults you see are the same and only you can see what you put in.",
    "sells": [],
    "buys": [],
-   "art": "npc/roulan.png"
+   "art": "npc/roulan.webp",
+   "artW": 258,
+   "artH": 420
   },
   {
    "name": "Rutxon",
@@ -2002,7 +2110,9 @@
      "3200"
     ]
    ],
-   "art": null
+   "art": null,
+   "artW": null,
+   "artH": null
   },
   {
    "name": "Smithy",
@@ -2050,7 +2160,9 @@
      "200"
     ]
    ],
-   "art": "npc/smithy.png"
+   "art": "npc/smithy.webp",
+   "artW": 258,
+   "artH": 420
   },
   {
    "name": "Teli",
@@ -2065,7 +2177,9 @@
    "talk": "Available date for a wedding?....hmmm let me see....sorry there are no dates available at the moment.",
    "sells": [],
    "buys": [],
-   "art": "npc/teli.png"
+   "art": "npc/teli.webp",
+   "artW": 299,
+   "artH": 420
   },
   {
    "name": "Trianus",
@@ -2080,7 +2194,9 @@
    "talk": null,
    "sells": [],
    "buys": [],
-   "art": "npc/trianus.png"
+   "art": "npc/trianus.webp",
+   "artW": 280,
+   "artH": 420
   },
   {
    "name": "Trixin",
@@ -2176,7 +2292,9 @@
      "7375"
     ]
    ],
-   "art": "npc/trixin.png"
+   "art": "npc/trixin.webp",
+   "artW": 233,
+   "artH": 420
   },
   {
    "name": "Vin",
@@ -2304,7 +2422,9 @@
      "165"
     ]
    ],
-   "art": "npc/vin.png"
+   "art": "npc/vin.webp",
+   "artW": 233,
+   "artH": 420
   },
   {
    "name": "Water God",
@@ -2340,7 +2460,9 @@
      "16000"
     ]
    ],
-   "art": null
+   "art": null,
+   "artW": null,
+   "artH": null
   },
   {
    "name": "Wenslas",
@@ -2386,7 +2508,9 @@
      "120"
     ]
    ],
-   "art": "npc/wenslas.png"
+   "art": "npc/wenslas.webp",
+   "artW": 258,
+   "artH": 420
   },
   {
    "name": "Wind God",
@@ -2434,7 +2558,9 @@
      "4000"
     ]
    ],
-   "art": null
+   "art": null,
+   "artW": null,
+   "artH": null
   },
   {
    "name": "Wrel",
@@ -2449,7 +2575,9 @@
    "talk": "When you find the one you love I would love to marry you both, just check with Teli for a free place in my schedule.",
    "sells": [],
    "buys": [],
-   "art": "npc/wrel.png"
+   "art": "npc/wrel.webp",
+   "artW": 230,
+   "artH": 420
   }
  ]
 }

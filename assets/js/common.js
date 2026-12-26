@@ -14,6 +14,10 @@ export function esc(value) {
   }[c]));
 }
 
+export function imgDims(w, h) {
+  return w && h ? ` width="${w}" height="${h}"` : "";
+}
+
 export function el(tag, className, html) {
   const node = document.createElement(tag);
   if (className) node.className = className;

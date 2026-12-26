@@ -25,7 +25,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/cow.png"
+   "art": "monsters/cow.webp",
+   "artW": 413,
+   "artH": 600
   },
   {
    "name": "Pig",
@@ -52,7 +54,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/pig.png"
+   "art": "monsters/pig.webp",
+   "artW": 459,
+   "artH": 600
   },
   {
    "name": "Slime",
@@ -105,7 +109,9 @@
    "chat": [
     "oobligoogliboo!"
    ],
-   "art": "monsters/slime.png"
+   "art": "monsters/slime.webp",
+   "artW": 943,
+   "artH": 600
   },
   {
    "name": "Giant Rat",
@@ -135,7 +141,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/giant-rat.png"
+   "art": "monsters/giant-rat.webp",
+   "artW": 497,
+   "artH": 600
   },
   {
    "name": "Angela",
@@ -162,7 +170,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/angela.png"
+   "art": "monsters/angela.webp",
+   "artW": 333,
+   "artH": 600
   },
   {
    "name": "Corin",
@@ -189,7 +199,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/corin.png"
+   "art": "monsters/corin.webp",
+   "artW": 373,
+   "artH": 600
   },
   {
    "name": "Officer",
@@ -238,7 +250,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/officer.png"
+   "art": "monsters/officer.webp",
+   "artW": 320,
+   "artH": 600
   },
   {
    "name": "Trianus",
@@ -268,7 +282,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/trianus.png"
+   "art": "monsters/trianus.webp",
+   "artW": 400,
+   "artH": 600
   },
   {
    "name": "Wolf",
@@ -319,7 +335,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/wolf.png"
+   "art": "monsters/wolf.webp",
+   "artW": 333,
+   "artH": 600
   },
   {
    "name": "Imp",
@@ -378,7 +396,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/imp.png"
+   "art": "monsters/imp.webp",
+   "artW": 677,
+   "artH": 600
   },
   {
    "name": "Orc",
@@ -438,7 +458,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/orc.png"
+   "art": "monsters/orc.webp",
+   "artW": 416,
+   "artH": 600
   },
   {
    "name": "Cyclops",
@@ -495,7 +517,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/cyclops.png"
+   "art": "monsters/cyclops.webp",
+   "artW": 504,
+   "artH": 600
   },
   {
    "name": "Squid",
@@ -531,7 +555,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/squid.png"
+   "art": "monsters/squid.webp",
+   "artW": 571,
+   "artH": 600
   },
   {
    "name": "Elf",
@@ -586,7 +612,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/elf.png"
+   "art": "monsters/elf.webp",
+   "artW": 419,
+   "artH": 600
   },
   {
    "name": "Poison Frog",
@@ -633,7 +661,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/poison-frog.png"
+   "art": "monsters/poison-frog.webp",
+   "artW": 807,
+   "artH": 600
   },
   {
    "name": "Shark",
@@ -693,7 +723,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/shark.png"
+   "art": "monsters/shark.webp",
+   "artW": 627,
+   "artH": 600
   },
   {
    "name": "Mega Slime",
@@ -751,7 +783,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/mega-slime.png"
+   "art": "monsters/mega-slime.webp",
+   "artW": 711,
+   "artH": 600
   },
   {
    "name": "Zombie",
@@ -801,7 +835,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/zombie.png"
+   "art": "monsters/zombie.webp",
+   "artW": 334,
+   "artH": 600
   },
   {
    "name": "Adventurer Faction Member",
@@ -839,7 +875,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/adventurer-faction-member.png"
+   "art": "monsters/adventurer-faction-member.webp",
+   "artW": 373,
+   "artH": 600
   },
   {
    "name": "Shaman Faction Member",
@@ -877,7 +915,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/shaman-faction-member.png"
+   "art": "monsters/shaman-faction-member.webp",
+   "artW": 389,
+   "artH": 600
   },
   {
    "name": "Skeleton",
@@ -923,7 +963,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/skeleton.png"
+   "art": "monsters/skeleton.webp",
+   "artW": 426,
+   "artH": 600
   },
   {
    "name": "Warrior Faction Member",
@@ -961,7 +1003,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/warrior-faction-member.png"
+   "art": "monsters/warrior-faction-member.webp",
+   "artW": 381,
+   "artH": 600
   },
   {
    "name": "Gazer",
@@ -1010,7 +1054,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/gazer.png"
+   "art": "monsters/gazer.webp",
+   "artW": 550,
+   "artH": 600
   },
   {
    "name": "Lizard Warrior",
@@ -1060,7 +1106,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/lizard-warrior.png"
+   "art": "monsters/lizard-warrior.webp",
+   "artW": 400,
+   "artH": 600
   },
   {
    "name": "Death",
@@ -1102,7 +1150,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/death.png"
+   "art": "monsters/death.webp",
+   "artW": 419,
+   "artH": 600
   },
   {
    "name": "Dwarf",
@@ -1146,7 +1196,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/dwarf.png"
+   "art": "monsters/dwarf.webp",
+   "artW": 506,
+   "artH": 600
   },
   {
    "name": "Orc Lord",
@@ -1209,7 +1261,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/orc-lord.png"
+   "art": "monsters/orc-lord.webp",
+   "artW": 521,
+   "artH": 600
   },
   {
    "name": "Snared Loah",
@@ -1268,7 +1322,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/snared-loah.png"
+   "art": "monsters/snared-loah.webp",
+   "artW": 489,
+   "artH": 600
   },
   {
    "name": "Ghost",
@@ -1302,7 +1358,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/ghost.png"
+   "art": "monsters/ghost.webp",
+   "artW": 354,
+   "artH": 600
   },
   {
    "name": "Demon",
@@ -1359,7 +1417,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/demon.png"
+   "art": "monsters/demon.webp",
+   "artW": 577,
+   "artH": 600
   },
   {
    "name": "Assassin",
@@ -1412,7 +1472,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/assassin.png"
+   "art": "monsters/assassin.webp",
+   "artW": 319,
+   "artH": 600
   },
   {
    "name": "Mutant Fly",
@@ -1453,7 +1515,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/mutant-fly.png"
+   "art": "monsters/mutant-fly.webp",
+   "artW": 560,
+   "artH": 600
   },
   {
    "name": "Stone Skull",
@@ -1498,7 +1562,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/stone-skull.png"
+   "art": "monsters/stone-skull.webp",
+   "artW": 543,
+   "artH": 600
   },
   {
    "name": "Yeti",
@@ -1554,7 +1620,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/yeti.png"
+   "art": "monsters/yeti.webp",
+   "artW": 529,
+   "artH": 600
   },
   {
    "name": "Dragon Snake",
@@ -1604,7 +1672,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/dragon-snake.png"
+   "art": "monsters/dragon-snake.webp",
+   "artW": 566,
+   "artH": 600
   },
   {
    "name": "Dark Fairy",
@@ -1653,7 +1723,9 @@
    "tier": 1,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/dark-fairy.png"
+   "art": "monsters/dark-fairy.webp",
+   "artW": 650,
+   "artH": 600
   },
   {
    "name": "Centaur",
@@ -1693,7 +1765,9 @@
    "tier": 2,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/centaur.png"
+   "art": "monsters/centaur.webp",
+   "artW": 337,
+   "artH": 600
   },
   {
    "name": "Ghoul",
@@ -1758,7 +1832,9 @@
    "tier": 2,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/ghoul.png"
+   "art": "monsters/ghoul.webp",
+   "artW": 396,
+   "artH": 600
   },
   {
    "name": "Mutant Worm",
@@ -1805,7 +1881,9 @@
    "tier": 2,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/mutant-worm.png"
+   "art": "monsters/mutant-worm.webp",
+   "artW": 309,
+   "artH": 600
   },
   {
    "name": "Dragon",
@@ -1844,7 +1922,9 @@
    "tier": 2,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/dragon.png"
+   "art": "monsters/dragon.webp",
+   "artW": 544,
+   "artH": 600
   },
   {
    "name": "Dragon Hatchling",
@@ -1895,7 +1975,9 @@
    "tier": 2,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/dragon-hatchling.png"
+   "art": "monsters/dragon-hatchling.webp",
+   "artW": 520,
+   "artH": 600
   },
   {
    "name": "Snow Serpent",
@@ -1947,7 +2029,9 @@
    "tier": 2,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/snow-serpent.png"
+   "art": "monsters/snow-serpent.webp",
+   "artW": 606,
+   "artH": 600
   },
   {
    "name": "Snow Demon",
@@ -1986,7 +2070,9 @@
    "tier": 2,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/snow-demon.png"
+   "art": "monsters/snow-demon.webp",
+   "artW": 490,
+   "artH": 600
   },
   {
    "name": "Fire Demon",
@@ -2025,7 +2111,9 @@
    "tier": 2,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/fire-demon.png"
+   "art": "monsters/fire-demon.webp",
+   "artW": 390,
+   "artH": 600
   },
   {
    "name": "Gryphon",
@@ -2065,7 +2153,9 @@
    "tier": 2,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/gryphon.png"
+   "art": "monsters/gryphon.webp",
+   "artW": 796,
+   "artH": 600
   },
   {
    "name": "Hellhound",
@@ -2120,7 +2210,9 @@
    "tier": 3,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/hellhound.png"
+   "art": "monsters/hellhound.webp",
+   "artW": 337,
+   "artH": 600
   },
   {
    "name": "Emberfall Dragon",
@@ -2180,7 +2272,9 @@
    "tier": 4,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/emberfall-dragon.png"
+   "art": "monsters/emberfall-dragon.webp",
+   "artW": 1253,
+   "artH": 600
   },
   {
    "name": "Overlord",
@@ -2220,7 +2314,9 @@
    "tier": 4,
    "dynamic": false,
    "chat": [],
-   "art": "monsters/overlord.png"
+   "art": "monsters/overlord.webp",
+   "artW": 744,
+   "artH": 600
   }
  ]
 }

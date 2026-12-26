@@ -19,7 +19,9 @@ DOWNLOADS = r"C:/Users/PSNet Cannabis/Downloads"
 HD = os.path.join(DOWNLOADS, "HD Graphic PSO")
 CA = os.path.join(DOWNLOADS, "plant-shaman-online", "content", "art")
 FX = os.path.join(CA, "fx-hd")
-OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "img")
+# Raw extracted art goes to assets/originals/img. Run tools/optimize_images.py
+# after this script to build the web WebP set in assets/img.
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "originals", "img")
 
 
 def slug(s):

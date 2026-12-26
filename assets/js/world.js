@@ -1,4 +1,4 @@
-import { ASSET, loadJSON, esc, emblem, initChrome, watchReveals, jumpToHash } from "./common.js";
+import { ASSET, loadJSON, esc, emblem, imgDims, initChrome, watchReveals, jumpToHash } from "./common.js";
 
 const state = { npcs: [], query: "", role: "all" };
 
@@ -9,7 +9,7 @@ const modalBody = document.querySelector("#npc-modal-body");
 
 function npcCard(n) {
   const face = n.art
-    ? `<img src="${ASSET}${n.art}" alt="" loading="lazy">`
+    ? `<img src="${ASSET}${n.art}" alt=""${imgDims(n.artW, n.artH)} loading="lazy">`
     : `<span class="mono">${esc(n.name[0])}</span>`;
   const where = n.places.length
     ? esc(n.places.join(" · "))
@@ -33,7 +33,7 @@ function shopTable(title, rows) {
 
 function openNPC(n) {
   const art = n.art
-    ? `<img src="${ASSET}${n.art}" alt="${esc(n.name)}">`
+    ? `<img src="${ASSET}${n.art}" alt="${esc(n.name)}"${imgDims(n.artW, n.artH)}>`
     : emblem(n.name);
   const places = n.places.length
     ? `<div class="tag-list">${n.places.map((p) => `<span class="tag">${esc(p)}</span>`).join("")}</div>`
@@ -87,10 +87,10 @@ async function main() {
   const regions = document.querySelector("#region-list");
   regions.innerHTML = data.regions.map((r, i) => {
     const scene = r.scene
-      ? `<div class="region-thumb scene"><img src="${ASSET}${r.scene}" alt="${esc(r.name)} in game" loading="lazy"></div>`
+      ? `<div class="region-thumb scene"><img src="${ASSET}${r.scene}" alt="${esc(r.name)} in game"${imgDims(r.sceneW, r.sceneH)} loading="lazy"></div>`
       : "";
     const map = r.art
-      ? `<div class="region-thumb map"><img src="${ASSET}${r.art}" alt="${esc(r.name)} survey map" loading="lazy"></div>`
+      ? `<div class="region-thumb map"><img src="${ASSET}${r.art}" alt="${esc(r.name)} survey map"${imgDims(r.artW, r.artH)} loading="lazy"></div>`
       : "";
     const art = scene || map
       ? `<div class="region-media">${scene}${map}</div>`

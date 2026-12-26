@@ -13,7 +13,18 @@ if not os.path.isdir(REF):
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 
-ART = os.path.join(ROOT, "assets", "img", "monsters")
+IMG_ROOT = os.path.join(ROOT, "assets", "img")
+SIZES_PATH = os.path.join(IMG_ROOT, "image-sizes.json")
+SIZES = json.load(open(SIZES_PATH, encoding="utf-8")) if os.path.exists(SIZES_PATH) else {}
+
+
+def has_img(rel):
+    return bool(rel) and os.path.exists(os.path.join(IMG_ROOT, rel))
+
+
+def img_size(rel):
+    info = SIZES.get(rel, {})
+    return info.get("w"), info.get("h")
 
 
 def slug(s):
@@ -197,8 +208,12 @@ def parse_monsters():
         entry["tier"] = content.get("tier")
         entry["dynamic"] = bool(content.get("dynamic"))
         entry["chat"] = content.get("chat", [])
-        entry["art"] = f"monsters/{slug(name)}.png" if os.path.exists(
-            os.path.join(ART, slug(name) + ".png")) else None
+        art_rel = f"monsters/{slug(name)}.webp"
+        if has_img(art_rel):
+            entry["art"] = art_rel
+            entry["artW"], entry["artH"] = img_size(art_rel)
+        else:
+            entry["art"] = None
         monsters.append(entry)
 
     monsters.sort(key=lambda m: (m["level"] or 0, m["name"]))
@@ -291,15 +306,15 @@ def parse_items():
 
 
 REGION_ART = {
-    "star": "regions/star.png",
-    "palm": "regions/palm.png",
-    "plantsville": "regions/plantsville.png",
-    "guarania": "regions/guarania.png",
-    "emberfall": "regions/emberfall-map.png",
+    "star": "regions/star.webp",
+    "palm": "regions/palm.webp",
+    "plantsville": "regions/plantsville.webp",
+    "guarania": "regions/guarania.webp",
+    "emberfall": "regions/emberfall-map.webp",
 }
 
 REGION_SCENE = {
-    slug: f"screens/world/regions/{slug}.jpg"
+    slug: f"screens/world/regions/{slug}.webp"
     for slug in ("armory", "city", "emberfall", "guarania", "palm", "paradise",
                  "plantsville", "river", "sewers", "star", "trade")
 }
@@ -349,6 +364,8 @@ def parse_world():
         art = REGION_ART.get(key)
         scene = REGION_SCENE.get(key)
         title, copy = REGION_COPY.get(key, (name, ""))
+        art_ok = art if has_img(art) else None
+        scene_ok = scene if has_img(scene) else None
         regions.append({
             "name": name,
             "slug": key,
@@ -358,8 +375,12 @@ def parse_world():
             "onFoot": int(d.get("on foot", 0)),
             "monsters": int(d.get("monsters", 0)),
             "npcs": int(d.get("npcs", 0)),
-            "art": art if art and os.path.exists(os.path.join(ROOT, "assets", "img", art)) else None,
-            "scene": scene if scene and os.path.exists(os.path.join(ROOT, "assets", "img", scene)) else None,
+            "art": art_ok,
+            "artW": img_size(art_ok)[0] if art_ok else None,
+            "artH": img_size(art_ok)[1] if art_ok else None,
+            "scene": scene_ok,
+            "sceneW": img_size(scene_ok)[0] if scene_ok else None,
+            "sceneH": img_size(scene_ok)[1] if scene_ok else None,
         })
 
     for region in regions:
@@ -430,7 +451,7 @@ def parse_world():
         if not places:
             continue
         art_slug = NPC_ART_ALIASES.get(name, slug(name))
-        art_path = os.path.join(ROOT, "assets", "img", "npc", art_slug + ".png")
+        art_rel = f"npc/{art_slug}.webp"
 
         # per-NPC section: current quest, spoken line, shop stock
         body = npc_sections.get(name, "")
@@ -458,6 +479,7 @@ def parse_world():
             elif head[0].startswith("buys") and len(head) > 1:
                 buys = [[r[0], r[1]] for r in rows_t[1:] if len(r) > 1][:14]
 
+        has_art = has_img(art_rel)
         npcs.append({
             "name": name,
             "slug": slug(name),
@@ -468,7 +490,9 @@ def parse_world():
             "talk": talk,
             "sells": sells,
             "buys": buys,
-            "art": f"npc/{art_slug}.png" if os.path.exists(art_path) else None,
+            "art": art_rel if has_art else None,
+            "artW": img_size(art_rel)[0] if has_art else None,
+            "artH": img_size(art_rel)[1] if has_art else None,
         })
     return {"regions": regions, "npcs": npcs}
 

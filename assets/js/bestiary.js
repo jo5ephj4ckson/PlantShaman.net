@@ -1,4 +1,4 @@
-import { ASSET, loadJSON, esc, el, emblem, initChrome, tierLabel } from "./common.js";
+import { ASSET, loadJSON, esc, el, emblem, imgDims, initChrome, tierLabel } from "./common.js";
 
 const state = { monsters: [], query: "", tier: "all", sort: "level", aggro: false };
 
@@ -19,7 +19,7 @@ function cleanRegion(m) {
 
 function card(m) {
   const art = m.art
-    ? `<img src="${ASSET}${m.art}" alt="${esc(m.name)}" loading="lazy">`
+    ? `<img src="${ASSET}${m.art}" alt="${esc(m.name)}"${imgDims(m.artW, m.artH)} loading="lazy">`
     : emblem(m.name);
   const badge = m.aggressive
     ? `<span class="badge agg">Aggressive</span>`
@@ -65,7 +65,7 @@ function openModal(slug) {
   const m = state.monsters.find((x) => x.slug === slug);
   if (!m) return;
   const art = m.art
-    ? `<img src="${ASSET}${m.art}" alt="${esc(m.name)}">`
+    ? `<img src="${ASSET}${m.art}" alt="${esc(m.name)}"${imgDims(m.artW, m.artH)}>`
     : emblem(m.name);
 
   const drops = m.drops.length
