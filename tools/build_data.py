@@ -107,13 +107,17 @@ def parse_monsters():
         drops = re.search(r"- \*\*Drops:\*\* (.+)", body)
         drop_list = []
         if drops:
-            for part in drops.group(1).split(","):
-                part = clean(part)
-                m = re.match(r"(.+?) \(1 in (\d+)\)", part)
-                if m:
-                    drop_list.append({"item": m.group(1), "chance": int(m.group(2))})
-                elif part and part.lower() != "nothing.":
-                    drop_list.append({"item": part.rstrip("."), "chance": None})
+            raw_drops = clean(drops.group(1)).rstrip(".")
+            if raw_drops and raw_drops.lower() != "nothing":
+                # Split between entries (a closing bracket then a comma), not inside
+                # names such as "Damaged Sword, Broad".
+                for part in re.split(r"(?<=\)),\s*", raw_drops):
+                    part = clean(part).lstrip(", ")
+                    m = re.match(r"(.+?) \(1 in (\d+)\)$", part)
+                    if m:
+                        drop_list.append({"item": m.group(1), "chance": int(m.group(2))})
+                    elif part:
+                        drop_list.append({"item": part, "chance": None})
         entry["drops"] = drop_list
 
         damage = {}

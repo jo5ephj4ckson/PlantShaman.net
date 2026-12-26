@@ -221,11 +221,7 @@
      "chance": 5
     },
     {
-     "item": "Damaged Sword",
-     "chance": null
-    },
-    {
-     "item": "Broad",
+     "item": "Damaged Sword, Broad",
      "chance": 50
     },
     {
@@ -361,11 +357,7 @@
      "chance": 20
     },
     {
-     "item": "Damaged Armor",
-     "chance": null
-    },
-    {
-     "item": "Chain",
+     "item": "Damaged Armor, Chain",
      "chance": 120
     },
     {
@@ -422,11 +414,7 @@
      "chance": 80
     },
     {
-     "item": "Damaged Armor",
-     "chance": null
-    },
-    {
-     "item": "Plate",
+     "item": "Damaged Armor, Plate",
      "chance": 120
     },
     {
@@ -1063,11 +1051,7 @@
      "chance": 20
     },
     {
-     "item": "Damaged Helm",
-     "chance": null
-    },
-    {
-     "item": "Plate",
+     "item": "Damaged Helm, Plate",
      "chance": 80
     }
    ],
@@ -1717,19 +1701,11 @@
      "chance": 125
     },
     {
-     "item": "Damaged Helm",
-     "chance": null
-    },
-    {
-     "item": "Plate",
+     "item": "Damaged Helm, Plate",
      "chance": 25
     },
     {
-     "item": "Damaged Armor",
-     "chance": null
-    },
-    {
-     "item": "Chain",
+     "item": "Damaged Armor, Chain",
      "chance": 15
     },
     {
@@ -2087,11 +2063,7 @@
    "behaviour": "aggressive: notices players within 5 tiles, gives up beyond 9",
    "drops": [
     {
-     "item": "Damaged Sword",
-     "chance": null
-    },
-    {
-     "item": "Of Hope",
+     "item": "Damaged Sword, Of Hope",
      "chance": 50
     },
     {
