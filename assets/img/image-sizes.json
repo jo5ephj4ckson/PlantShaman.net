@@ -45,7 +45,7 @@
 },
 "items/icons.webp": {
 "w": 1280,
-"h": 1216
+"h": 1344
 },
 "items/keys.webp": {
 "w": 420,
@@ -567,6 +567,10 @@
 "w": 64,
 "h": 64
 },
+"items/icons/dark-scimitar.webp": {
+"w": 64,
+"h": 64
+},
 "items/icons/dark-shield.webp": {
 "w": 64,
 "h": 64
@@ -607,6 +611,10 @@
 "w": 64,
 "h": 64
 },
+"items/icons/dragon-sword.webp": {
+"w": 64,
+"h": 64
+},
 "items/icons/dragon-wing.webp": {
 "w": 64,
 "h": 64
@@ -620,6 +628,34 @@
 "h": 64
 },
 "items/icons/earth-orb.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/emberfall-boots.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/emberfall-dragon-egg.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/emberfall-greatsword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/emberfall-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/emberfall-plate.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/emberfall-ring.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/emberfall-shield.webp": {
 "w": 64,
 "h": 64
 },
@@ -731,6 +767,10 @@
 "w": 64,
 "h": 64
 },
+"items/icons/gold-crossbow.webp": {
+"w": 64,
+"h": 64
+},
 "items/icons/gold-helm.webp": {
 "w": 64,
 "h": 64
@@ -819,6 +859,10 @@
 "w": 64,
 "h": 64
 },
+"items/icons/ice-auger.webp": {
+"w": 64,
+"h": 64
+},
 "items/icons/ice-cap.webp": {
 "w": 64,
 "h": 64
@@ -876,6 +920,10 @@
 "h": 64
 },
 "items/icons/largemouth-bass.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/laser-sword.webp": {
 "w": 64,
 "h": 64
 },
@@ -959,11 +1007,39 @@
 "w": 64,
 "h": 64
 },
+"items/icons/moonsteel-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/moonsteel-boots.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/moonsteel-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/moonsteel-ring.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/moonsteel-saber.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/moonsteel-shield.webp": {
+"w": 64,
+"h": 64
+},
 "items/icons/morph-book.webp": {
 "w": 64,
 "h": 64
 },
 "items/icons/murder-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/mushrooms.webp": {
 "w": 64,
 "h": 64
 },
@@ -1127,6 +1203,10 @@
 "w": 64,
 "h": 64
 },
+"items/icons/red-laser-sword.webp": {
+"w": 64,
+"h": 64
+},
 "items/icons/red-potion-1.webp": {
 "w": 64,
 "h": 64
@@ -1211,6 +1291,10 @@
 "w": 64,
 "h": 64
 },
+"items/icons/scimitar.webp": {
+"w": 64,
+"h": 64
+},
 "items/icons/scout-s-armor.webp": {
 "w": 64,
 "h": 64
@@ -1223,7 +1307,31 @@
 "w": 64,
 "h": 64
 },
+"items/icons/shaman-s-aegis.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/shaman-s-crown.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/shaman-s-end.webp": {
+"w": 64,
+"h": 64
+},
 "items/icons/shaman-s-head.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/shaman-s-mantle.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/shaman-s-seal.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/shaman-s-steps.webp": {
 "w": 64,
 "h": 64
 },
@@ -1287,7 +1395,23 @@
 "w": 64,
 "h": 64
 },
+"items/icons/spirit-berries.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/spirit-herb.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/spirit-leaf.webp": {
+"w": 64,
+"h": 64
+},
 "items/icons/spirit-seeds.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/spirit-vine.webp": {
 "w": 64,
 "h": 64
 },
@@ -1359,6 +1483,10 @@
 "w": 64,
 "h": 64
 },
+"items/icons/thor-s-hammer.webp": {
+"w": 64,
+"h": 64
+},
 "items/icons/titanium-armor.webp": {
 "w": 64,
 "h": 64
@@ -1388,6 +1516,10 @@
 "h": 64
 },
 "items/icons/tuxedo.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/unholy-lance.webp": {
 "w": 64,
 "h": 64
 },
@@ -1483,6 +1615,10 @@
 "w": 64,
 "h": 64
 },
+"items/icons/white-sage.webp": {
+"w": 64,
+"h": 64
+},
 "items/icons/white-sand.webp": {
 "w": 64,
 "h": 64
@@ -1516,6 +1652,30 @@
 "h": 64
 },
 "items/icons/wooden-staff.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/worldroot-boots.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/worldroot-crown.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/worldroot-ring.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/worldroot-robe.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/worldroot-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/worldroot-staff.webp": {
 "w": 64,
 "h": 64
 },
