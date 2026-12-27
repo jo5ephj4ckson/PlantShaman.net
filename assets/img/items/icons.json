@@ -1,12 +1,12 @@
 {
  "sheet": {
-  "file": "items/icons.png",
-  "width": 2560,
-  "height": 2432,
-  "tile": 128,
+  "file": "items/icons.webp",
+  "width": 1280,
+  "height": 1344,
+  "tile": 64,
   "cols": 20
  },
- "count": 371,
+ "count": 411,
  "levelRange": "1-100",
  "icons": [
   {
@@ -16,11 +16,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "adventurer's head",
-   "file": "items/icons/adventurer-s-head.png",
+   "file": "items/icons/adventurer-s-head.webp",
    "x": 0,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "airship-deed",
@@ -29,11 +29,11 @@
    "kind": "tool",
    "reqLevel": 1,
    "icon": "airship deed",
-   "file": "items/icons/airship-deed.png",
-   "x": 128,
+   "file": "items/icons/airship-deed.webp",
+   "x": 32,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "ale",
@@ -42,11 +42,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "ale",
-   "file": "items/icons/ale.png",
-   "x": 256,
+   "file": "items/icons/ale.webp",
+   "x": 64,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "apple",
@@ -55,11 +55,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "apple",
-   "file": "items/icons/apple.png",
-   "x": 384,
+   "file": "items/icons/apple.webp",
+   "x": 96,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "argon-s-medal",
@@ -68,11 +68,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "argon's medal",
-   "file": "items/icons/argon-s-medal.png",
-   "x": 512,
+   "file": "items/icons/argon-s-medal.webp",
+   "x": 128,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "argon-s-plate",
@@ -81,11 +81,11 @@
    "kind": "armor",
    "reqLevel": 40,
    "icon": "argon's plate",
-   "file": "items/icons/argon-s-plate.png",
-   "x": 640,
+   "file": "items/icons/argon-s-plate.webp",
+   "x": 160,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "argon-s-ring",
@@ -94,11 +94,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "argon's ring",
-   "file": "items/icons/argon-s-ring.png",
-   "x": 768,
+   "file": "items/icons/argon-s-ring.webp",
+   "x": 192,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "axe",
@@ -107,11 +107,11 @@
    "kind": "weapon",
    "reqLevel": 4,
    "icon": "axe",
-   "file": "items/icons/axe.png",
-   "x": 896,
+   "file": "items/icons/axe.webp",
+   "x": 224,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "bass-fillets",
@@ -120,11 +120,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "bass fillets",
-   "file": "items/icons/bass-fillets.png",
-   "x": 1024,
+   "file": "items/icons/bass-fillets.webp",
+   "x": 256,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "battleship-deed",
@@ -133,11 +133,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "battleship deed",
-   "file": "items/icons/battleship-deed.png",
-   "x": 1152,
+   "file": "items/icons/battleship-deed.webp",
+   "x": 288,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "blacksmith-hammer",
@@ -146,11 +146,11 @@
    "kind": "weapon",
    "reqLevel": 1,
    "icon": "blacksmith hammer",
-   "file": "items/icons/blacksmith-hammer.png",
-   "x": 1280,
+   "file": "items/icons/blacksmith-hammer.webp",
+   "x": 320,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "blacksmithing-hammer",
@@ -159,11 +159,11 @@
    "kind": "tool",
    "reqLevel": 1,
    "icon": "blacksmithing hammer",
-   "file": "items/icons/blacksmithing-hammer.png",
-   "x": 1408,
+   "file": "items/icons/blacksmithing-hammer.webp",
+   "x": 352,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "blue-arrows",
@@ -172,11 +172,11 @@
    "kind": "ammo",
    "reqLevel": 1,
    "icon": "blue arrows",
-   "file": "items/icons/blue-arrows.png",
-   "x": 1536,
+   "file": "items/icons/blue-arrows.webp",
+   "x": 384,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "blue-cottage-deed",
@@ -185,11 +185,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "blue cottage deed",
-   "file": "items/icons/blue-cottage-deed.png",
-   "x": 1664,
+   "file": "items/icons/blue-cottage-deed.webp",
+   "x": 416,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "blue-crystal",
@@ -198,11 +198,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "blue crystal",
-   "file": "items/icons/blue-crystal.png",
-   "x": 1792,
+   "file": "items/icons/blue-crystal.webp",
+   "x": 448,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "blue-crystals",
@@ -211,11 +211,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "blue crystals",
-   "file": "items/icons/blue-crystals.png",
-   "x": 1920,
+   "file": "items/icons/blue-crystals.webp",
+   "x": 480,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "blue-potion",
@@ -224,11 +224,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "blue potion",
-   "file": "items/icons/blue-potion.png",
-   "x": 2048,
+   "file": "items/icons/blue-potion.webp",
+   "x": 512,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "blue-potion-1",
@@ -237,11 +237,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "blue potion",
-   "file": "items/icons/blue-potion-1.png",
-   "x": 2176,
+   "file": "items/icons/blue-potion-1.webp",
+   "x": 544,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "blue-potion-2",
@@ -250,11 +250,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "blue potion",
-   "file": "items/icons/blue-potion-2.png",
-   "x": 2304,
+   "file": "items/icons/blue-potion-2.webp",
+   "x": 576,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "blue-potion-3",
@@ -263,11 +263,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "blue potion",
-   "file": "items/icons/blue-potion-3.png",
-   "x": 2432,
+   "file": "items/icons/blue-potion-3.webp",
+   "x": 608,
    "y": 0,
-   "w": 128,
-   "h": 128
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "blue-potion-4",
@@ -276,11 +276,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "blue potion",
-   "file": "items/icons/blue-potion-4.png",
+   "file": "items/icons/blue-potion-4.webp",
    "x": 0,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "blue-potion-5",
@@ -289,11 +289,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "blue potion",
-   "file": "items/icons/blue-potion-5.png",
-   "x": 128,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/blue-potion-5.webp",
+   "x": 32,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "blue-sand",
@@ -302,11 +302,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "blue sand",
-   "file": "items/icons/blue-sand.png",
-   "x": 256,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/blue-sand.webp",
+   "x": 64,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "bo",
@@ -315,11 +315,11 @@
    "kind": "weapon",
    "reqLevel": 9,
    "icon": "bo",
-   "file": "items/icons/bo.png",
-   "x": 384,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/bo.webp",
+   "x": 96,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "boat-deed",
@@ -328,11 +328,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "boat deed",
-   "file": "items/icons/boat-deed.png",
-   "x": 512,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/boat-deed.webp",
+   "x": 128,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "broad-sword",
@@ -341,11 +341,11 @@
    "kind": "weapon",
    "reqLevel": 16,
    "icon": "broad sword",
-   "file": "items/icons/broad-sword.png",
-   "x": 640,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/broad-sword.webp",
+   "x": 160,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "bubble-gum",
@@ -354,11 +354,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "bubble gum",
-   "file": "items/icons/bubble-gum.png",
-   "x": 768,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/bubble-gum.webp",
+   "x": 192,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "cabinet",
@@ -367,11 +367,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "cabinet",
-   "file": "items/icons/cabinet.png",
-   "x": 896,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/cabinet.webp",
+   "x": 224,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "camera",
@@ -380,11 +380,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "camera",
-   "file": "items/icons/camera.png",
-   "x": 1024,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/camera.webp",
+   "x": 256,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "campfire",
@@ -393,11 +393,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "campfire",
-   "file": "items/icons/campfire.png",
-   "x": 1152,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/campfire.webp",
+   "x": 288,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "candy-apple",
@@ -406,11 +406,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "candy apple",
-   "file": "items/icons/candy-apple.png",
-   "x": 1280,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/candy-apple.webp",
+   "x": 320,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "canvas",
@@ -419,11 +419,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "canvas",
-   "file": "items/icons/canvas.png",
-   "x": 1408,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/canvas.webp",
+   "x": 352,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "caramel-cod",
@@ -432,11 +432,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "caramel cod",
-   "file": "items/icons/caramel-cod.png",
-   "x": 1536,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/caramel-cod.webp",
+   "x": 384,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "catfish",
@@ -445,11 +445,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "catfish",
-   "file": "items/icons/catfish.png",
-   "x": 1664,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/catfish.webp",
+   "x": 416,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "catfish-sandwich",
@@ -458,11 +458,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "catfish sandwich",
-   "file": "items/icons/catfish-sandwich.png",
-   "x": 1792,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/catfish-sandwich.webp",
+   "x": 448,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "cauldron",
@@ -471,11 +471,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "cauldron",
-   "file": "items/icons/cauldron.png",
-   "x": 1920,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/cauldron.webp",
+   "x": 480,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "ceramic-armor",
@@ -484,11 +484,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "ceramic armor",
-   "file": "items/icons/ceramic-armor.png",
-   "x": 2048,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/ceramic-armor.webp",
+   "x": 512,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "chain-armor",
@@ -497,11 +497,11 @@
    "kind": "armor",
    "reqLevel": 5,
    "icon": "chain armor",
-   "file": "items/icons/chain-armor.png",
-   "x": 2176,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/chain-armor.webp",
+   "x": 544,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "chain-boots",
@@ -510,11 +510,11 @@
    "kind": "armor",
    "reqLevel": 3,
    "icon": "chain boots",
-   "file": "items/icons/chain-boots.png",
-   "x": 2304,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/chain-boots.webp",
+   "x": 576,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "chain-helm",
@@ -523,11 +523,11 @@
    "kind": "armor",
    "reqLevel": 5,
    "icon": "chain helm",
-   "file": "items/icons/chain-helm.png",
-   "x": 2432,
-   "y": 128,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/chain-helm.webp",
+   "x": 608,
+   "y": 32,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "chair",
@@ -536,11 +536,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "chair",
-   "file": "items/icons/chair.png",
+   "file": "items/icons/chair.webp",
    "x": 0,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "champions-shield",
@@ -549,11 +549,11 @@
    "kind": "armor",
    "reqLevel": 11,
    "icon": "champions shield",
-   "file": "items/icons/champions-shield.png",
-   "x": 128,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/champions-shield.webp",
+   "x": 32,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "cherry-chair",
@@ -562,11 +562,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "cherry chair",
-   "file": "items/icons/cherry-chair.png",
-   "x": 256,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/cherry-chair.webp",
+   "x": 64,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "cherry-logs",
@@ -575,11 +575,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "cherry logs",
-   "file": "items/icons/cherry-logs.png",
-   "x": 384,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/cherry-logs.webp",
+   "x": 96,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "cherry-shield",
@@ -588,11 +588,11 @@
    "kind": "armor",
    "reqLevel": 4,
    "icon": "cherry shield",
-   "file": "items/icons/cherry-shield.png",
-   "x": 512,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/cherry-shield.webp",
+   "x": 128,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "cherry-staff",
@@ -601,11 +601,11 @@
    "kind": "weapon",
    "reqLevel": 14,
    "icon": "cherry staff",
-   "file": "items/icons/cherry-staff.png",
-   "x": 640,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/cherry-staff.webp",
+   "x": 160,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "cherry-stool",
@@ -614,11 +614,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "cherry stool",
-   "file": "items/icons/cherry-stool.png",
-   "x": 768,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/cherry-stool.webp",
+   "x": 192,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "cherry-table",
@@ -627,11 +627,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "cherry table",
-   "file": "items/icons/cherry-table.png",
-   "x": 896,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/cherry-table.webp",
+   "x": 224,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "chunk-of-fire",
@@ -640,11 +640,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "chunk of fire",
-   "file": "items/icons/chunk-of-fire.png",
-   "x": 1024,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/chunk-of-fire.webp",
+   "x": 256,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "chunk-of-ice",
@@ -653,11 +653,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "chunk of ice",
-   "file": "items/icons/chunk-of-ice.png",
-   "x": 1152,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/chunk-of-ice.webp",
+   "x": 288,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "chunk-of-iron",
@@ -666,11 +666,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "chunk of iron",
-   "file": "items/icons/chunk-of-iron.png",
-   "x": 1280,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/chunk-of-iron.webp",
+   "x": 320,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "chunk-of-rune",
@@ -679,11 +679,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "chunk of rune",
-   "file": "items/icons/chunk-of-rune.png",
-   "x": 1408,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/chunk-of-rune.webp",
+   "x": 352,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "chunk-of-silver",
@@ -692,11 +692,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "chunk of silver",
-   "file": "items/icons/chunk-of-silver.png",
-   "x": 1536,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/chunk-of-silver.webp",
+   "x": 384,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "chunk-of-star",
@@ -705,11 +705,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "chunk of star",
-   "file": "items/icons/chunk-of-star.png",
-   "x": 1664,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/chunk-of-star.webp",
+   "x": 416,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "chunk-of-steel",
@@ -718,11 +718,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "chunk of steel",
-   "file": "items/icons/chunk-of-steel.png",
-   "x": 1792,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/chunk-of-steel.webp",
+   "x": 448,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "chunk-of-zirconium",
@@ -731,11 +731,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "chunk of zirconium",
-   "file": "items/icons/chunk-of-zirconium.png",
-   "x": 1920,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/chunk-of-zirconium.webp",
+   "x": 480,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "cooked-pig",
@@ -744,11 +744,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "cooked pig",
-   "file": "items/icons/cooked-pig.png",
-   "x": 2048,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/cooked-pig.webp",
+   "x": 512,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "corn",
@@ -757,11 +757,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "corn",
-   "file": "items/icons/corn.png",
-   "x": 2176,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/corn.webp",
+   "x": 544,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "cow-suit",
@@ -770,11 +770,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "cow suit",
-   "file": "items/icons/cow-suit.png",
-   "x": 2304,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/cow-suit.webp",
+   "x": 576,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "crate",
@@ -783,11 +783,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "crate",
-   "file": "items/icons/crate.png",
-   "x": 2432,
-   "y": 256,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/crate.webp",
+   "x": 608,
+   "y": 64,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "create-food-book",
@@ -796,11 +796,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "create food book",
-   "file": "items/icons/create-food-book.png",
+   "file": "items/icons/create-food-book.webp",
    "x": 0,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "crossbow",
@@ -809,11 +809,11 @@
    "kind": "tool",
    "reqLevel": 1,
    "icon": "crossbow",
-   "file": "items/icons/crossbow.png",
-   "x": 128,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/crossbow.webp",
+   "x": 32,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "cyclops-burger",
@@ -822,11 +822,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "cyclops burger",
-   "file": "items/icons/cyclops-burger.png",
-   "x": 256,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/cyclops-burger.webp",
+   "x": 64,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "cyclops-costume",
@@ -835,11 +835,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "cyclops costume",
-   "file": "items/icons/cyclops-costume.png",
-   "x": 384,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/cyclops-costume.webp",
+   "x": 96,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "cyclops-meat",
@@ -848,11 +848,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "cyclops meat",
-   "file": "items/icons/cyclops-meat.png",
-   "x": 512,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/cyclops-meat.webp",
+   "x": 128,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "dagger",
@@ -861,11 +861,11 @@
    "kind": "weapon",
    "reqLevel": 5,
    "icon": "dagger",
-   "file": "items/icons/dagger.png",
-   "x": 640,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/dagger.webp",
+   "x": 160,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-armor",
@@ -874,11 +874,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "damaged armor",
-   "file": "items/icons/damaged-armor.png",
-   "x": 768,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-armor.webp",
+   "x": 192,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-armor-argon-s",
@@ -887,11 +887,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged armor, argon's",
-   "file": "items/icons/damaged-armor-argon-s.png",
-   "x": 896,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-armor-argon-s.webp",
+   "x": 224,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-armor-ceramic",
@@ -900,11 +900,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged armor, ceramic",
-   "file": "items/icons/damaged-armor-ceramic.png",
-   "x": 1024,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-armor-ceramic.webp",
+   "x": 256,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-armor-chain",
@@ -913,11 +913,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "damaged armor, chain",
-   "file": "items/icons/damaged-armor-chain.png",
-   "x": 1152,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-armor-chain.webp",
+   "x": 288,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-armor-dark",
@@ -926,11 +926,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged armor, dark",
-   "file": "items/icons/damaged-armor-dark.png",
-   "x": 1280,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-armor-dark.webp",
+   "x": 320,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-armor-fire",
@@ -939,11 +939,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged armor, fire",
-   "file": "items/icons/damaged-armor-fire.png",
-   "x": 1408,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-armor-fire.webp",
+   "x": 352,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-armor-gold",
@@ -952,11 +952,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged armor, gold",
-   "file": "items/icons/damaged-armor-gold.png",
-   "x": 1536,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-armor-gold.webp",
+   "x": 384,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-armor-ice",
@@ -965,11 +965,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged armor, ice",
-   "file": "items/icons/damaged-armor-ice.png",
-   "x": 1664,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-armor-ice.webp",
+   "x": 416,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-armor-lord-s",
@@ -978,11 +978,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged armor, lord's",
-   "file": "items/icons/damaged-armor-lord-s.png",
-   "x": 1792,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-armor-lord-s.webp",
+   "x": 448,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-armor-plate",
@@ -991,11 +991,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "damaged armor, plate",
-   "file": "items/icons/damaged-armor-plate.png",
-   "x": 1920,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-armor-plate.webp",
+   "x": 480,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-armor-rune",
@@ -1004,11 +1004,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged armor, rune",
-   "file": "items/icons/damaged-armor-rune.png",
-   "x": 2048,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-armor-rune.webp",
+   "x": 512,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-armor-scout-s",
@@ -1017,11 +1017,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged armor, scout's",
-   "file": "items/icons/damaged-armor-scout-s.png",
-   "x": 2176,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-armor-scout-s.webp",
+   "x": 544,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-armor-silver",
@@ -1030,11 +1030,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged armor, silver",
-   "file": "items/icons/damaged-armor-silver.png",
-   "x": 2304,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-armor-silver.webp",
+   "x": 576,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-armor-star",
@@ -1043,11 +1043,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged armor, star",
-   "file": "items/icons/damaged-armor-star.png",
-   "x": 2432,
-   "y": 384,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-armor-star.webp",
+   "x": 608,
+   "y": 96,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-armor-titanium",
@@ -1056,11 +1056,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged armor, titanium",
-   "file": "items/icons/damaged-armor-titanium.png",
+   "file": "items/icons/damaged-armor-titanium.webp",
    "x": 0,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-hammer-thor-s",
@@ -1069,11 +1069,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged hammer, thor's",
-   "file": "items/icons/damaged-hammer-thor-s.png",
-   "x": 128,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-hammer-thor-s.webp",
+   "x": 32,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-hammer-war",
@@ -1082,11 +1082,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged hammer, war",
-   "file": "items/icons/damaged-hammer-war.png",
-   "x": 256,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-hammer-war.webp",
+   "x": 64,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-helm",
@@ -1095,11 +1095,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "damaged helm",
-   "file": "items/icons/damaged-helm.png",
-   "x": 384,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-helm.webp",
+   "x": 96,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-helm-chain",
@@ -1108,11 +1108,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged helm, chain",
-   "file": "items/icons/damaged-helm-chain.png",
-   "x": 512,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-helm-chain.webp",
+   "x": 128,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-helm-dark",
@@ -1121,11 +1121,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged helm, dark",
-   "file": "items/icons/damaged-helm-dark.png",
-   "x": 640,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-helm-dark.webp",
+   "x": 160,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-helm-death",
@@ -1134,11 +1134,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged helm, death",
-   "file": "items/icons/damaged-helm-death.png",
-   "x": 768,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-helm-death.webp",
+   "x": 192,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-helm-demon",
@@ -1147,11 +1147,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged helm, demon",
-   "file": "items/icons/damaged-helm-demon.png",
-   "x": 896,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-helm-demon.webp",
+   "x": 224,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-helm-fire",
@@ -1160,11 +1160,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged helm, fire",
-   "file": "items/icons/damaged-helm-fire.png",
-   "x": 1024,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-helm-fire.webp",
+   "x": 256,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-helm-ice",
@@ -1173,11 +1173,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged helm, ice",
-   "file": "items/icons/damaged-helm-ice.png",
-   "x": 1152,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-helm-ice.webp",
+   "x": 288,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-helm-knight",
@@ -1186,11 +1186,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged helm, knight",
-   "file": "items/icons/damaged-helm-knight.png",
-   "x": 1280,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-helm-knight.webp",
+   "x": 320,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-helm-murder",
@@ -1199,11 +1199,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged helm, murder",
-   "file": "items/icons/damaged-helm-murder.png",
-   "x": 1408,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-helm-murder.webp",
+   "x": 352,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-helm-pharaoh",
@@ -1212,11 +1212,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged helm, pharaoh",
-   "file": "items/icons/damaged-helm-pharaoh.png",
-   "x": 1536,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-helm-pharaoh.webp",
+   "x": 384,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-helm-plate",
@@ -1225,11 +1225,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "damaged helm, plate",
-   "file": "items/icons/damaged-helm-plate.png",
-   "x": 1664,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-helm-plate.webp",
+   "x": 416,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-helm-rune",
@@ -1238,11 +1238,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged helm, rune",
-   "file": "items/icons/damaged-helm-rune.png",
-   "x": 1792,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-helm-rune.webp",
+   "x": 448,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-helm-silver",
@@ -1251,11 +1251,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged helm, silver",
-   "file": "items/icons/damaged-helm-silver.png",
-   "x": 1920,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-helm-silver.webp",
+   "x": 480,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-helm-star",
@@ -1264,11 +1264,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged helm, star",
-   "file": "items/icons/damaged-helm-star.png",
-   "x": 2048,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-helm-star.webp",
+   "x": 512,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-helm-war",
@@ -1277,11 +1277,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged helm, war",
-   "file": "items/icons/damaged-helm-war.png",
-   "x": 2176,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-helm-war.webp",
+   "x": 544,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-shield",
@@ -1290,11 +1290,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "damaged shield",
-   "file": "items/icons/damaged-shield.png",
-   "x": 2304,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-shield.webp",
+   "x": 576,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-shield-dark",
@@ -1303,11 +1303,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged shield, dark",
-   "file": "items/icons/damaged-shield-dark.png",
-   "x": 2432,
-   "y": 512,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-shield-dark.webp",
+   "x": 608,
+   "y": 128,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-shield-death",
@@ -1316,11 +1316,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged shield, death",
-   "file": "items/icons/damaged-shield-death.png",
+   "file": "items/icons/damaged-shield-death.webp",
    "x": 0,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-shield-dwarven",
@@ -1329,11 +1329,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged shield, dwarven",
-   "file": "items/icons/damaged-shield-dwarven.png",
-   "x": 128,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-shield-dwarven.webp",
+   "x": 32,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-shield-fire",
@@ -1342,11 +1342,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged shield, fire",
-   "file": "items/icons/damaged-shield-fire.png",
-   "x": 256,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-shield-fire.webp",
+   "x": 64,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-shield-ice",
@@ -1355,11 +1355,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged shield, ice",
-   "file": "items/icons/damaged-shield-ice.png",
-   "x": 384,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-shield-ice.webp",
+   "x": 96,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-shield-knight",
@@ -1368,11 +1368,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged shield, knight",
-   "file": "items/icons/damaged-shield-knight.png",
-   "x": 512,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-shield-knight.webp",
+   "x": 128,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-shield-pharaoh",
@@ -1381,11 +1381,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged shield, pharaoh",
-   "file": "items/icons/damaged-shield-pharaoh.png",
-   "x": 640,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-shield-pharaoh.webp",
+   "x": 160,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-shield-small",
@@ -1394,11 +1394,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged shield, small",
-   "file": "items/icons/damaged-shield-small.png",
-   "x": 768,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-shield-small.webp",
+   "x": 192,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-shield-steel",
@@ -1407,11 +1407,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged shield, steel",
-   "file": "items/icons/damaged-shield-steel.png",
-   "x": 896,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-shield-steel.webp",
+   "x": 224,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-sword",
@@ -1420,11 +1420,11 @@
    "kind": "weapon",
    "reqLevel": 1,
    "icon": "damaged sword",
-   "file": "items/icons/damaged-sword.png",
-   "x": 1024,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-sword.webp",
+   "x": 256,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-sword-broad",
@@ -1433,11 +1433,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "damaged sword, broad",
-   "file": "items/icons/damaged-sword-broad.png",
-   "x": 1152,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-sword-broad.webp",
+   "x": 288,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-sword-fire",
@@ -1446,11 +1446,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged sword, fire",
-   "file": "items/icons/damaged-sword-fire.png",
-   "x": 1280,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-sword-fire.webp",
+   "x": 320,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-sword-ice",
@@ -1459,11 +1459,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged sword, ice",
-   "file": "items/icons/damaged-sword-ice.png",
-   "x": 1408,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-sword-ice.webp",
+   "x": 352,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-sword-knight",
@@ -1472,11 +1472,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged sword, knight",
-   "file": "items/icons/damaged-sword-knight.png",
-   "x": 1536,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-sword-knight.webp",
+   "x": 384,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-sword-long",
@@ -1485,11 +1485,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged sword, long",
-   "file": "items/icons/damaged-sword-long.png",
-   "x": 1664,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-sword-long.webp",
+   "x": 416,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-sword-of-hope",
@@ -1498,11 +1498,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "damaged sword, of hope",
-   "file": "items/icons/damaged-sword-of-hope.png",
-   "x": 1792,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-sword-of-hope.webp",
+   "x": 448,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-sword-pharaoh",
@@ -1511,11 +1511,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged sword, pharaoh",
-   "file": "items/icons/damaged-sword-pharaoh.png",
-   "x": 1920,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-sword-pharaoh.webp",
+   "x": 480,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-sword-short",
@@ -1524,11 +1524,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged sword, short",
-   "file": "items/icons/damaged-sword-short.png",
-   "x": 2048,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-sword-short.webp",
+   "x": 512,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "damaged-sword-star",
@@ -1537,11 +1537,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "damaged sword, star",
-   "file": "items/icons/damaged-sword-star.png",
-   "x": 2176,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/damaged-sword-star.webp",
+   "x": 544,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "dark-armor",
@@ -1550,11 +1550,11 @@
    "kind": "armor",
    "reqLevel": 20,
    "icon": "dark armor",
-   "file": "items/icons/dark-armor.png",
-   "x": 2304,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/dark-armor.webp",
+   "x": 576,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "dark-helm",
@@ -1563,11 +1563,11 @@
    "kind": "armor",
    "reqLevel": 42,
    "icon": "dark helm",
-   "file": "items/icons/dark-helm.png",
-   "x": 2432,
-   "y": 640,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/dark-helm.webp",
+   "x": 608,
+   "y": 160,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "dark-mask",
@@ -1576,11 +1576,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "dark mask",
-   "file": "items/icons/dark-mask.png",
+   "file": "items/icons/dark-mask.webp",
    "x": 0,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "dark-shield",
@@ -1589,11 +1589,11 @@
    "kind": "armor",
    "reqLevel": 22,
    "icon": "dark shield",
-   "file": "items/icons/dark-shield.png",
-   "x": 128,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/dark-shield.webp",
+   "x": 32,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "dark-sword",
@@ -1602,11 +1602,11 @@
    "kind": "weapon",
    "reqLevel": 32,
    "icon": "dark sword",
-   "file": "items/icons/dark-sword.png",
-   "x": 256,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/dark-sword.webp",
+   "x": 64,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "dark-wings",
@@ -1615,11 +1615,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "dark wings",
-   "file": "items/icons/dark-wings.png",
-   "x": 384,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/dark-wings.webp",
+   "x": 96,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "death-armor",
@@ -1628,11 +1628,11 @@
    "kind": "armor",
    "reqLevel": 30,
    "icon": "death armor",
-   "file": "items/icons/death-armor.png",
-   "x": 512,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/death-armor.webp",
+   "x": 128,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "death-helm",
@@ -1641,11 +1641,11 @@
    "kind": "armor",
    "reqLevel": 26,
    "icon": "death helm",
-   "file": "items/icons/death-helm.png",
-   "x": 640,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/death-helm.webp",
+   "x": 160,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "death-shield",
@@ -1654,11 +1654,11 @@
    "kind": "armor",
    "reqLevel": 42,
    "icon": "death shield",
-   "file": "items/icons/death-shield.png",
-   "x": 768,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/death-shield.webp",
+   "x": 192,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "demon-armor",
@@ -1667,11 +1667,11 @@
    "kind": "armor",
    "reqLevel": 74,
    "icon": "demon armor",
-   "file": "items/icons/demon-armor.png",
-   "x": 896,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/demon-armor.webp",
+   "x": 224,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "demon-helm",
@@ -1680,11 +1680,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "demon helm",
-   "file": "items/icons/demon-helm.png",
-   "x": 1024,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/demon-helm.webp",
+   "x": 256,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "demon-wings",
@@ -1693,11 +1693,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "demon wings",
-   "file": "items/icons/demon-wings.png",
-   "x": 1152,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/demon-wings.webp",
+   "x": 288,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "dragon-shield",
@@ -1706,11 +1706,11 @@
    "kind": "armor",
    "reqLevel": 84,
    "icon": "dragon shield",
-   "file": "items/icons/dragon-shield.png",
-   "x": 1280,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/dragon-shield.webp",
+   "x": 320,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "dragon-wing",
@@ -1719,11 +1719,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "dragon wing",
-   "file": "items/icons/dragon-wing.png",
-   "x": 1408,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/dragon-wing.webp",
+   "x": 352,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "dragon-wings",
@@ -1732,11 +1732,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "dragon wings",
-   "file": "items/icons/dragon-wings.png",
-   "x": 1536,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/dragon-wings.webp",
+   "x": 384,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "dwarven-shield",
@@ -1745,11 +1745,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "dwarven shield",
-   "file": "items/icons/dwarven-shield.png",
-   "x": 1664,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/dwarven-shield.webp",
+   "x": 416,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "earth-orb",
@@ -1758,11 +1758,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "earth orb",
-   "file": "items/icons/earth-orb.png",
-   "x": 1792,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/earth-orb.webp",
+   "x": 448,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "emerald-key",
@@ -1771,11 +1771,11 @@
    "kind": "key",
    "reqLevel": 1,
    "icon": "emerald key",
-   "file": "items/icons/emerald-key.png",
-   "x": 1920,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/emerald-key.webp",
+   "x": 480,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "fawn-cap",
@@ -1784,11 +1784,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "fawn cap",
-   "file": "items/icons/fawn-cap.png",
-   "x": 2048,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/fawn-cap.webp",
+   "x": 512,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "film",
@@ -1797,11 +1797,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "film",
-   "file": "items/icons/film.png",
-   "x": 2176,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/film.webp",
+   "x": 544,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "fire-armor",
@@ -1810,11 +1810,11 @@
    "kind": "armor",
    "reqLevel": 80,
    "icon": "fire armor",
-   "file": "items/icons/fire-armor.png",
-   "x": 2304,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/fire-armor.webp",
+   "x": 576,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "fire-hammer",
@@ -1823,11 +1823,11 @@
    "kind": "weapon",
    "reqLevel": 1,
    "icon": "fire hammer",
-   "file": "items/icons/fire-hammer.png",
-   "x": 2432,
-   "y": 768,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/fire-hammer.webp",
+   "x": 608,
+   "y": 192,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "fire-helm",
@@ -1836,11 +1836,11 @@
    "kind": "armor",
    "reqLevel": 25,
    "icon": "fire helm",
-   "file": "items/icons/fire-helm.png",
+   "file": "items/icons/fire-helm.webp",
    "x": 0,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "fire-key",
@@ -1849,11 +1849,11 @@
    "kind": "key",
    "reqLevel": 1,
    "icon": "fire key",
-   "file": "items/icons/fire-key.png",
-   "x": 128,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/fire-key.webp",
+   "x": 32,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "fire-orb",
@@ -1862,11 +1862,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "fire orb",
-   "file": "items/icons/fire-orb.png",
-   "x": 256,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/fire-orb.webp",
+   "x": 64,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "fire-shield",
@@ -1875,11 +1875,11 @@
    "kind": "armor",
    "reqLevel": 34,
    "icon": "fire shield",
-   "file": "items/icons/fire-shield.png",
-   "x": 384,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/fire-shield.webp",
+   "x": 96,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "fire-staff",
@@ -1888,11 +1888,11 @@
    "kind": "weapon",
    "reqLevel": 19,
    "icon": "fire staff",
-   "file": "items/icons/fire-staff.png",
-   "x": 512,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/fire-staff.webp",
+   "x": 128,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "fire-sword",
@@ -1901,11 +1901,11 @@
    "kind": "weapon",
    "reqLevel": 34,
    "icon": "fire sword",
-   "file": "items/icons/fire-sword.png",
-   "x": 640,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/fire-sword.webp",
+   "x": 160,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "fireball-book",
@@ -1914,11 +1914,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "fireball book",
-   "file": "items/icons/fireball-book.png",
-   "x": 768,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/fireball-book.webp",
+   "x": 192,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "firebolt-book",
@@ -1927,11 +1927,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "firebolt book",
-   "file": "items/icons/firebolt-book.png",
-   "x": 896,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/firebolt-book.webp",
+   "x": 224,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "fish",
@@ -1940,11 +1940,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "fish",
-   "file": "items/icons/fish.png",
-   "x": 1024,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/fish.webp",
+   "x": 256,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "fish-sticks",
@@ -1953,11 +1953,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "fish sticks",
-   "file": "items/icons/fish-sticks.png",
-   "x": 1152,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/fish-sticks.webp",
+   "x": 288,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "fishing-pole",
@@ -1966,11 +1966,11 @@
    "kind": "weapon",
    "reqLevel": 1,
    "icon": "fishing pole",
-   "file": "items/icons/fishing-pole.png",
-   "x": 1280,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/fishing-pole.webp",
+   "x": 320,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "fishle",
@@ -1979,11 +1979,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "fishle",
-   "file": "items/icons/fishle.png",
-   "x": 1408,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/fishle.webp",
+   "x": 352,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "flask",
@@ -1992,11 +1992,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "flask",
-   "file": "items/icons/flask.png",
-   "x": 1536,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/flask.webp",
+   "x": 384,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "flower-seeds",
@@ -2005,11 +2005,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "flower seeds",
-   "file": "items/icons/flower-seeds.png",
-   "x": 1664,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/flower-seeds.webp",
+   "x": 416,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "flowers",
@@ -2018,11 +2018,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "flowers",
-   "file": "items/icons/flowers.png",
-   "x": 1792,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/flowers.webp",
+   "x": 448,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "fortress-guild-hall-deed",
@@ -2031,11 +2031,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "fortress guild hall deed",
-   "file": "items/icons/fortress-guild-hall-deed.png",
-   "x": 1920,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/fortress-guild-hall-deed.webp",
+   "x": 480,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "fried-snapper",
@@ -2044,11 +2044,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "fried snapper",
-   "file": "items/icons/fried-snapper.png",
-   "x": 2048,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/fried-snapper.webp",
+   "x": 512,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "gauntlets",
@@ -2057,11 +2057,11 @@
    "kind": "armor",
    "reqLevel": 44,
    "icon": "gauntlets",
-   "file": "items/icons/gauntlets.png",
-   "x": 2176,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/gauntlets.webp",
+   "x": 544,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "gold-armor",
@@ -2070,11 +2070,11 @@
    "kind": "armor",
    "reqLevel": 52,
    "icon": "gold armor",
-   "file": "items/icons/gold-armor.png",
-   "x": 2304,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/gold-armor.webp",
+   "x": 576,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "gold-arrows",
@@ -2083,11 +2083,11 @@
    "kind": "ammo",
    "reqLevel": 1,
    "icon": "gold arrows",
-   "file": "items/icons/gold-arrows.png",
-   "x": 2432,
-   "y": 896,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/gold-arrows.webp",
+   "x": 608,
+   "y": 224,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "gold-axe",
@@ -2096,11 +2096,11 @@
    "kind": "weapon",
    "reqLevel": 29,
    "icon": "gold axe",
-   "file": "items/icons/gold-axe.png",
+   "file": "items/icons/gold-axe.webp",
    "x": 0,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "gold-boots",
@@ -2109,11 +2109,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "gold boots",
-   "file": "items/icons/gold-boots.png",
-   "x": 128,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/gold-boots.webp",
+   "x": 32,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "gold-helm",
@@ -2122,11 +2122,11 @@
    "kind": "armor",
    "reqLevel": 72,
    "icon": "gold helm",
-   "file": "items/icons/gold-helm.png",
-   "x": 256,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/gold-helm.webp",
+   "x": 64,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "gold-key",
@@ -2135,11 +2135,11 @@
    "kind": "key",
    "reqLevel": 1,
    "icon": "gold key",
-   "file": "items/icons/gold-key.png",
-   "x": 384,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/gold-key.webp",
+   "x": 96,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "gold-shield",
@@ -2148,11 +2148,11 @@
    "kind": "armor",
    "reqLevel": 26,
    "icon": "gold shield",
-   "file": "items/icons/gold-shield.png",
-   "x": 512,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/gold-shield.webp",
+   "x": 128,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "gold-staff",
@@ -2161,11 +2161,11 @@
    "kind": "weapon",
    "reqLevel": 24,
    "icon": "gold staff",
-   "file": "items/icons/gold-staff.png",
-   "x": 640,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/gold-staff.webp",
+   "x": 160,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "gold-sword",
@@ -2174,11 +2174,11 @@
    "kind": "weapon",
    "reqLevel": 50,
    "icon": "gold sword",
-   "file": "items/icons/gold-sword.png",
-   "x": 768,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/gold-sword.webp",
+   "x": 192,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "gold-wings",
@@ -2187,11 +2187,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "gold wings",
-   "file": "items/icons/gold-wings.png",
-   "x": 896,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/gold-wings.webp",
+   "x": 224,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "green-arrows",
@@ -2200,11 +2200,11 @@
    "kind": "ammo",
    "reqLevel": 1,
    "icon": "green arrows",
-   "file": "items/icons/green-arrows.png",
-   "x": 1024,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/green-arrows.webp",
+   "x": 256,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "green-crystals",
@@ -2213,11 +2213,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "green crystals",
-   "file": "items/icons/green-crystals.png",
-   "x": 1152,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/green-crystals.webp",
+   "x": 288,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "green-laser-sword",
@@ -2226,11 +2226,11 @@
    "kind": "weapon",
    "reqLevel": 92,
    "icon": "green laser sword",
-   "file": "items/icons/green-laser-sword.png",
-   "x": 1280,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/green-laser-sword.webp",
+   "x": 320,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "green-potion",
@@ -2239,11 +2239,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "green potion",
-   "file": "items/icons/green-potion.png",
-   "x": 1408,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/green-potion.webp",
+   "x": 352,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "green-potion-1",
@@ -2252,11 +2252,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "green potion",
-   "file": "items/icons/green-potion-1.png",
-   "x": 1536,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/green-potion-1.webp",
+   "x": 384,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "green-potion-2",
@@ -2265,11 +2265,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "green potion",
-   "file": "items/icons/green-potion-2.png",
-   "x": 1664,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/green-potion-2.webp",
+   "x": 416,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "green-potion-3",
@@ -2278,11 +2278,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "green potion",
-   "file": "items/icons/green-potion-3.png",
-   "x": 1792,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/green-potion-3.webp",
+   "x": 448,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "green-potion-4",
@@ -2291,11 +2291,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "green potion",
-   "file": "items/icons/green-potion-4.png",
-   "x": 1920,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/green-potion-4.webp",
+   "x": 480,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "green-potion-5",
@@ -2304,11 +2304,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "green potion",
-   "file": "items/icons/green-potion-5.png",
-   "x": 2048,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/green-potion-5.webp",
+   "x": 512,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "green-sand",
@@ -2317,11 +2317,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "green sand",
-   "file": "items/icons/green-sand.png",
-   "x": 2176,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/green-sand.webp",
+   "x": 544,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "guild-key",
@@ -2330,11 +2330,11 @@
    "kind": "key",
    "reqLevel": 1,
    "icon": "guild key",
-   "file": "items/icons/guild-key.png",
-   "x": 2304,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/guild-key.webp",
+   "x": 576,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "hammer",
@@ -2343,11 +2343,11 @@
    "kind": "weapon",
    "reqLevel": 1,
    "icon": "hammer",
-   "file": "items/icons/hammer.png",
-   "x": 2432,
-   "y": 1024,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/hammer.webp",
+   "x": 608,
+   "y": 256,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "herb",
@@ -2356,11 +2356,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "herb",
-   "file": "items/icons/herb.png",
+   "file": "items/icons/herb.webp",
    "x": 0,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "hoe",
@@ -2369,11 +2369,11 @@
    "kind": "tool",
    "reqLevel": 1,
    "icon": "hoe",
-   "file": "items/icons/hoe.png",
-   "x": 128,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/hoe.webp",
+   "x": 32,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "house-key",
@@ -2382,11 +2382,11 @@
    "kind": "key",
    "reqLevel": 1,
    "icon": "house key",
-   "file": "items/icons/house-key.png",
-   "x": 256,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/house-key.webp",
+   "x": 64,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "ice-armor",
@@ -2395,11 +2395,11 @@
    "kind": "armor",
    "reqLevel": 86,
    "icon": "ice armor",
-   "file": "items/icons/ice-armor.png",
-   "x": 384,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/ice-armor.webp",
+   "x": 96,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "ice-cap",
@@ -2408,11 +2408,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "ice cap",
-   "file": "items/icons/ice-cap.png",
-   "x": 512,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/ice-cap.webp",
+   "x": 128,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "ice-hammer",
@@ -2421,11 +2421,11 @@
    "kind": "weapon",
    "reqLevel": 1,
    "icon": "ice hammer",
-   "file": "items/icons/ice-hammer.png",
-   "x": 640,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/ice-hammer.webp",
+   "x": 160,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "ice-helm",
@@ -2434,11 +2434,11 @@
    "kind": "armor",
    "reqLevel": 90,
    "icon": "ice helm",
-   "file": "items/icons/ice-helm.png",
-   "x": 768,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/ice-helm.webp",
+   "x": 192,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "ice-shield",
@@ -2447,11 +2447,11 @@
    "kind": "armor",
    "reqLevel": 66,
    "icon": "ice shield",
-   "file": "items/icons/ice-shield.png",
-   "x": 896,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/ice-shield.webp",
+   "x": 224,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "ice-sword",
@@ -2460,11 +2460,11 @@
    "kind": "weapon",
    "reqLevel": 36,
    "icon": "ice sword",
-   "file": "items/icons/ice-sword.png",
-   "x": 1024,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/ice-sword.webp",
+   "x": 256,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "ice-wings",
@@ -2473,11 +2473,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "ice wings",
-   "file": "items/icons/ice-wings.png",
-   "x": 1152,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/ice-wings.webp",
+   "x": 288,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "imp-costume",
@@ -2486,11 +2486,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "imp costume",
-   "file": "items/icons/imp-costume.png",
-   "x": 1280,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/imp-costume.webp",
+   "x": 320,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "inxition-book",
@@ -2499,11 +2499,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "inxition book",
-   "file": "items/icons/inxition-book.png",
-   "x": 1408,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/inxition-book.webp",
+   "x": 352,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "katana",
@@ -2512,11 +2512,11 @@
    "kind": "weapon",
    "reqLevel": 8,
    "icon": "katana",
-   "file": "items/icons/katana.png",
-   "x": 1536,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/katana.webp",
+   "x": 384,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "knife",
@@ -2525,11 +2525,11 @@
    "kind": "weapon",
    "reqLevel": 1,
    "icon": "knife",
-   "file": "items/icons/knife.png",
-   "x": 1664,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/knife.webp",
+   "x": 416,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "knight-helm",
@@ -2538,11 +2538,11 @@
    "kind": "armor",
    "reqLevel": 12,
    "icon": "knight helm",
-   "file": "items/icons/knight-helm.png",
-   "x": 1792,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/knight-helm.webp",
+   "x": 448,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "knight-s-sword",
@@ -2551,11 +2551,11 @@
    "kind": "weapon",
    "reqLevel": 38,
    "icon": "knight's sword",
-   "file": "items/icons/knight-s-sword.png",
-   "x": 1920,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/knight-s-sword.webp",
+   "x": 480,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "knight-shield",
@@ -2564,11 +2564,11 @@
    "kind": "armor",
    "reqLevel": 15,
    "icon": "knight shield",
-   "file": "items/icons/knight-shield.png",
-   "x": 2048,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/knight-shield.webp",
+   "x": 512,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "large-house-deed",
@@ -2577,11 +2577,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "large house deed",
-   "file": "items/icons/large-house-deed.png",
-   "x": 2176,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/large-house-deed.webp",
+   "x": 544,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "largemouth-bass",
@@ -2590,11 +2590,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "largemouth bass",
-   "file": "items/icons/largemouth-bass.png",
-   "x": 2304,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/largemouth-bass.webp",
+   "x": 576,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "leather-armor",
@@ -2603,11 +2603,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "leather armor",
-   "file": "items/icons/leather-armor.png",
-   "x": 2432,
-   "y": 1152,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/leather-armor.webp",
+   "x": 608,
+   "y": 288,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "leather-boots",
@@ -2616,11 +2616,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "leather boots",
-   "file": "items/icons/leather-boots.png",
+   "file": "items/icons/leather-boots.webp",
    "x": 0,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "leather-cap",
@@ -2629,11 +2629,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "leather cap",
-   "file": "items/icons/leather-cap.png",
-   "x": 128,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/leather-cap.webp",
+   "x": 32,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "left-hand-of-cold-fire",
@@ -2642,11 +2642,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "left hand of cold fire",
-   "file": "items/icons/left-hand-of-cold-fire.png",
-   "x": 256,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/left-hand-of-cold-fire.webp",
+   "x": 64,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "light-torch",
@@ -2655,11 +2655,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "light torch",
-   "file": "items/icons/light-torch.png",
-   "x": 384,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/light-torch.webp",
+   "x": 96,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "living-lance",
@@ -2668,11 +2668,11 @@
    "kind": "weapon",
    "reqLevel": 74,
    "icon": "living lance",
-   "file": "items/icons/living-lance.png",
-   "x": 512,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/living-lance.webp",
+   "x": 128,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "lizard-armor",
@@ -2681,11 +2681,11 @@
    "kind": "armor",
    "reqLevel": 33,
    "icon": "lizard armor",
-   "file": "items/icons/lizard-armor.png",
-   "x": 640,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/lizard-armor.webp",
+   "x": 160,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "lizard-costume",
@@ -2694,11 +2694,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "lizard costume",
-   "file": "items/icons/lizard-costume.png",
-   "x": 768,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/lizard-costume.webp",
+   "x": 192,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "logs",
@@ -2707,11 +2707,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "logs",
-   "file": "items/icons/logs.png",
-   "x": 896,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/logs.webp",
+   "x": 224,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "lollypop",
@@ -2720,11 +2720,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "lollypop",
-   "file": "items/icons/lollypop.png",
-   "x": 1024,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/lollypop.webp",
+   "x": 256,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "long-sword",
@@ -2733,11 +2733,11 @@
    "kind": "weapon",
    "reqLevel": 13,
    "icon": "long sword",
-   "file": "items/icons/long-sword.png",
-   "x": 1152,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/long-sword.webp",
+   "x": 288,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "lord-s-armor",
@@ -2746,11 +2746,11 @@
    "kind": "armor",
    "reqLevel": 68,
    "icon": "lord's armor",
-   "file": "items/icons/lord-s-armor.png",
-   "x": 1280,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/lord-s-armor.webp",
+   "x": 320,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "lord-s-boots",
@@ -2759,11 +2759,11 @@
    "kind": "armor",
    "reqLevel": 60,
    "icon": "lord's boots",
-   "file": "items/icons/lord-s-boots.png",
-   "x": 1408,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/lord-s-boots.webp",
+   "x": 352,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "lord-s-helm",
@@ -2772,11 +2772,11 @@
    "kind": "armor",
    "reqLevel": 82,
    "icon": "lord's helm",
-   "file": "items/icons/lord-s-helm.png",
-   "x": 1536,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/lord-s-helm.webp",
+   "x": 384,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "lord-s-staff",
@@ -2785,11 +2785,11 @@
    "kind": "weapon",
    "reqLevel": 46,
    "icon": "lord's staff",
-   "file": "items/icons/lord-s-staff.png",
-   "x": 1664,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/lord-s-staff.webp",
+   "x": 416,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "mining-hammer",
@@ -2798,11 +2798,11 @@
    "kind": "weapon",
    "reqLevel": 1,
    "icon": "mining hammer",
-   "file": "items/icons/mining-hammer.png",
-   "x": 1792,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/mining-hammer.webp",
+   "x": 448,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "minning-hammer",
@@ -2811,11 +2811,11 @@
    "kind": "tool",
    "reqLevel": 1,
    "icon": "minning hammer",
-   "file": "items/icons/minning-hammer.png",
-   "x": 1920,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/minning-hammer.webp",
+   "x": 480,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "minor-heal",
@@ -2824,11 +2824,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "minor heal",
-   "file": "items/icons/minor-heal.png",
-   "x": 2048,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/minor-heal.webp",
+   "x": 512,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "minor-heal-book",
@@ -2837,11 +2837,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "minor heal book",
-   "file": "items/icons/minor-heal-book.png",
-   "x": 2176,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/minor-heal-book.webp",
+   "x": 544,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "mirror",
@@ -2850,11 +2850,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "mirror",
-   "file": "items/icons/mirror.png",
-   "x": 2304,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/mirror.webp",
+   "x": 576,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "morph-book",
@@ -2863,11 +2863,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "morph book",
-   "file": "items/icons/morph-book.png",
-   "x": 2432,
-   "y": 1280,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/morph-book.webp",
+   "x": 608,
+   "y": 320,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "murder-helm",
@@ -2876,11 +2876,11 @@
    "kind": "armor",
    "reqLevel": 13,
    "icon": "murder helm",
-   "file": "items/icons/murder-helm.png",
+   "file": "items/icons/murder-helm.webp",
    "x": 0,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "necromancer-s-robe",
@@ -2889,11 +2889,11 @@
    "kind": "armor",
    "reqLevel": 11,
    "icon": "necromancer's robe",
-   "file": "items/icons/necromancer-s-robe.png",
-   "x": 128,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/necromancer-s-robe.webp",
+   "x": 32,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "nectar",
@@ -2902,11 +2902,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "nectar",
-   "file": "items/icons/nectar.png",
-   "x": 256,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/nectar.webp",
+   "x": 64,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "newspaper-kit",
@@ -2915,11 +2915,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "newspaper kit",
-   "file": "items/icons/newspaper-kit.png",
-   "x": 384,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/newspaper-kit.webp",
+   "x": 96,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "ninja-gloves",
@@ -2928,11 +2928,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "ninja gloves",
-   "file": "items/icons/ninja-gloves.png",
-   "x": 512,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/ninja-gloves.webp",
+   "x": 128,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "ninja-outfit",
@@ -2941,11 +2941,11 @@
    "kind": "armor",
    "reqLevel": 6,
    "icon": "ninja outfit",
-   "file": "items/icons/ninja-outfit.png",
-   "x": 640,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/ninja-outfit.webp",
+   "x": 160,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "ocarina",
@@ -2954,11 +2954,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "ocarina",
-   "file": "items/icons/ocarina.png",
-   "x": 768,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/ocarina.webp",
+   "x": 192,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "oraku-s-orb",
@@ -2967,11 +2967,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "oraku's orb",
-   "file": "items/icons/oraku-s-orb.png",
-   "x": 896,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/oraku-s-orb.webp",
+   "x": 224,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "orc-burger",
@@ -2980,11 +2980,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "orc burger",
-   "file": "items/icons/orc-burger.png",
-   "x": 1024,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/orc-burger.webp",
+   "x": 256,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "orc-meat",
@@ -2993,11 +2993,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "orc meat",
-   "file": "items/icons/orc-meat.png",
-   "x": 1152,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/orc-meat.webp",
+   "x": 288,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "orc-pot-pie",
@@ -3006,11 +3006,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "orc pot pie",
-   "file": "items/icons/orc-pot-pie.png",
-   "x": 1280,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/orc-pot-pie.webp",
+   "x": 320,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "panda-mask",
@@ -3019,11 +3019,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "panda mask",
-   "file": "items/icons/panda-mask.png",
-   "x": 1408,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/panda-mask.webp",
+   "x": 352,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "parry-book",
@@ -3032,11 +3032,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "parry book",
-   "file": "items/icons/parry-book.png",
-   "x": 1536,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/parry-book.webp",
+   "x": 384,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "pharaoh-helm",
@@ -3045,11 +3045,11 @@
    "kind": "armor",
    "reqLevel": 27,
    "icon": "pharaoh helm",
-   "file": "items/icons/pharaoh-helm.png",
-   "x": 1664,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/pharaoh-helm.webp",
+   "x": 416,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "pharaoh-shield",
@@ -3058,11 +3058,11 @@
    "kind": "armor",
    "reqLevel": 50,
    "icon": "pharaoh shield",
-   "file": "items/icons/pharaoh-shield.png",
-   "x": 1792,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/pharaoh-shield.webp",
+   "x": 448,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "pharaoh-sword",
@@ -3071,11 +3071,11 @@
    "kind": "weapon",
    "reqLevel": 68,
    "icon": "pharaoh sword",
-   "file": "items/icons/pharaoh-sword.png",
-   "x": 1920,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/pharaoh-sword.webp",
+   "x": 480,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "pie",
@@ -3084,11 +3084,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "pie",
-   "file": "items/icons/pie.png",
-   "x": 2048,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/pie.webp",
+   "x": 512,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "pig",
@@ -3097,11 +3097,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "pig",
-   "file": "items/icons/pig.png",
-   "x": 2176,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/pig.webp",
+   "x": 544,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "pig-costume",
@@ -3110,11 +3110,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "pig costume",
-   "file": "items/icons/pig-costume.png",
-   "x": 2304,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/pig-costume.webp",
+   "x": 576,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "plate-armor",
@@ -3123,11 +3123,11 @@
    "kind": "armor",
    "reqLevel": 10,
    "icon": "plate armor",
-   "file": "items/icons/plate-armor.png",
-   "x": 2432,
-   "y": 1408,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/plate-armor.webp",
+   "x": 608,
+   "y": 352,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "plate-boots",
@@ -3136,11 +3136,11 @@
    "kind": "armor",
    "reqLevel": 18,
    "icon": "plate boots",
-   "file": "items/icons/plate-boots.png",
+   "file": "items/icons/plate-boots.webp",
    "x": 0,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "plate-helm",
@@ -3149,11 +3149,11 @@
    "kind": "armor",
    "reqLevel": 9,
    "icon": "plate helm",
-   "file": "items/icons/plate-helm.png",
-   "x": 128,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/plate-helm.webp",
+   "x": 32,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "potion-bottle",
@@ -3162,11 +3162,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "potion bottle",
-   "file": "items/icons/potion-bottle.png",
-   "x": 256,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/potion-bottle.webp",
+   "x": 64,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "power-sword",
@@ -3175,11 +3175,11 @@
    "kind": "weapon",
    "reqLevel": 80,
    "icon": "power sword",
-   "file": "items/icons/power-sword.png",
-   "x": 384,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/power-sword.webp",
+   "x": 96,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "premium-seeds",
@@ -3188,11 +3188,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "premium seeds",
-   "file": "items/icons/premium-seeds.png",
-   "x": 512,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/premium-seeds.webp",
+   "x": 128,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "pumpkin",
@@ -3201,11 +3201,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "pumpkin",
-   "file": "items/icons/pumpkin.png",
-   "x": 640,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/pumpkin.webp",
+   "x": 160,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "pumpkin-seeds",
@@ -3214,11 +3214,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "pumpkin seeds",
-   "file": "items/icons/pumpkin-seeds.png",
-   "x": 768,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/pumpkin-seeds.webp",
+   "x": 192,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "purple-arrows",
@@ -3227,11 +3227,11 @@
    "kind": "ammo",
    "reqLevel": 1,
    "icon": "purple arrows",
-   "file": "items/icons/purple-arrows.png",
-   "x": 896,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/purple-arrows.webp",
+   "x": 224,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "purple-crystals",
@@ -3240,11 +3240,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "purple crystals",
-   "file": "items/icons/purple-crystals.png",
-   "x": 1024,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/purple-crystals.webp",
+   "x": 256,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "purple-potion",
@@ -3253,11 +3253,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "purple potion",
-   "file": "items/icons/purple-potion.png",
-   "x": 1152,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/purple-potion.webp",
+   "x": 288,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "purple-potion-1",
@@ -3266,11 +3266,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "purple potion",
-   "file": "items/icons/purple-potion-1.png",
-   "x": 1280,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/purple-potion-1.webp",
+   "x": 320,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "purple-potion-2",
@@ -3279,11 +3279,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "purple potion",
-   "file": "items/icons/purple-potion-2.png",
-   "x": 1408,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/purple-potion-2.webp",
+   "x": 352,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "purple-potion-3",
@@ -3292,11 +3292,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "purple potion",
-   "file": "items/icons/purple-potion-3.png",
-   "x": 1536,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/purple-potion-3.webp",
+   "x": 384,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "purple-potion-4",
@@ -3305,11 +3305,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "purple potion",
-   "file": "items/icons/purple-potion-4.png",
-   "x": 1664,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/purple-potion-4.webp",
+   "x": 416,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "purple-potion-5",
@@ -3318,11 +3318,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "purple potion",
-   "file": "items/icons/purple-potion-5.png",
-   "x": 1792,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/purple-potion-5.webp",
+   "x": 448,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "purple-sand",
@@ -3331,11 +3331,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "purple sand",
-   "file": "items/icons/purple-sand.png",
-   "x": 1920,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/purple-sand.webp",
+   "x": 480,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "raw-fish",
@@ -3344,11 +3344,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "raw fish",
-   "file": "items/icons/raw-fish.png",
-   "x": 2048,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/raw-fish.webp",
+   "x": 512,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "raw-meat",
@@ -3357,11 +3357,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "raw meat",
-   "file": "items/icons/raw-meat.png",
-   "x": 2176,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/raw-meat.webp",
+   "x": 544,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "red-arrows",
@@ -3370,11 +3370,11 @@
    "kind": "ammo",
    "reqLevel": 1,
    "icon": "red arrows",
-   "file": "items/icons/red-arrows.png",
-   "x": 2304,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/red-arrows.webp",
+   "x": 576,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "red-crystal",
@@ -3383,11 +3383,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "red crystal",
-   "file": "items/icons/red-crystal.png",
-   "x": 2432,
-   "y": 1536,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/red-crystal.webp",
+   "x": 608,
+   "y": 384,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "red-crystals",
@@ -3396,11 +3396,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "red crystals",
-   "file": "items/icons/red-crystals.png",
+   "file": "items/icons/red-crystals.webp",
    "x": 0,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "red-potion",
@@ -3409,11 +3409,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "red potion",
-   "file": "items/icons/red-potion.png",
-   "x": 128,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/red-potion.webp",
+   "x": 32,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "red-potion-1",
@@ -3422,11 +3422,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "red potion",
-   "file": "items/icons/red-potion-1.png",
-   "x": 256,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/red-potion-1.webp",
+   "x": 64,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "red-potion-2",
@@ -3435,11 +3435,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "red potion",
-   "file": "items/icons/red-potion-2.png",
-   "x": 384,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/red-potion-2.webp",
+   "x": 96,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "red-potion-3",
@@ -3448,11 +3448,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "red potion",
-   "file": "items/icons/red-potion-3.png",
-   "x": 512,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/red-potion-3.webp",
+   "x": 128,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "red-potion-4",
@@ -3461,11 +3461,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "red potion",
-   "file": "items/icons/red-potion-4.png",
-   "x": 640,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/red-potion-4.webp",
+   "x": 160,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "red-potion-5",
@@ -3474,11 +3474,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "red potion",
-   "file": "items/icons/red-potion-5.png",
-   "x": 768,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/red-potion-5.webp",
+   "x": 192,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "red-sand",
@@ -3487,11 +3487,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "red sand",
-   "file": "items/icons/red-sand.png",
-   "x": 896,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/red-sand.webp",
+   "x": 224,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "red-snapper",
@@ -3500,11 +3500,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "red snapper",
-   "file": "items/icons/red-snapper.png",
-   "x": 1024,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/red-snapper.webp",
+   "x": 256,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "right-hand-of-cold-fire",
@@ -3513,11 +3513,11 @@
    "kind": "weapon",
    "reqLevel": 86,
    "icon": "right hand of cold fire",
-   "file": "items/icons/right-hand-of-cold-fire.png",
-   "x": 1152,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/right-hand-of-cold-fire.webp",
+   "x": 288,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "ring-of-quickness",
@@ -3526,11 +3526,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "ring of quickness",
-   "file": "items/icons/ring-of-quickness.png",
-   "x": 1280,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/ring-of-quickness.webp",
+   "x": 320,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "robe-of-invisibility",
@@ -3539,11 +3539,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "robe of invisibility",
-   "file": "items/icons/robe-of-invisibility.png",
-   "x": 1408,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/robe-of-invisibility.webp",
+   "x": 352,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "rose-seeds",
@@ -3552,11 +3552,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "rose seeds",
-   "file": "items/icons/rose-seeds.png",
-   "x": 1536,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/rose-seeds.webp",
+   "x": 384,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "roses",
@@ -3565,11 +3565,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "roses",
-   "file": "items/icons/roses.png",
-   "x": 1664,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/roses.webp",
+   "x": 416,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "royal-ninja-uniform",
@@ -3578,11 +3578,11 @@
    "kind": "armor",
    "reqLevel": 25,
    "icon": "royal ninja uniform",
-   "file": "items/icons/royal-ninja-uniform.png",
-   "x": 1792,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/royal-ninja-uniform.webp",
+   "x": 448,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "royal-uniform",
@@ -3591,11 +3591,11 @@
    "kind": "armor",
    "reqLevel": 13,
    "icon": "royal uniform",
-   "file": "items/icons/royal-uniform.png",
-   "x": 1920,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/royal-uniform.webp",
+   "x": 480,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "ruby-ring",
@@ -3604,11 +3604,11 @@
    "kind": "armor",
    "reqLevel": 30,
    "icon": "ruby ring",
-   "file": "items/icons/ruby-ring.png",
-   "x": 2048,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/ruby-ring.webp",
+   "x": 512,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "rune-armor",
@@ -3617,11 +3617,11 @@
    "kind": "armor",
    "reqLevel": 58,
    "icon": "rune armor",
-   "file": "items/icons/rune-armor.png",
-   "x": 2176,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/rune-armor.webp",
+   "x": 544,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "rune-helm",
@@ -3630,11 +3630,11 @@
    "kind": "armor",
    "reqLevel": 52,
    "icon": "rune helm",
-   "file": "items/icons/rune-helm.png",
-   "x": 2304,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/rune-helm.webp",
+   "x": 576,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "rune-shield",
@@ -3643,11 +3643,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "rune shield",
-   "file": "items/icons/rune-shield.png",
-   "x": 2432,
-   "y": 1664,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/rune-shield.webp",
+   "x": 608,
+   "y": 416,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "rune-sword",
@@ -3656,11 +3656,11 @@
    "kind": "weapon",
    "reqLevel": 56,
    "icon": "rune sword",
-   "file": "items/icons/rune-sword.png",
+   "file": "items/icons/rune-sword.webp",
    "x": 0,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "saw",
@@ -3669,11 +3669,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "saw",
-   "file": "items/icons/saw.png",
-   "x": 128,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/saw.webp",
+   "x": 32,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "scout-s-armor",
@@ -3682,11 +3682,11 @@
    "kind": "armor",
    "reqLevel": 46,
    "icon": "scout's armor",
-   "file": "items/icons/scout-s-armor.png",
-   "x": 256,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/scout-s-armor.webp",
+   "x": 64,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "scroll",
@@ -3695,11 +3695,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "scroll",
-   "file": "items/icons/scroll.png",
-   "x": 384,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/scroll.webp",
+   "x": 96,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "seeds",
@@ -3708,11 +3708,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "seeds",
-   "file": "items/icons/seeds.png",
-   "x": 512,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/seeds.webp",
+   "x": 128,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "shaman-s-head",
@@ -3721,11 +3721,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "mage's head",
-   "file": "items/icons/shaman-s-head.png",
-   "x": 640,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/shaman-s-head.webp",
+   "x": 160,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "shamanic-shield",
@@ -3734,11 +3734,11 @@
    "kind": "armor",
    "reqLevel": 10,
    "icon": "shamanic shield",
-   "file": "items/icons/shamanic-shield.png",
-   "x": 768,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/shamanic-shield.webp",
+   "x": 192,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "short-sword",
@@ -3747,11 +3747,11 @@
    "kind": "weapon",
    "reqLevel": 2,
    "icon": "short sword",
-   "file": "items/icons/short-sword.png",
-   "x": 896,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/short-sword.webp",
+   "x": 224,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "shovel",
@@ -3760,11 +3760,11 @@
    "kind": "tool",
    "reqLevel": 1,
    "icon": "shovel",
-   "file": "items/icons/shovel.png",
-   "x": 1024,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/shovel.webp",
+   "x": 256,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "silver-armor",
@@ -3773,11 +3773,11 @@
    "kind": "armor",
    "reqLevel": 36,
    "icon": "silver armor",
-   "file": "items/icons/silver-armor.png",
-   "x": 1152,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/silver-armor.webp",
+   "x": 288,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "silver-boots",
@@ -3786,11 +3786,11 @@
    "kind": "armor",
    "reqLevel": 38,
    "icon": "silver boots",
-   "file": "items/icons/silver-boots.png",
-   "x": 1280,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/silver-boots.webp",
+   "x": 320,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "silver-crossbow",
@@ -3799,11 +3799,11 @@
    "kind": "weapon",
    "reqLevel": 18,
    "icon": "silver crossbow",
-   "file": "items/icons/silver-crossbow.png",
-   "x": 1408,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/silver-crossbow.webp",
+   "x": 352,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "silver-helm",
@@ -3812,11 +3812,11 @@
    "kind": "armor",
    "reqLevel": 36,
    "icon": "silver helm",
-   "file": "items/icons/silver-helm.png",
-   "x": 1536,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/silver-helm.webp",
+   "x": 384,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "silver-token",
@@ -3825,11 +3825,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "silver token",
-   "file": "items/icons/silver-token.png",
-   "x": 1664,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/silver-token.webp",
+   "x": 416,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "slash-book",
@@ -3838,11 +3838,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "slash book",
-   "file": "items/icons/slash-book.png",
-   "x": 1792,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/slash-book.webp",
+   "x": 448,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "small-guild-hall-deed",
@@ -3851,11 +3851,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "small guild hall deed",
-   "file": "items/icons/small-guild-hall-deed.png",
-   "x": 1920,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/small-guild-hall-deed.webp",
+   "x": 480,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "small-house-deed",
@@ -3864,11 +3864,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "small house deed",
-   "file": "items/icons/small-house-deed.png",
-   "x": 2048,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/small-house-deed.webp",
+   "x": 512,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "small-shield",
@@ -3877,11 +3877,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "small shield",
-   "file": "items/icons/small-shield.png",
-   "x": 2176,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/small-shield.webp",
+   "x": 544,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "small-shop-deed",
@@ -3890,11 +3890,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "small shop deed",
-   "file": "items/icons/small-shop-deed.png",
-   "x": 2304,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/small-shop-deed.webp",
+   "x": 576,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "smallmouth-bass",
@@ -3903,11 +3903,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "smallmouth bass",
-   "file": "items/icons/smallmouth-bass.png",
-   "x": 2432,
-   "y": 1792,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/smallmouth-bass.webp",
+   "x": 608,
+   "y": 448,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "spear",
@@ -3916,11 +3916,11 @@
    "kind": "weapon",
    "reqLevel": 6,
    "icon": "spear",
-   "file": "items/icons/spear.png",
+   "file": "items/icons/spear.webp",
    "x": 0,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "spirit-seeds",
@@ -3929,11 +3929,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "magic seeds",
-   "file": "items/icons/spirit-seeds.png",
-   "x": 128,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/spirit-seeds.webp",
+   "x": 32,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "splash-book",
@@ -3942,11 +3942,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "splash book",
-   "file": "items/icons/splash-book.png",
-   "x": 256,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/splash-book.webp",
+   "x": 64,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "squid",
@@ -3955,11 +3955,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "squid",
-   "file": "items/icons/squid.png",
-   "x": 384,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/squid.webp",
+   "x": 96,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "squid-platter",
@@ -3968,11 +3968,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "squid platter",
-   "file": "items/icons/squid-platter.png",
-   "x": 512,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/squid-platter.webp",
+   "x": 128,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "star-armor",
@@ -3981,11 +3981,11 @@
    "kind": "armor",
    "reqLevel": 64,
    "icon": "star armor",
-   "file": "items/icons/star-armor.png",
-   "x": 640,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/star-armor.webp",
+   "x": 160,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "star-helm",
@@ -3994,11 +3994,11 @@
    "kind": "armor",
    "reqLevel": 62,
    "icon": "star helm",
-   "file": "items/icons/star-helm.png",
-   "x": 768,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/star-helm.webp",
+   "x": 192,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "star-sword",
@@ -4007,11 +4007,11 @@
    "kind": "weapon",
    "reqLevel": 62,
    "icon": "star sword",
-   "file": "items/icons/star-sword.png",
-   "x": 896,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/star-sword.webp",
+   "x": 224,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "steel-bow",
@@ -4020,11 +4020,11 @@
    "kind": "weapon",
    "reqLevel": 25,
    "icon": "steel bow",
-   "file": "items/icons/steel-bow.png",
-   "x": 1024,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/steel-bow.webp",
+   "x": 256,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "steel-key",
@@ -4033,11 +4033,11 @@
    "kind": "key",
    "reqLevel": 1,
    "icon": "steel key",
-   "file": "items/icons/steel-key.png",
-   "x": 1152,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/steel-key.webp",
+   "x": 288,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "steel-scimitar",
@@ -4046,11 +4046,11 @@
    "kind": "weapon",
    "reqLevel": 27,
    "icon": "steel scimitar",
-   "file": "items/icons/steel-scimitar.png",
-   "x": 1280,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/steel-scimitar.webp",
+   "x": 320,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "steel-shield",
@@ -4059,11 +4059,11 @@
    "kind": "armor",
    "reqLevel": 6,
    "icon": "steel shield",
-   "file": "items/icons/steel-shield.png",
-   "x": 1408,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/steel-shield.webp",
+   "x": 352,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "steel-staff",
@@ -4072,11 +4072,11 @@
    "kind": "weapon",
    "reqLevel": 10,
    "icon": "steel staff",
-   "file": "items/icons/steel-staff.png",
-   "x": 1536,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/steel-staff.webp",
+   "x": 384,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "stone-guild-hall-deed",
@@ -4085,11 +4085,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "stone guild hall deed",
-   "file": "items/icons/stone-guild-hall-deed.png",
-   "x": 1664,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/stone-guild-hall-deed.webp",
+   "x": 416,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "stool",
@@ -4098,11 +4098,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "stool",
-   "file": "items/icons/stool.png",
-   "x": 1792,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/stool.webp",
+   "x": 448,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "sword-of-hope",
@@ -4111,11 +4111,11 @@
    "kind": "weapon",
    "reqLevel": 44,
    "icon": "sword of hope",
-   "file": "items/icons/sword-of-hope.png",
-   "x": 1920,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/sword-of-hope.webp",
+   "x": 480,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "swordfish",
@@ -4124,11 +4124,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "swordfish",
-   "file": "items/icons/swordfish.png",
-   "x": 2048,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/swordfish.webp",
+   "x": 512,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "swordfish-steak",
@@ -4137,11 +4137,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "swordfish steak",
-   "file": "items/icons/swordfish-steak.png",
-   "x": 2176,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/swordfish-steak.webp",
+   "x": 544,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "table",
@@ -4150,11 +4150,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "table",
-   "file": "items/icons/table.png",
-   "x": 2304,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/table.webp",
+   "x": 576,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "titanium-armor",
@@ -4163,11 +4163,11 @@
    "kind": "armor",
    "reqLevel": 28,
    "icon": "titanium armor",
-   "file": "items/icons/titanium-armor.png",
-   "x": 2432,
-   "y": 1920,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/titanium-armor.webp",
+   "x": 608,
+   "y": 480,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "tom-tom",
@@ -4176,11 +4176,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "tom tom",
-   "file": "items/icons/tom-tom.png",
+   "file": "items/icons/tom-tom.webp",
    "x": 0,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "torch",
@@ -4189,11 +4189,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "torch",
-   "file": "items/icons/torch.png",
-   "x": 128,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/torch.webp",
+   "x": 32,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "trash",
@@ -4202,11 +4202,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "trash",
-   "file": "items/icons/trash.png",
-   "x": 256,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/trash.webp",
+   "x": 64,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "trout",
@@ -4215,11 +4215,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "trout",
-   "file": "items/icons/trout.png",
-   "x": 384,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/trout.webp",
+   "x": 96,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "trout-fillet",
@@ -4228,11 +4228,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "trout fillet",
-   "file": "items/icons/trout-fillet.png",
-   "x": 512,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/trout-fillet.webp",
+   "x": 128,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "trumpet",
@@ -4241,11 +4241,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "trumpet",
-   "file": "items/icons/trumpet.png",
-   "x": 640,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/trumpet.webp",
+   "x": 160,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "tuxedo",
@@ -4254,11 +4254,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "tuxedo",
-   "file": "items/icons/tuxedo.png",
-   "x": 768,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/tuxedo.webp",
+   "x": 192,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "verdant-blade",
@@ -4267,11 +4267,11 @@
    "kind": "weapon",
    "reqLevel": 98,
    "icon": "verdant blade",
-   "file": "items/icons/verdant-blade.png",
-   "x": 896,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/verdant-blade.webp",
+   "x": 224,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "verdant-boots",
@@ -4280,11 +4280,11 @@
    "kind": "armor",
    "reqLevel": 96,
    "icon": "verdant boots",
-   "file": "items/icons/verdant-boots.png",
-   "x": 1024,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/verdant-boots.webp",
+   "x": 256,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "verdant-helm",
@@ -4293,11 +4293,11 @@
    "kind": "armor",
    "reqLevel": 96,
    "icon": "verdant helm",
-   "file": "items/icons/verdant-helm.png",
-   "x": 1152,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/verdant-helm.webp",
+   "x": 288,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "verdant-mail",
@@ -4306,11 +4306,11 @@
    "kind": "armor",
    "reqLevel": 94,
    "icon": "verdant mail",
-   "file": "items/icons/verdant-mail.png",
-   "x": 1280,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/verdant-mail.webp",
+   "x": 320,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "verdant-ring",
@@ -4319,11 +4319,11 @@
    "kind": "armor",
    "reqLevel": 96,
    "icon": "verdant ring",
-   "file": "items/icons/verdant-ring.png",
-   "x": 1408,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/verdant-ring.webp",
+   "x": 352,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "verdant-shield",
@@ -4332,11 +4332,11 @@
    "kind": "armor",
    "reqLevel": 96,
    "icon": "verdant shield",
-   "file": "items/icons/verdant-shield.png",
-   "x": 1536,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/verdant-shield.webp",
+   "x": 384,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "war-hammer",
@@ -4345,11 +4345,11 @@
    "kind": "weapon",
    "reqLevel": 23,
    "icon": "war hammer",
-   "file": "items/icons/war-hammer.png",
-   "x": 1664,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/war-hammer.webp",
+   "x": 416,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "war-helm",
@@ -4358,11 +4358,11 @@
    "kind": "armor",
    "reqLevel": 24,
    "icon": "war helm",
-   "file": "items/icons/war-helm.png",
-   "x": 1792,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/war-helm.webp",
+   "x": 448,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "warrior-s-head",
@@ -4371,11 +4371,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "warrior's head",
-   "file": "items/icons/warrior-s-head.png",
-   "x": 1920,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/warrior-s-head.webp",
+   "x": 480,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "water-orb",
@@ -4384,11 +4384,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "water orb",
-   "file": "items/icons/water-orb.png",
-   "x": 2048,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/water-orb.webp",
+   "x": 512,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "watering-bucket",
@@ -4397,11 +4397,11 @@
    "kind": "tool",
    "reqLevel": 1,
    "icon": "watering bucket",
-   "file": "items/icons/watering-bucket.png",
-   "x": 2176,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/watering-bucket.webp",
+   "x": 544,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "watermelon",
@@ -4410,11 +4410,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "watermelon",
-   "file": "items/icons/watermelon.png",
-   "x": 2304,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/watermelon.webp",
+   "x": 576,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "web-book",
@@ -4423,11 +4423,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "web book",
-   "file": "items/icons/web-book.png",
-   "x": 2432,
-   "y": 2048,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/web-book.webp",
+   "x": 608,
+   "y": 512,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "whirlwind-book",
@@ -4436,11 +4436,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "whirlwind book",
-   "file": "items/icons/whirlwind-book.png",
+   "file": "items/icons/whirlwind-book.webp",
    "x": 0,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "white-arrows",
@@ -4449,11 +4449,11 @@
    "kind": "ammo",
    "reqLevel": 1,
    "icon": "white arrows",
-   "file": "items/icons/white-arrows.png",
-   "x": 128,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/white-arrows.webp",
+   "x": 32,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "white-crystals",
@@ -4462,11 +4462,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "white crystals",
-   "file": "items/icons/white-crystals.png",
-   "x": 256,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/white-crystals.webp",
+   "x": 64,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "white-potion",
@@ -4475,11 +4475,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "white potion",
-   "file": "items/icons/white-potion.png",
-   "x": 384,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/white-potion.webp",
+   "x": 96,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "white-potion-1",
@@ -4488,11 +4488,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "white potion",
-   "file": "items/icons/white-potion-1.png",
-   "x": 512,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/white-potion-1.webp",
+   "x": 128,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "white-potion-2",
@@ -4501,11 +4501,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "white potion",
-   "file": "items/icons/white-potion-2.png",
-   "x": 640,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/white-potion-2.webp",
+   "x": 160,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "white-potion-3",
@@ -4514,11 +4514,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "white potion",
-   "file": "items/icons/white-potion-3.png",
-   "x": 768,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/white-potion-3.webp",
+   "x": 192,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "white-potion-4",
@@ -4527,11 +4527,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "white potion",
-   "file": "items/icons/white-potion-4.png",
-   "x": 896,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/white-potion-4.webp",
+   "x": 224,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "white-potion-5",
@@ -4540,11 +4540,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "white potion",
-   "file": "items/icons/white-potion-5.png",
-   "x": 1024,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/white-potion-5.webp",
+   "x": 256,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "white-robe",
@@ -4553,11 +4553,11 @@
    "kind": "armor",
    "reqLevel": 8,
    "icon": "white robe",
-   "file": "items/icons/white-robe.png",
-   "x": 1152,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/white-robe.webp",
+   "x": 288,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "white-sand",
@@ -4566,11 +4566,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "white sand",
-   "file": "items/icons/white-sand.png",
-   "x": 1280,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/white-sand.webp",
+   "x": 320,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "wind-cabinet",
@@ -4579,11 +4579,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "wind cabinet",
-   "file": "items/icons/wind-cabinet.png",
-   "x": 1408,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/wind-cabinet.webp",
+   "x": 352,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "wind-orb",
@@ -4592,11 +4592,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "wind orb",
-   "file": "items/icons/wind-orb.png",
-   "x": 1536,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/wind-orb.webp",
+   "x": 384,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "wind-wave-book",
@@ -4605,11 +4605,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "wind wave book",
-   "file": "items/icons/wind-wave-book.png",
-   "x": 1664,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/wind-wave-book.webp",
+   "x": 416,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "wizard-s-robe",
@@ -4618,11 +4618,11 @@
    "kind": "armor",
    "reqLevel": 2,
    "icon": "wizard's robe",
-   "file": "items/icons/wizard-s-robe.png",
-   "x": 1792,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/wizard-s-robe.webp",
+   "x": 448,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "wooden-bow",
@@ -4631,11 +4631,11 @@
    "kind": "weapon",
    "reqLevel": 10,
    "icon": "wooden bow",
-   "file": "items/icons/wooden-bow.png",
-   "x": 1920,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/wooden-bow.webp",
+   "x": 480,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "wooden-crossbow",
@@ -4644,11 +4644,11 @@
    "kind": "weapon",
    "reqLevel": 12,
    "icon": "wooden crossbow",
-   "file": "items/icons/wooden-crossbow.png",
-   "x": 2048,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/wooden-crossbow.webp",
+   "x": 512,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "wooden-key",
@@ -4657,11 +4657,11 @@
    "kind": "key",
    "reqLevel": 1,
    "icon": "wooden key",
-   "file": "items/icons/wooden-key.png",
-   "x": 2176,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/wooden-key.webp",
+   "x": 544,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "wooden-staff",
@@ -4670,11 +4670,11 @@
    "kind": "weapon",
    "reqLevel": 3,
    "icon": "wooden staff",
-   "file": "items/icons/wooden-staff.png",
-   "x": 2304,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/wooden-staff.webp",
+   "x": 576,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "yellow-arrows",
@@ -4683,11 +4683,11 @@
    "kind": "ammo",
    "reqLevel": 1,
    "icon": "yellow arrows",
-   "file": "items/icons/yellow-arrows.png",
-   "x": 2432,
-   "y": 2176,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/yellow-arrows.webp",
+   "x": 608,
+   "y": 544,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "yellow-crystal",
@@ -4696,11 +4696,11 @@
    "kind": "misc",
    "reqLevel": 1,
    "icon": "yellow crystal",
-   "file": "items/icons/yellow-crystal.png",
+   "file": "items/icons/yellow-crystal.webp",
    "x": 0,
-   "y": 2304,
-   "w": 128,
-   "h": 128
+   "y": 576,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "yellow-crystals",
@@ -4709,11 +4709,11 @@
    "kind": "material",
    "reqLevel": 1,
    "icon": "yellow crystals",
-   "file": "items/icons/yellow-crystals.png",
-   "x": 128,
-   "y": 2304,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/yellow-crystals.webp",
+   "x": 32,
+   "y": 576,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "yellow-potion",
@@ -4722,11 +4722,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "yellow potion",
-   "file": "items/icons/yellow-potion.png",
-   "x": 256,
-   "y": 2304,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/yellow-potion.webp",
+   "x": 64,
+   "y": 576,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "yellow-potion-1",
@@ -4735,11 +4735,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "yellow potion",
-   "file": "items/icons/yellow-potion-1.png",
-   "x": 384,
-   "y": 2304,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/yellow-potion-1.webp",
+   "x": 96,
+   "y": 576,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "yellow-potion-2",
@@ -4748,11 +4748,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "yellow potion",
-   "file": "items/icons/yellow-potion-2.png",
-   "x": 512,
-   "y": 2304,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/yellow-potion-2.webp",
+   "x": 128,
+   "y": 576,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "yellow-potion-3",
@@ -4761,11 +4761,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "yellow potion",
-   "file": "items/icons/yellow-potion-3.png",
-   "x": 640,
-   "y": 2304,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/yellow-potion-3.webp",
+   "x": 160,
+   "y": 576,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "yellow-potion-4",
@@ -4774,11 +4774,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "yellow potion",
-   "file": "items/icons/yellow-potion-4.png",
-   "x": 768,
-   "y": 2304,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/yellow-potion-4.webp",
+   "x": 192,
+   "y": 576,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "yellow-potion-5",
@@ -4787,11 +4787,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "yellow potion",
-   "file": "items/icons/yellow-potion-5.png",
-   "x": 896,
-   "y": 2304,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/yellow-potion-5.webp",
+   "x": 224,
+   "y": 576,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "yellow-sand",
@@ -4800,11 +4800,11 @@
    "kind": "armor",
    "reqLevel": 1,
    "icon": "yellow sand",
-   "file": "items/icons/yellow-sand.png",
-   "x": 1024,
-   "y": 2304,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/yellow-sand.webp",
+   "x": 256,
+   "y": 576,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "yeti-burger",
@@ -4813,11 +4813,11 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "yeti burger",
-   "file": "items/icons/yeti-burger.png",
-   "x": 1152,
-   "y": 2304,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/yeti-burger.webp",
+   "x": 288,
+   "y": 576,
+   "w": 64,
+   "h": 64
   },
   {
    "slug": "yeti-meat",
@@ -4826,11 +4826,531 @@
    "kind": "consumable",
    "reqLevel": 1,
    "icon": "yeti meat",
-   "file": "items/icons/yeti-meat.png",
-   "x": 1280,
-   "y": 2304,
-   "w": 128,
-   "h": 128
+   "file": "items/icons/yeti-meat.webp",
+   "x": 320,
+   "y": 576,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "dark-scimitar",
+   "name": "Dark Scimitar",
+   "displayName": "Dark Scimitar",
+   "kind": "weapon",
+   "reqLevel": 160,
+   "icon": "dark scimitar",
+   "file": "items/icons/dark-scimitar.webp",
+   "x": 704,
+   "y": 1152,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "dragon-sword",
+   "name": "Dragon Sword",
+   "displayName": "Dragon Sword",
+   "kind": "weapon",
+   "reqLevel": 110,
+   "icon": "dragon sword",
+   "file": "items/icons/dragon-sword.webp",
+   "x": 768,
+   "y": 1152,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "emberfall-greatsword",
+   "name": "Emberfall Greatsword",
+   "displayName": "Emberfall Greatsword",
+   "kind": "weapon",
+   "reqLevel": 140,
+   "icon": "emberfall greatsword",
+   "file": "items/icons/emberfall-greatsword.webp",
+   "x": 832,
+   "y": 1152,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "gold-crossbow",
+   "name": "Gold Crossbow",
+   "displayName": "Gold Crossbow",
+   "kind": "weapon",
+   "reqLevel": 150,
+   "icon": "gold crossbow",
+   "file": "items/icons/gold-crossbow.webp",
+   "x": 896,
+   "y": 1152,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "laser-sword",
+   "name": "Laser Sword",
+   "displayName": "Laser Sword",
+   "kind": "weapon",
+   "reqLevel": 140,
+   "icon": "laser sword",
+   "file": "items/icons/laser-sword.webp",
+   "x": 960,
+   "y": 1152,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "moonsteel-saber",
+   "name": "Moonsteel Saber",
+   "displayName": "Moonsteel Saber",
+   "kind": "weapon",
+   "reqLevel": 180,
+   "icon": "moonsteel saber",
+   "file": "items/icons/moonsteel-saber.webp",
+   "x": 1024,
+   "y": 1152,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "red-laser-sword",
+   "name": "Red Laser Sword",
+   "displayName": "Red Laser Sword",
+   "kind": "weapon",
+   "reqLevel": 120,
+   "icon": "red laser sword",
+   "file": "items/icons/red-laser-sword.webp",
+   "x": 1088,
+   "y": 1152,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "scimitar",
+   "name": "Scimitar",
+   "displayName": "Scimitar",
+   "kind": "weapon",
+   "reqLevel": 21,
+   "icon": "scimitar",
+   "file": "items/icons/scimitar.webp",
+   "x": 1152,
+   "y": 1152,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "shaman-s-end",
+   "name": "Shaman's End",
+   "displayName": "Shaman's End",
+   "kind": "weapon",
+   "reqLevel": 250,
+   "icon": "right hand of cold fire",
+   "file": "items/icons/shaman-s-end.webp",
+   "x": 1216,
+   "y": 1152,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "thor-s-hammer",
+   "name": "Thor's Hammer",
+   "displayName": "Thor's Hammer",
+   "kind": "weapon",
+   "reqLevel": 190,
+   "icon": "thor's hammer",
+   "file": "items/icons/thor-s-hammer.webp",
+   "x": 0,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "unholy-lance",
+   "name": "Unholy Lance",
+   "displayName": "Unholy Lance",
+   "kind": "weapon",
+   "reqLevel": 175,
+   "icon": "unholy lance",
+   "file": "items/icons/unholy-lance.webp",
+   "x": 64,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "worldroot-staff",
+   "name": "Worldroot Staff",
+   "displayName": "Worldroot Staff",
+   "kind": "weapon",
+   "reqLevel": 220,
+   "icon": "worldroot staff",
+   "file": "items/icons/worldroot-staff.webp",
+   "x": 128,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "emberfall-boots",
+   "name": "Emberfall Boots",
+   "displayName": "Emberfall Boots",
+   "kind": "armor",
+   "reqLevel": 140,
+   "icon": "emberfall boots",
+   "file": "items/icons/emberfall-boots.webp",
+   "x": 192,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "emberfall-helm",
+   "name": "Emberfall Helm",
+   "displayName": "Emberfall Helm",
+   "kind": "armor",
+   "reqLevel": 140,
+   "icon": "lord's helm",
+   "file": "items/icons/emberfall-helm.webp",
+   "x": 256,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "emberfall-plate",
+   "name": "Emberfall Plate",
+   "displayName": "Emberfall Plate",
+   "kind": "armor",
+   "reqLevel": 140,
+   "icon": "emberfall plate",
+   "file": "items/icons/emberfall-plate.webp",
+   "x": 320,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "emberfall-ring",
+   "name": "Emberfall Ring",
+   "displayName": "Emberfall Ring",
+   "kind": "armor",
+   "reqLevel": 140,
+   "icon": "emberfall ring",
+   "file": "items/icons/emberfall-ring.webp",
+   "x": 384,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "emberfall-shield",
+   "name": "Emberfall Shield",
+   "displayName": "Emberfall Shield",
+   "kind": "armor",
+   "reqLevel": 140,
+   "icon": "emberfall shield",
+   "file": "items/icons/emberfall-shield.webp",
+   "x": 448,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "moonsteel-armor",
+   "name": "Moonsteel Armor",
+   "displayName": "Moonsteel Armor",
+   "kind": "armor",
+   "reqLevel": 180,
+   "icon": "moonsteel armor",
+   "file": "items/icons/moonsteel-armor.webp",
+   "x": 512,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "moonsteel-boots",
+   "name": "Moonsteel Boots",
+   "displayName": "Moonsteel Boots",
+   "kind": "armor",
+   "reqLevel": 180,
+   "icon": "moonsteel boots",
+   "file": "items/icons/moonsteel-boots.webp",
+   "x": 576,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "moonsteel-helm",
+   "name": "Moonsteel Helm",
+   "displayName": "Moonsteel Helm",
+   "kind": "armor",
+   "reqLevel": 180,
+   "icon": "lord's helm",
+   "file": "items/icons/moonsteel-helm.webp",
+   "x": 640,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "moonsteel-ring",
+   "name": "Moonsteel Ring",
+   "displayName": "Moonsteel Ring",
+   "kind": "armor",
+   "reqLevel": 180,
+   "icon": "moonsteel ring",
+   "file": "items/icons/moonsteel-ring.webp",
+   "x": 704,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "moonsteel-shield",
+   "name": "Moonsteel Shield",
+   "displayName": "Moonsteel Shield",
+   "kind": "armor",
+   "reqLevel": 180,
+   "icon": "moonsteel shield",
+   "file": "items/icons/moonsteel-shield.webp",
+   "x": 768,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "shaman-s-aegis",
+   "name": "Shaman's Aegis",
+   "displayName": "Shaman's Aegis",
+   "kind": "armor",
+   "reqLevel": 250,
+   "icon": "shaman's aegis",
+   "file": "items/icons/shaman-s-aegis.webp",
+   "x": 832,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "shaman-s-crown",
+   "name": "Shaman's Crown",
+   "displayName": "Shaman's Crown",
+   "kind": "armor",
+   "reqLevel": 250,
+   "icon": "shaman's crown",
+   "file": "items/icons/shaman-s-crown.webp",
+   "x": 896,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "shaman-s-mantle",
+   "name": "Shaman's Mantle",
+   "displayName": "Shaman's Mantle",
+   "kind": "armor",
+   "reqLevel": 250,
+   "icon": "shaman's mantle",
+   "file": "items/icons/shaman-s-mantle.webp",
+   "x": 960,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "shaman-s-seal",
+   "name": "Shaman's Seal",
+   "displayName": "Shaman's Seal",
+   "kind": "armor",
+   "reqLevel": 250,
+   "icon": "shaman's seal",
+   "file": "items/icons/shaman-s-seal.webp",
+   "x": 1024,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "shaman-s-steps",
+   "name": "Shaman's Steps",
+   "displayName": "Shaman's Steps",
+   "kind": "armor",
+   "reqLevel": 250,
+   "icon": "shaman's steps",
+   "file": "items/icons/shaman-s-steps.webp",
+   "x": 1088,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "worldroot-boots",
+   "name": "Worldroot Boots",
+   "displayName": "Worldroot Boots",
+   "kind": "armor",
+   "reqLevel": 220,
+   "icon": "worldroot boots",
+   "file": "items/icons/worldroot-boots.webp",
+   "x": 1152,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "worldroot-crown",
+   "name": "Worldroot Crown",
+   "displayName": "Worldroot Crown",
+   "kind": "armor",
+   "reqLevel": 220,
+   "icon": "worldroot crown",
+   "file": "items/icons/worldroot-crown.webp",
+   "x": 1216,
+   "y": 1216,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "worldroot-ring",
+   "name": "Worldroot Ring",
+   "displayName": "Worldroot Ring",
+   "kind": "armor",
+   "reqLevel": 220,
+   "icon": "worldroot ring",
+   "file": "items/icons/worldroot-ring.webp",
+   "x": 0,
+   "y": 1280,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "worldroot-robe",
+   "name": "Worldroot Robe",
+   "displayName": "Worldroot Robe",
+   "kind": "armor",
+   "reqLevel": 220,
+   "icon": "worldroot robe",
+   "file": "items/icons/worldroot-robe.webp",
+   "x": 64,
+   "y": 1280,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "worldroot-shield",
+   "name": "Worldroot Shield",
+   "displayName": "Worldroot Shield",
+   "kind": "armor",
+   "reqLevel": 220,
+   "icon": "worldroot shield",
+   "file": "items/icons/worldroot-shield.webp",
+   "x": 128,
+   "y": 1280,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "emberfall-dragon-egg",
+   "name": "Emberfall Dragon Egg",
+   "displayName": "Emberfall Dragon Egg",
+   "kind": "misc",
+   "reqLevel": 1,
+   "icon": "emberfall dragon egg",
+   "file": "items/icons/emberfall-dragon-egg.webp",
+   "x": 192,
+   "y": 1280,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "ice-auger",
+   "name": "Ice Auger",
+   "displayName": "Ice Auger",
+   "kind": "tool",
+   "reqLevel": 1,
+   "icon": "ice auger",
+   "file": "items/icons/ice-auger.webp",
+   "x": 256,
+   "y": 1280,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "mushrooms",
+   "name": "Mushrooms",
+   "displayName": "Mushrooms",
+   "kind": "consumable",
+   "reqLevel": 1,
+   "icon": "mushrooms",
+   "file": "items/icons/mushrooms.webp",
+   "x": 320,
+   "y": 1280,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "spirit-berries",
+   "name": "Spirit Berries",
+   "displayName": "Spirit Berries",
+   "kind": "consumable",
+   "reqLevel": 1,
+   "icon": "spirit berries",
+   "file": "items/icons/spirit-berries.webp",
+   "x": 384,
+   "y": 1280,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "spirit-herb",
+   "name": "Spirit Herb",
+   "displayName": "Spirit Herb",
+   "kind": "material",
+   "reqLevel": 1,
+   "icon": "spirit herb",
+   "file": "items/icons/spirit-herb.webp",
+   "x": 448,
+   "y": 1280,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "spirit-leaf",
+   "name": "Spirit Leaf",
+   "displayName": "Spirit Leaf",
+   "kind": "material",
+   "reqLevel": 1,
+   "icon": "spirit leaf",
+   "file": "items/icons/spirit-leaf.webp",
+   "x": 512,
+   "y": 1280,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "spirit-vine",
+   "name": "Spirit Vine",
+   "displayName": "Spirit Vine",
+   "kind": "material",
+   "reqLevel": 1,
+   "icon": "spirit vine",
+   "file": "items/icons/spirit-vine.webp",
+   "x": 576,
+   "y": 1280,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "slug": "white-sage",
+   "name": "White Sage",
+   "displayName": "White Sage",
+   "kind": "material",
+   "reqLevel": 1,
+   "icon": "white sage",
+   "file": "items/icons/white-sage.webp",
+   "x": 640,
+   "y": 1280,
+   "w": 64,
+   "h": 64
   }
  ]
 }

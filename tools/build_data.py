@@ -1,19 +1,54 @@
 """Build the site's JSON from the PSO reference docs + game content files."""
 
+import argparse
 import json
 import os
 import re
 from collections import Counter
 
-GAME = r"C:/Users/PSNet Cannabis/Downloads/plant-shaman-online"
-# npm run docs in the game repo writes the current reference to docs/reference.
-REF = os.path.join(GAME, "docs", "reference")
-if not os.path.isdir(REF):
-    REF = r"C:/Users/PSNet Cannabis/Downloads/pso-reference-backup"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def resolve_paths():
+    """Find the game folder from --game, PSO_GAME, or the sibling folder."""
+    parser = argparse.ArgumentParser(description="Build data/*.json from the Plant Shaman Online game files.")
+    parser.add_argument("--game", default=os.environ.get("PSO_GAME"),
+                        help="Path to the plant-shaman-online folder (or set PSO_GAME).")
+    parser.add_argument("--reference", default=os.environ.get("PSO_REFERENCE"),
+                        help="Path to the reference docs (default: GAME/docs/reference).")
+    args = parser.parse_args()
+    game = args.game or os.path.join(os.path.dirname(ROOT), "plant-shaman-online")
+    game = os.path.abspath(game)
+    if not os.path.isdir(game):
+        raise SystemExit(
+            "Game folder not found: " + game + "\n"
+            "Pass --game /path/to/plant-shaman-online or set PSO_GAME."
+        )
+    ref = args.reference or os.environ.get("PSO_REFERENCE") or os.path.join(game, "docs", "reference")
+    ref = os.path.abspath(ref)
+    if not os.path.isdir(ref):
+        raise SystemExit(
+            "Reference docs not found: " + ref + "\n"
+            "Run 'npm run docs' in the game folder, or pass --reference /path/to/reference."
+        )
+    return game, ref
+
+
+GAME, REF = resolve_paths()
 DATA = os.path.join(ROOT, "data")
 
-ART = os.path.join(ROOT, "assets", "img", "monsters")
+IMG_ROOT = os.path.join(ROOT, "assets", "img")
+SIZES_PATH = os.path.join(IMG_ROOT, "image-sizes.json")
+SIZES = json.load(open(SIZES_PATH, encoding="utf-8")) if os.path.exists(SIZES_PATH) else {}
+
+
+def has_img(rel):
+    return bool(rel) and os.path.exists(os.path.join(IMG_ROOT, rel))
+
+
+def img_size(rel):
+    info = SIZES.get(rel, {})
+    return info.get("w"), info.get("h")
 
 
 def slug(s):
@@ -69,9 +104,55 @@ DISPLAY_NAMES = {
 }
 
 
+# Friendly names for the regions in the game's current monster-regions.json.
+REGION_LABELS = {
+    "spawn": "New Player Spawn Area",
+    "plantsville": "Plantsville",
+    "palm": "Palm City",
+    "brinkston": "Brinkston",
+    "guarania": "Guarania",
+    "star": "Star",
+    "castle": "Royal Castle",
+    "berkana": "Berkana",
+    "paradise": "Paradise",
+    "graveyard": "The Graveyard",
+    "spawn-plantsville": "Greenway",
+    "spawn-star": "Northwood Trail",
+    "spawn-guarania": "Westmarch Road",
+    "spawn-brinkston": "Saltmarsh Way",
+    "plantsville-berkana": "Berkana Road",
+    "plantsville-palm": "Sunward Road",
+    "berkana-paradise": "Coastline Path",
+    "star-castle": "King's Highroad",
+    "lane-palm-brinkston": "Southern Reach",
+    "lane-palm-paradise": "Eastern Sound",
+}
+
+
+def wild_spawns_by_monster():
+    """Count the current overworld spawn points and regions per monster."""
+    path = os.path.join(GAME, "content", "monster-regions.json")
+    if not os.path.exists(path):
+        return {}, {}
+    maps = json.load(open(path, encoding="utf-8")).get("maps", {})
+    points = Counter()
+    regions = {}
+    for screen in maps.values():
+        base = screen.get("monster")
+        label = REGION_LABELS.get(screen.get("region"), screen.get("region"))
+        for place in screen.get("from", []):
+            monster = place[3] if len(place) > 3 else base
+            if not monster:
+                continue
+            points[monster] += 1
+            regions.setdefault(monster, Counter())[label] += 1
+    return points, regions
+
+
 def parse_monsters():
     text = open(os.path.join(REF, "MONSTERS.md"), encoding="utf-8").read()
     monster_json = json.load(open(os.path.join(GAME, "content", "monsters.json"), encoding="utf-8"))
+    regional_points, regional_regions = wild_spawns_by_monster()
     summary = table_rows(text.split("## Summary")[1].split("## Monsters")[0])
     cols = [c.lower() for c in summary[0]]
     summary_map = {}
@@ -107,13 +188,17 @@ def parse_monsters():
         drops = re.search(r"- \*\*Drops:\*\* (.+)", body)
         drop_list = []
         if drops:
-            for part in drops.group(1).split(","):
-                part = clean(part)
-                m = re.match(r"(.+?) \(1 in (\d+)\)", part)
-                if m:
-                    drop_list.append({"item": m.group(1), "chance": int(m.group(2))})
-                elif part and part.lower() != "nothing.":
-                    drop_list.append({"item": part.rstrip("."), "chance": None})
+            raw_drops = clean(drops.group(1)).rstrip(".")
+            if raw_drops and raw_drops.lower() != "nothing":
+                # Split between entries (a closing bracket then a comma), not inside
+                # names such as "Damaged Sword, Broad".
+                for part in re.split(r"(?<=\)),\s*", raw_drops):
+                    part = clean(part).lstrip(", ")
+                    m = re.match(r"(.+?) \(1 in (\d+)\)$", part)
+                    if m:
+                        drop_list.append({"item": m.group(1), "chance": int(m.group(2))})
+                    elif part:
+                        drop_list.append({"item": part, "chance": None})
         entry["drops"] = drop_list
 
         damage = {}
@@ -129,18 +214,30 @@ def parse_monsters():
         regions = Counter()
         if spawn_line:
             for place in re.findall(r"\(([^)]{3,60})\)", spawn_line.group(1)):
-                if "[" in place or place.startswith("x"):
+                place = clean(place)
+                if "[" in place or place.startswith("x") or place.startswith("("):
                     continue
-                regions[clean(place)] += 1
-        entry["regions"] = [r for r, _ in regions.most_common(4)]
+                if re.search(r"blank|admin", place, re.I):
+                    continue
+                regions[place.rstrip(".")] += 1
+        # The game's regional placement (Dec 2026) is newer than MONSTERS.md.
+        if name in regional_points:
+            entry["spawns"] = regional_points[name]
+            entry["regions"] = [r for r, _ in regional_regions[name].most_common()]
+        else:
+            entry["regions"] = [r for r, _ in regions.most_common(4)]
 
         content = monster_json.get(source_name, {})
         entry["level"] = content.get("level")
         entry["tier"] = content.get("tier")
         entry["dynamic"] = bool(content.get("dynamic"))
         entry["chat"] = content.get("chat", [])
-        entry["art"] = f"monsters/{slug(name)}.png" if os.path.exists(
-            os.path.join(ART, slug(name) + ".png")) else None
+        art_rel = f"monsters/{slug(name)}.webp"
+        if has_img(art_rel):
+            entry["art"] = art_rel
+            entry["artW"], entry["artH"] = img_size(art_rel)
+        else:
+            entry["art"] = None
         monsters.append(entry)
 
     monsters.sort(key=lambda m: (m["level"] or 0, m["name"]))
@@ -154,57 +251,29 @@ def parse_items():
 
     sections = split_sections(text, "## ")
     out = []
+    # Technical map markers and internal object names, not player-facing items.
+    INTERNAL_OBJECTS = {
+        "AirshipPic", "BoatPic", "Exit", "Exit2", "cloud",
+        "LEFT RAY", "RIGHT RAY", "ON Switch", "Open Switch Door",
+    }
+
+    def value_of(name):
+        v = items.get(name)
+        val = v.get("value") if v else None
+        return str(val) if val is not None else "-"
+
     for title, body in sections.items():
         title = clean(title)
         if title == "Contents":
             continue
         names = [clean(h) for h in re.findall(r"^### (.+)$", body, re.M)]
         rows = table_rows(body)
-        if names:
-            # Per-item sections: rows come from the game's item data.
-            if title == "Food and potions":
-                cols = ["Item", "Effect", "Value"]
-                data = []
-                for n in names:
-                    v = items.get(n) or {}
-                    hp = (v.get("heal") or {}).get("hp")
-                    sp = (v.get("heal") or {}).get("sp")
-                    parts = []
-                    if hp:
-                        parts.append(f"+{hp[0]}-{hp[0] + hp[1] - 1} HP")
-                    if sp:
-                        parts.append(f"+{sp[0]}-{sp[0] + sp[1] - 1} SP")
-                    data.append([n, ", ".join(parts) or "-", str(v.get("value") or 0)])
-            elif title == "Materials and ingredients":
-                cols = ["Item", "Kind", "Value"]
-                data = [[n, (items.get(n) or {}).get("kind") or "-", str((items.get(n) or {}).get("value") or 0)] for n in names]
-            elif title == "Quest and faction items":
-                cols = ["Item", "Kind", "Value"]
-                data = [[n, (items.get(n) or {}).get("kind") or "-", str((items.get(n) or {}).get("value") or 0)] for n in names]
-            elif title == "Deeds":
-                cols = ["Item", "Kind", "Value"]
-                data = [[n, (items.get(n) or {}).get("kind") or "-", str((items.get(n) or {}).get("value") or 0)] for n in names]
-            elif title == "Books":
-                cols = ["Item", "Teaches", "Value"]
-                data = []
-                for n in names:
-                    spell = re.sub(r"\s*(Spell\s+)?[Bb]ook$", "", n).strip()
-                    data.append([n, spell, str((items.get(n) or {}).get("value") or 0)])
-            elif title == "Keys":
-                cols = ["Item", "Kind", "Value"]
-                data = [[n, (items.get(n) or {}).get("kind") or "-", str((items.get(n) or {}).get("value") or 0)] for n in names]
-            else:
-                cols = ["Item", "Kind", "Value"]
-                data = [[n, (items.get(n) or {}).get("kind") or "-", str((items.get(n) or {}).get("value") or 0)] for n in names]
-            out.append({"id": slug(title), "title": title, "columns": cols, "rows": data})
-            continue
-        if len(rows) < 2:
-            continue
-        header = rows[0]
-        data = [r for r in rows[1:] if len(r) == len(header)]
-        if not data:
-            continue
-        if "Object" in header[0]:
+        header = rows[0] if rows else []
+        data = [r for r in rows[1:] if len(r) == len(header)] if rows else []
+
+        # Top-level summary tables win over the per-item sections beside them.
+        if data and "Object" in header[0]:
+            data = [r for r in data if r[0] not in INTERNAL_OBJECTS]
             out.append({
                 "id": slug(title),
                 "title": title,
@@ -212,37 +281,64 @@ def parse_items():
                 "rows": data,
             })
             continue
-        if "Item" not in header[0]:
+        if data and "Item" in header[0]:
+            if title in ("Weapons and tools", "Armour and accessories"):
+                idx = header.index("Value") if "Value" in header else len(header) - 1
+                header = header[:idx] + ["Level"] + header[idx:]
+                upgraded = []
+                for r in data:
+                    raw_name = re.sub(r"^\[|\]\(.*$", "", r[0]).lower()
+                    lvl = levels.get(raw_name)
+                    raw = r[:idx] + ([str(lvl)] if lvl else ["-"]) + r[idx:]
+                    upgraded.append(raw)
+                data = upgraded
+            out.append({
+                "id": slug(title),
+                "title": title,
+                "columns": header,
+                "rows": data,
+            })
             continue
-        if title in ("Weapons and tools", "Armour and accessories"):
-            idx = header.index("Value") if "Value" in header else len(header) - 1
-            header = header[:idx] + ["Level"] + header[idx:]
-            upgraded = []
-            for r in data:
-                raw_name = re.sub(r"^\[|\]\(.*$", "", r[0]).lower()
-                lvl = levels.get(raw_name)
-                raw = r[:idx] + ([str(lvl)] if lvl else ["-"]) + r[idx:]
-                upgraded.append(raw)
-            data = upgraded
-        out.append({
-            "id": slug(title),
-            "title": title,
-            "columns": header,
-            "rows": data,
-        })
+
+        if not names:
+            continue
+        # Per-item sections: rows come from the game's item data.
+        if title == "Food and potions":
+            cols = ["Item", "Effect", "Value"]
+            data = []
+            for n in names:
+                v = items.get(n) or {}
+                hp = (v.get("heal") or {}).get("hp")
+                sp = (v.get("heal") or {}).get("sp")
+                parts = []
+                if hp:
+                    parts.append(f"+{hp[0]}-{hp[0] + hp[1] - 1} HP")
+                if sp:
+                    parts.append(f"+{sp[0]}-{sp[0] + sp[1] - 1} SP")
+                data.append([n, ", ".join(parts) or "-", value_of(n)])
+        elif title == "Books":
+            cols = ["Item", "Teaches", "Value"]
+            data = []
+            for n in names:
+                spell = re.sub(r"\s*(Spell\s+)?[Bb]ook$", "", n).strip()
+                data.append([n, spell, value_of(n)])
+        else:
+            cols = ["Item", "Kind", "Value"]
+            data = [[n, (items.get(n) or {}).get("kind") or "-", value_of(n)] for n in names]
+        out.append({"id": slug(title), "title": title, "columns": cols, "rows": data})
     return {"sections": out}
 
 
 REGION_ART = {
-    "star": "regions/star.png",
-    "palm": "regions/palm.png",
-    "plantsville": "regions/plantsville.png",
-    "guarania": "regions/guarania.png",
-    "emberfall": "regions/emberfall-map.png",
+    "star": "regions/star.webp",
+    "palm": "regions/palm.webp",
+    "plantsville": "regions/plantsville.webp",
+    "guarania": "regions/guarania.webp",
+    "emberfall": "regions/emberfall-map.webp",
 }
 
 REGION_SCENE = {
-    slug: f"screens/world/regions/{slug}.jpg"
+    slug: f"screens/world/regions/{slug}.webp"
     for slug in ("armory", "city", "emberfall", "guarania", "palm", "paradise",
                  "plantsville", "river", "sewers", "star", "trade")
 }
@@ -292,6 +388,8 @@ def parse_world():
         art = REGION_ART.get(key)
         scene = REGION_SCENE.get(key)
         title, copy = REGION_COPY.get(key, (name, ""))
+        art_ok = art if has_img(art) else None
+        scene_ok = scene if has_img(scene) else None
         regions.append({
             "name": name,
             "slug": key,
@@ -301,8 +399,12 @@ def parse_world():
             "onFoot": int(d.get("on foot", 0)),
             "monsters": int(d.get("monsters", 0)),
             "npcs": int(d.get("npcs", 0)),
-            "art": art if art and os.path.exists(os.path.join(ROOT, "assets", "img", art)) else None,
-            "scene": scene if scene and os.path.exists(os.path.join(ROOT, "assets", "img", scene)) else None,
+            "art": art_ok,
+            "artW": img_size(art_ok)[0] if art_ok else None,
+            "artH": img_size(art_ok)[1] if art_ok else None,
+            "scene": scene_ok,
+            "sceneW": img_size(scene_ok)[0] if scene_ok else None,
+            "sceneH": img_size(scene_ok)[1] if scene_ok else None,
         })
 
     for region in regions:
@@ -369,8 +471,11 @@ def parse_world():
                 continue
             if place not in places:
                 places.append(place)
+        # Skip NPCs the game has not placed anywhere yet.
+        if not places:
+            continue
         art_slug = NPC_ART_ALIASES.get(name, slug(name))
-        art_path = os.path.join(ROOT, "assets", "img", "npc", art_slug + ".png")
+        art_rel = f"npc/{art_slug}.webp"
 
         # per-NPC section: current quest, spoken line, shop stock
         body = npc_sections.get(name, "")
@@ -398,6 +503,7 @@ def parse_world():
             elif head[0].startswith("buys") and len(head) > 1:
                 buys = [[r[0], r[1]] for r in rows_t[1:] if len(r) > 1][:14]
 
+        has_art = has_img(art_rel)
         npcs.append({
             "name": name,
             "slug": slug(name),
@@ -408,7 +514,9 @@ def parse_world():
             "talk": talk,
             "sells": sells,
             "buys": buys,
-            "art": f"npc/{art_slug}.png" if os.path.exists(art_path) else None,
+            "art": art_rel if has_art else None,
+            "artW": img_size(art_rel)[0] if has_art else None,
+            "artH": img_size(art_rel)[1] if has_art else None,
         })
     return {"regions": regions, "npcs": npcs}
 

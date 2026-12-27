@@ -15,8 +15,11 @@ const TYPES = {
   ".png": "image/png",
   ".jpg": "image/jpeg",
   ".jpeg": "image/jpeg",
+  ".webp": "image/webp",
   ".svg": "image/svg+xml",
   ".ico": "image/x-icon",
+  ".xml": "application/xml; charset=utf-8",
+  ".txt": "text/plain; charset=utf-8",
 };
 
 const server = createServer(async (req, res) => {
@@ -43,6 +46,16 @@ const server = createServer(async (req, res) => {
     res.end(body);
   } catch (err) {
     const code = err.code === "ENOENT" ? 404 : 500;
+    if (code === 404) {
+      try {
+        const page = await readFile(join(root, "404.html"));
+        res.writeHead(404, { "content-type": "text/html; charset=utf-8", "content-length": page.length });
+        res.end(page);
+        return;
+      } catch {
+        // fall back to plain text
+      }
+    }
     res.writeHead(code, { "content-type": "text/plain; charset=utf-8" });
     res.end(code === 404 ? "Not found" : "Server error");
   }

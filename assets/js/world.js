@@ -1,6 +1,6 @@
-import { ASSET, loadJSON, esc, emblem, initChrome, watchReveals, jumpToHash } from "./common.js";
+import { ASSET, loadJSON, esc, emblem, imgDims, initChrome, watchReveals, jumpToHash, trapTab, showLoadError } from "./common.js";
 
-const state = { npcs: [], query: "", role: "all" };
+const state = { npcs: [], query: "", role: "all", opener: null };
 
 const npcGrid = document.querySelector("#npc-grid");
 const npcCount = document.querySelector("#npc-count");
@@ -9,7 +9,7 @@ const modalBody = document.querySelector("#npc-modal-body");
 
 function npcCard(n) {
   const face = n.art
-    ? `<img src="${ASSET}${n.art}" alt="" loading="lazy">`
+    ? `<img src="${ASSET}${n.art}" alt=""${imgDims(n.artW, n.artH)} loading="lazy">`
     : `<span class="mono">${esc(n.name[0])}</span>`;
   const where = n.places.length
     ? esc(n.places.join(" · "))
@@ -32,8 +32,9 @@ function shopTable(title, rows) {
 }
 
 function openNPC(n) {
+  state.opener = document.activeElement;
   const art = n.art
-    ? `<img src="${ASSET}${n.art}" alt="${esc(n.name)}">`
+    ? `<img src="${ASSET}${n.art}" alt="${esc(n.name)}"${imgDims(n.artW, n.artH)}>`
     : emblem(n.name);
   const places = n.places.length
     ? `<div class="tag-list">${n.places.map((p) => `<span class="tag">${esc(p)}</span>`).join("")}</div>`
@@ -63,8 +64,11 @@ function openNPC(n) {
 }
 
 function closeNPC() {
+  if (!modal.classList.contains("open")) return;
   modal.classList.remove("open");
   document.body.style.overflow = "";
+  if (state.opener && typeof state.opener.focus === "function") state.opener.focus();
+  state.opener = null;
 }
 
 function renderNPCs() {
@@ -82,15 +86,25 @@ function renderNPCs() {
 
 async function main() {
   initChrome();
+  try {
+    await loadWorld();
+  } catch (err) {
+    console.error(err);
+    showLoadError(document.querySelector("#region-list"), "the world atlas");
+    showLoadError(npcGrid, "the NPC directory");
+  }
+}
+
+async function loadWorld() {
   const data = await loadJSON("data/world.json");
 
   const regions = document.querySelector("#region-list");
   regions.innerHTML = data.regions.map((r, i) => {
     const scene = r.scene
-      ? `<div class="region-thumb scene"><img src="${ASSET}${r.scene}" alt="${esc(r.name)} in game" loading="lazy"></div>`
+      ? `<div class="region-thumb scene"><img src="${ASSET}${r.scene}" alt="${esc(r.name)} in game"${imgDims(r.sceneW, r.sceneH)} loading="lazy"></div>`
       : "";
     const map = r.art
-      ? `<div class="region-thumb map"><img src="${ASSET}${r.art}" alt="${esc(r.name)} survey map" loading="lazy"></div>`
+      ? `<div class="region-thumb map"><img src="${ASSET}${r.art}" alt="${esc(r.name)} survey map"${imgDims(r.artW, r.artH)} loading="lazy"></div>`
       : "";
     const art = scene || map
       ? `<div class="region-media">${scene}${map}</div>`
@@ -141,7 +155,9 @@ async function main() {
     if (e.target === modal || e.target.closest(".modal-close")) closeNPC();
   });
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && modal.classList.contains("open")) closeNPC();
+    if (!modal.classList.contains("open")) return;
+    if (e.key === "Escape") closeNPC();
+    else trapTab(modal, e);
   });
 
   renderNPCs();

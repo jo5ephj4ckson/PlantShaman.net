@@ -1,0 +1,2322 @@
+{
+"brand/hero-16x9.webp": {
+"w": 1536,
+"h": 864
+},
+"brand/key-art-loading.webp": {
+"w": 1280,
+"h": 853
+},
+"brand/key-art-login.webp": {
+"w": 1280,
+"h": 853
+},
+"brand/mark.webp": {
+"w": 96,
+"h": 96
+},
+"brand/poster.webp": {
+"w": 900,
+"h": 506
+},
+"items/armour.webp": {
+"w": 420,
+"h": 352
+},
+"items/arrows.webp": {
+"w": 420,
+"h": 148
+},
+"items/books.webp": {
+"w": 420,
+"h": 148
+},
+"items/crystals.webp": {
+"w": 420,
+"h": 216
+},
+"items/food.webp": {
+"w": 420,
+"h": 420
+},
+"items/helms.webp": {
+"w": 420,
+"h": 284
+},
+"items/icons.webp": {
+"w": 1280,
+"h": 1344
+},
+"items/keys.webp": {
+"w": 420,
+"h": 148
+},
+"items/orbs.webp": {
+"w": 420,
+"h": 80
+},
+"items/potions.webp": {
+"w": 420,
+"h": 420
+},
+"items/rings.webp": {
+"w": 420,
+"h": 80
+},
+"items/seeds.webp": {
+"w": 420,
+"h": 80
+},
+"items/shields.webp": {
+"w": 420,
+"h": 216
+},
+"items/tools.webp": {
+"w": 420,
+"h": 216
+},
+"items/weapons.webp": {
+"w": 420,
+"h": 420
+},
+"items/wings.webp": {
+"w": 420,
+"h": 80
+},
+"items/icons/adventurer-s-head.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/airship-deed.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/ale.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/apple.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/argon-s-medal.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/argon-s-plate.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/argon-s-ring.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/axe.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/bass-fillets.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/battleship-deed.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/blacksmith-hammer.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/blacksmithing-hammer.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/blue-arrows.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/blue-cottage-deed.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/blue-crystal.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/blue-crystals.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/blue-potion-1.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/blue-potion-2.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/blue-potion-3.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/blue-potion-4.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/blue-potion-5.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/blue-potion.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/blue-sand.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/bo.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/boat-deed.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/broad-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/bubble-gum.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/cabinet.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/camera.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/campfire.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/candy-apple.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/canvas.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/caramel-cod.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/catfish-sandwich.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/catfish.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/cauldron.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/ceramic-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/chain-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/chain-boots.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/chain-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/chair.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/champions-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/cherry-chair.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/cherry-logs.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/cherry-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/cherry-staff.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/cherry-stool.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/cherry-table.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/chunk-of-fire.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/chunk-of-ice.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/chunk-of-iron.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/chunk-of-rune.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/chunk-of-silver.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/chunk-of-star.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/chunk-of-steel.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/chunk-of-zirconium.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/cooked-pig.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/corn.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/cow-suit.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/crate.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/create-food-book.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/crossbow.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/cyclops-burger.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/cyclops-costume.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/cyclops-meat.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/dagger.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-armor-argon-s.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-armor-ceramic.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-armor-chain.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-armor-dark.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-armor-fire.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-armor-gold.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-armor-ice.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-armor-lord-s.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-armor-plate.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-armor-rune.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-armor-scout-s.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-armor-silver.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-armor-star.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-armor-titanium.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-hammer-thor-s.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-hammer-war.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-helm-chain.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-helm-dark.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-helm-death.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-helm-demon.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-helm-fire.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-helm-ice.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-helm-knight.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-helm-murder.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-helm-pharaoh.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-helm-plate.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-helm-rune.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-helm-silver.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-helm-star.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-helm-war.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-shield-dark.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-shield-death.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-shield-dwarven.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-shield-fire.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-shield-ice.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-shield-knight.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-shield-pharaoh.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-shield-small.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-shield-steel.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-sword-broad.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-sword-fire.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-sword-ice.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-sword-knight.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-sword-long.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-sword-of-hope.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-sword-pharaoh.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-sword-short.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-sword-star.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/damaged-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/dark-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/dark-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/dark-mask.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/dark-scimitar.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/dark-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/dark-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/dark-wings.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/death-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/death-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/death-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/demon-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/demon-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/demon-wings.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/dragon-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/dragon-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/dragon-wing.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/dragon-wings.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/dwarven-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/earth-orb.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/emberfall-boots.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/emberfall-dragon-egg.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/emberfall-greatsword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/emberfall-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/emberfall-plate.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/emberfall-ring.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/emberfall-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/emerald-key.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/fawn-cap.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/film.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/fire-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/fire-hammer.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/fire-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/fire-key.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/fire-orb.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/fire-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/fire-staff.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/fire-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/fireball-book.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/firebolt-book.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/fish-sticks.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/fish.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/fishing-pole.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/fishle.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/flask.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/flower-seeds.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/flowers.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/fortress-guild-hall-deed.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/fried-snapper.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/gauntlets.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/gold-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/gold-arrows.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/gold-axe.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/gold-boots.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/gold-crossbow.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/gold-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/gold-key.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/gold-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/gold-staff.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/gold-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/gold-wings.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/green-arrows.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/green-crystals.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/green-laser-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/green-potion-1.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/green-potion-2.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/green-potion-3.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/green-potion-4.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/green-potion-5.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/green-potion.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/green-sand.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/guild-key.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/hammer.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/herb.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/hoe.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/house-key.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/ice-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/ice-auger.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/ice-cap.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/ice-hammer.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/ice-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/ice-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/ice-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/ice-wings.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/imp-costume.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/inxition-book.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/katana.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/knife.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/knight-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/knight-s-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/knight-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/large-house-deed.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/largemouth-bass.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/laser-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/leather-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/leather-boots.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/leather-cap.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/left-hand-of-cold-fire.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/light-torch.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/living-lance.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/lizard-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/lizard-costume.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/logs.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/lollypop.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/long-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/lord-s-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/lord-s-boots.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/lord-s-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/lord-s-staff.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/mining-hammer.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/minning-hammer.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/minor-heal-book.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/minor-heal.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/mirror.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/moonsteel-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/moonsteel-boots.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/moonsteel-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/moonsteel-ring.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/moonsteel-saber.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/moonsteel-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/morph-book.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/murder-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/mushrooms.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/necromancer-s-robe.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/nectar.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/newspaper-kit.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/ninja-gloves.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/ninja-outfit.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/ocarina.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/oraku-s-orb.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/orc-burger.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/orc-meat.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/orc-pot-pie.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/panda-mask.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/parry-book.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/pharaoh-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/pharaoh-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/pharaoh-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/pie.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/pig-costume.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/pig.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/plate-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/plate-boots.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/plate-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/potion-bottle.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/power-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/premium-seeds.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/pumpkin-seeds.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/pumpkin.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/purple-arrows.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/purple-crystals.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/purple-potion-1.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/purple-potion-2.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/purple-potion-3.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/purple-potion-4.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/purple-potion-5.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/purple-potion.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/purple-sand.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/raw-fish.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/raw-meat.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/red-arrows.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/red-crystal.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/red-crystals.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/red-laser-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/red-potion-1.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/red-potion-2.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/red-potion-3.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/red-potion-4.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/red-potion-5.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/red-potion.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/red-sand.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/red-snapper.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/right-hand-of-cold-fire.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/ring-of-quickness.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/robe-of-invisibility.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/rose-seeds.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/roses.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/royal-ninja-uniform.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/royal-uniform.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/ruby-ring.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/rune-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/rune-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/rune-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/rune-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/saw.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/scimitar.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/scout-s-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/scroll.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/seeds.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/shaman-s-aegis.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/shaman-s-crown.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/shaman-s-end.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/shaman-s-head.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/shaman-s-mantle.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/shaman-s-seal.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/shaman-s-steps.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/shamanic-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/short-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/shovel.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/silver-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/silver-boots.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/silver-crossbow.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/silver-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/silver-token.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/slash-book.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/small-guild-hall-deed.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/small-house-deed.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/small-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/small-shop-deed.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/smallmouth-bass.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/spear.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/spirit-berries.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/spirit-herb.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/spirit-leaf.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/spirit-seeds.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/spirit-vine.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/splash-book.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/squid-platter.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/squid.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/star-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/star-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/star-sword.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/steel-bow.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/steel-key.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/steel-scimitar.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/steel-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/steel-staff.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/stone-guild-hall-deed.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/stool.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/sword-of-hope.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/swordfish-steak.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/swordfish.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/table.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/thor-s-hammer.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/titanium-armor.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/tom-tom.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/torch.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/trash.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/trout-fillet.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/trout.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/trumpet.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/tuxedo.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/unholy-lance.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/verdant-blade.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/verdant-boots.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/verdant-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/verdant-mail.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/verdant-ring.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/verdant-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/war-hammer.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/war-helm.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/warrior-s-head.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/water-orb.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/watering-bucket.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/watermelon.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/web-book.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/whirlwind-book.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/white-arrows.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/white-crystals.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/white-potion-1.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/white-potion-2.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/white-potion-3.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/white-potion-4.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/white-potion-5.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/white-potion.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/white-robe.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/white-sage.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/white-sand.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/wind-cabinet.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/wind-orb.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/wind-wave-book.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/wizard-s-robe.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/wooden-bow.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/wooden-crossbow.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/wooden-key.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/wooden-staff.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/worldroot-boots.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/worldroot-crown.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/worldroot-ring.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/worldroot-robe.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/worldroot-shield.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/worldroot-staff.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/yellow-arrows.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/yellow-crystal.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/yellow-crystals.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/yellow-potion-1.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/yellow-potion-2.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/yellow-potion-3.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/yellow-potion-4.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/yellow-potion-5.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/yellow-potion.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/yellow-sand.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/yeti-burger.webp": {
+"w": 64,
+"h": 64
+},
+"items/icons/yeti-meat.webp": {
+"w": 64,
+"h": 64
+},
+"monsters/adventurer-faction-member.webp": {
+"w": 373,
+"h": 600
+},
+"monsters/angela.webp": {
+"w": 333,
+"h": 600
+},
+"monsters/assassin.webp": {
+"w": 319,
+"h": 600
+},
+"monsters/centaur.webp": {
+"w": 337,
+"h": 600
+},
+"monsters/corin.webp": {
+"w": 373,
+"h": 600
+},
+"monsters/cow.webp": {
+"w": 413,
+"h": 600
+},
+"monsters/cyclops.webp": {
+"w": 504,
+"h": 600
+},
+"monsters/dark-fairy.webp": {
+"w": 650,
+"h": 600
+},
+"monsters/death.webp": {
+"w": 419,
+"h": 600
+},
+"monsters/demon.webp": {
+"w": 577,
+"h": 600
+},
+"monsters/dragon-hatchling.webp": {
+"w": 520,
+"h": 600
+},
+"monsters/dragon-snake.webp": {
+"w": 566,
+"h": 600
+},
+"monsters/dragon.webp": {
+"w": 544,
+"h": 600
+},
+"monsters/dwarf.webp": {
+"w": 506,
+"h": 600
+},
+"monsters/elf.webp": {
+"w": 419,
+"h": 600
+},
+"monsters/emberfall-dragon.webp": {
+"w": 1253,
+"h": 600
+},
+"monsters/fire-demon.webp": {
+"w": 390,
+"h": 600
+},
+"monsters/gazer.webp": {
+"w": 550,
+"h": 600
+},
+"monsters/ghost.webp": {
+"w": 354,
+"h": 600
+},
+"monsters/ghoul.webp": {
+"w": 396,
+"h": 600
+},
+"monsters/giant-rat.webp": {
+"w": 497,
+"h": 600
+},
+"monsters/gryphon.webp": {
+"w": 796,
+"h": 600
+},
+"monsters/hellhound.webp": {
+"w": 337,
+"h": 600
+},
+"monsters/illusionary-spikes.webp": {
+"w": 322,
+"h": 420
+},
+"monsters/imp.webp": {
+"w": 677,
+"h": 600
+},
+"monsters/lizard-warrior.webp": {
+"w": 400,
+"h": 600
+},
+"monsters/mega-slime.webp": {
+"w": 711,
+"h": 600
+},
+"monsters/mutant-fly.webp": {
+"w": 560,
+"h": 600
+},
+"monsters/mutant-worm.webp": {
+"w": 309,
+"h": 600
+},
+"monsters/officer.webp": {
+"w": 320,
+"h": 600
+},
+"monsters/orc-lord.webp": {
+"w": 521,
+"h": 600
+},
+"monsters/orc.webp": {
+"w": 416,
+"h": 600
+},
+"monsters/overlord.webp": {
+"w": 744,
+"h": 600
+},
+"monsters/pig.webp": {
+"w": 459,
+"h": 600
+},
+"monsters/poison-frog.webp": {
+"w": 807,
+"h": 600
+},
+"monsters/shaman-faction-member.webp": {
+"w": 389,
+"h": 600
+},
+"monsters/shark.webp": {
+"w": 627,
+"h": 600
+},
+"monsters/skeleton.webp": {
+"w": 426,
+"h": 600
+},
+"monsters/slime.webp": {
+"w": 943,
+"h": 600
+},
+"monsters/snared-loah.webp": {
+"w": 489,
+"h": 600
+},
+"monsters/snow-demon.webp": {
+"w": 490,
+"h": 600
+},
+"monsters/snow-serpent.webp": {
+"w": 606,
+"h": 600
+},
+"monsters/squid.webp": {
+"w": 571,
+"h": 600
+},
+"monsters/stone-skull.webp": {
+"w": 543,
+"h": 600
+},
+"monsters/trianus.webp": {
+"w": 400,
+"h": 600
+},
+"monsters/warrior-faction-member.webp": {
+"w": 381,
+"h": 600
+},
+"monsters/web.webp": {
+"w": 359,
+"h": 420
+},
+"monsters/wolf.webp": {
+"w": 333,
+"h": 600
+},
+"monsters/yeti.webp": {
+"w": 529,
+"h": 600
+},
+"monsters/zombie.webp": {
+"w": 334,
+"h": 600
+},
+"npc/acrostia.webp": {
+"w": 184,
+"h": 420
+},
+"npc/agavar.webp": {
+"w": 244,
+"h": 420
+},
+"npc/akadius.webp": {
+"w": 215,
+"h": 420
+},
+"npc/akiro.webp": {
+"w": 219,
+"h": 420
+},
+"npc/amber.webp": {
+"w": 184,
+"h": 420
+},
+"npc/andero.webp": {
+"w": 220,
+"h": 420
+},
+"npc/angela.webp": {
+"w": 233,
+"h": 420
+},
+"npc/assasin.webp": {
+"w": 223,
+"h": 420
+},
+"npc/barnum.webp": {
+"w": 215,
+"h": 420
+},
+"npc/beldros.webp": {
+"w": 224,
+"h": 420
+},
+"npc/benolio.webp": {
+"w": 237,
+"h": 420
+},
+"npc/christa.webp": {
+"w": 205,
+"h": 420
+},
+"npc/corin.webp": {
+"w": 261,
+"h": 420
+},
+"npc/cril.webp": {
+"w": 219,
+"h": 420
+},
+"npc/crushto.webp": {
+"w": 215,
+"h": 420
+},
+"npc/dantan.webp": {
+"w": 215,
+"h": 420
+},
+"npc/divela.webp": {
+"w": 215,
+"h": 420
+},
+"npc/earth-elemental.webp": {
+"w": 244,
+"h": 420
+},
+"npc/galor.webp": {
+"w": 271,
+"h": 420
+},
+"npc/helum.webp": {
+"w": 289,
+"h": 420
+},
+"npc/jenny.webp": {
+"w": 205,
+"h": 420
+},
+"npc/jim.webp": {
+"w": 187,
+"h": 420
+},
+"npc/kanta.webp": {
+"w": 192,
+"h": 420
+},
+"npc/katks.webp": {
+"w": 215,
+"h": 420
+},
+"npc/kin.webp": {
+"w": 220,
+"h": 420
+},
+"npc/lir.webp": {
+"w": 215,
+"h": 420
+},
+"npc/mellanie.webp": {
+"w": 361,
+"h": 420
+},
+"npc/mira.webp": {
+"w": 196,
+"h": 420
+},
+"npc/missie.webp": {
+"w": 292,
+"h": 420
+},
+"npc/oraku.webp": {
+"w": 277,
+"h": 420
+},
+"npc/prestin.webp": {
+"w": 313,
+"h": 420
+},
+"npc/qeiros.webp": {
+"w": 229,
+"h": 420
+},
+"npc/ratmas.webp": {
+"w": 261,
+"h": 420
+},
+"npc/roulan.webp": {
+"w": 258,
+"h": 420
+},
+"npc/smithy.webp": {
+"w": 258,
+"h": 420
+},
+"npc/tela.webp": {
+"w": 292,
+"h": 420
+},
+"npc/teli.webp": {
+"w": 299,
+"h": 420
+},
+"npc/teral.webp": {
+"w": 264,
+"h": 420
+},
+"npc/trianus.webp": {
+"w": 280,
+"h": 420
+},
+"npc/trimble.webp": {
+"w": 239,
+"h": 420
+},
+"npc/trixin.webp": {
+"w": 233,
+"h": 420
+},
+"npc/vin.webp": {
+"w": 233,
+"h": 420
+},
+"npc/wenslas.webp": {
+"w": 258,
+"h": 420
+},
+"npc/wrel.webp": {
+"w": 230,
+"h": 420
+},
+"regions/emberfall-map.webp": {
+"w": 779,
+"h": 440
+},
+"regions/guarania.webp": {
+"w": 850,
+"h": 440
+},
+"regions/palm.webp": {
+"w": 850,
+"h": 440
+},
+"regions/plantsville.webp": {
+"w": 850,
+"h": 440
+},
+"regions/star.webp": {
+"w": 850,
+"h": 440
+},
+"screens/guide/combat-melee.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/guide/combat-ranged.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/guide/commands-help.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/guide/day-night-storm.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/guide/equipment-breakage.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/guide/graphics-compare.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/guide/season-autumn.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/guide/season-spring.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/guide/season-summer.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/guide/season-winter.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/guide/skills-panel.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/guide/spell-fireball.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/guide/spell-minor-heal.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/guide/start-signs.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/guide/status-panel.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/guide/wings-flight.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/home/class-adventurer.webp": {
+"w": 800,
+"h": 800
+},
+"screens/home/class-shaman.webp": {
+"w": 800,
+"h": 800
+},
+"screens/home/class-warrior.webp": {
+"w": 800,
+"h": 800
+},
+"screens/home/hero-combat.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/home/hero-world.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/home/paperdoll-gear.webp": {
+"w": 1200,
+"h": 1200
+},
+"screens/items/damaged-broken.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/ui/account-create.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/ui/character-create.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/ui/character-select.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/ui/hud-overview.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/ui/loading.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/ui/mobile-touch-wide.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/ui/mobile-touch.webp": {
+"w": 780,
+"h": 1688
+},
+"screens/ui/panels-overview.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/ui/panels-shamanism-map.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/ui/title-login.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/world/regions/armory.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/world/regions/berkana.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/world/regions/brinkston.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/world/regions/city.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/world/regions/emberfall.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/world/regions/guarania.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/world/regions/new-player-spawn.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/world/regions/palm.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/world/regions/paradise.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/world/regions/plantsville.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/world/regions/river.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/world/regions/royal-castle.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/world/regions/sewers.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/world/regions/star.webp": {
+"w": 1280,
+"h": 720
+},
+"screens/world/regions/trade.webp": {
+"w": 1280,
+"h": 720
+},
+"world/world-map.webp": {
+"w": 1600,
+"h": 1151
+}
+}

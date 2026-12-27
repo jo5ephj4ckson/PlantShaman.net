@@ -1,6 +1,6 @@
-import { ASSET, loadJSON, esc, el, emblem, initChrome, tierLabel } from "./common.js";
+import { ASSET, loadJSON, esc, el, emblem, imgDims, initChrome, tierLabel, trapTab, showLoadError } from "./common.js";
 
-const state = { monsters: [], query: "", tier: "all", sort: "level", aggro: false };
+const state = { monsters: [], query: "", tier: "all", sort: "level", aggro: false, opener: null };
 
 const grid = document.querySelector("#bestiary-grid");
 const countEl = document.querySelector("#bestiary-count");
@@ -14,12 +14,12 @@ function odds(chance) {
 
 function cleanRegion(m) {
   const r = (m.regions || []).find((x) => !/^admin/i.test(x));
-  return r || "Summoned only";
+  return r || "Not in the wild";
 }
 
 function card(m) {
   const art = m.art
-    ? `<img src="${ASSET}${m.art}" alt="${esc(m.name)}" loading="lazy">`
+    ? `<img src="${ASSET}${m.art}" alt="${esc(m.name)}"${imgDims(m.artW, m.artH)} loading="lazy">`
     : emblem(m.name);
   const badge = m.aggressive
     ? `<span class="badge agg">Aggressive</span>`
@@ -64,8 +64,9 @@ function render() {
 function openModal(slug) {
   const m = state.monsters.find((x) => x.slug === slug);
   if (!m) return;
+  state.opener = document.activeElement;
   const art = m.art
-    ? `<img src="${ASSET}${m.art}" alt="${esc(m.name)}">`
+    ? `<img src="${ASSET}${m.art}" alt="${esc(m.name)}"${imgDims(m.artW, m.artH)}>`
     : emblem(m.name);
 
   const drops = m.drops.length
@@ -111,8 +112,11 @@ function openModal(slug) {
 }
 
 function closeModal() {
+  if (!modal.classList.contains("open")) return;
   modal.classList.remove("open");
   document.body.style.overflow = "";
+  if (state.opener && typeof state.opener.focus === "function") state.opener.focus();
+  state.opener = null;
 }
 
 function wire() {
@@ -144,16 +148,23 @@ function wire() {
     if (e.target === modal || e.target.closest(".modal-close")) closeModal();
   });
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
+    if (!modal.classList.contains("open")) return;
+    if (e.key === "Escape") closeModal();
+    else trapTab(modal, e);
   });
 }
 
 async function main() {
   initChrome();
-  const data = await loadJSON("data/bestiary.json");
-  state.monsters = data.monsters;
-  wire();
-  render();
+  try {
+    const data = await loadJSON("data/bestiary.json");
+    state.monsters = data.monsters;
+    wire();
+    render();
+  } catch (err) {
+    console.error(err);
+    showLoadError(grid, "the bestiary");
+  }
 }
 
 main();

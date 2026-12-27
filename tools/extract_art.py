@@ -1,12 +1,21 @@
-"""Build the site's art set from the game's own asset library only.
+"""Extract some of the site's art from the game's own asset library only.
 
-Sources (all under Downloads/):
-  HD Graphic PSO/                     painted sprite sheets, item plates, poster, maps
-  plant-shaman-online/content/art/    HD characters, items, effects (fx-hd)
+Sources (default: sibling folders next to this project):
+  ../plant-shaman-online/content/art/   HD characters, items, effects (fx-hd)
+  ../HD Graphic PSO/                    painted sprite sheets, item plates, poster, maps
 
-Run: python tools/extract_art.py
+Run: python tools/extract_art.py --game /path/to/plant-shaman-online --hd /path/to/HD-Graphic-PSO
+Set PSO_GAME and PSO_HD instead of the options when you prefer.
+
+This script does not create every image on the site. It rebuilds monster and
+NPC portraits, painted item plates, region survey maps, a few scene and screen
+images, and the logo and poster. Item icons, region scene screenshots, UI and
+guide screenshots, the world map, social card, favicons and key-art crops are
+maintained in assets/originals/img. Run tools/optimize_images.py afterwards to
+build the WebP files in assets/img.
 """
 
+import argparse
 import glob
 import os
 import re
@@ -15,11 +24,42 @@ import numpy as np
 from scipy import ndimage
 from PIL import Image
 
-DOWNLOADS = r"C:/Users/PSNet Cannabis/Downloads"
-HD = os.path.join(DOWNLOADS, "HD Graphic PSO")
-CA = os.path.join(DOWNLOADS, "plant-shaman-online", "content", "art")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def resolve_paths():
+    parser = argparse.ArgumentParser(description="Extract raw art from the Plant Shaman Online game library.")
+    parser.add_argument("--game", default=os.environ.get("PSO_GAME"),
+                        help="Path to the plant-shaman-online folder (or set PSO_GAME).")
+    parser.add_argument("--hd", default=os.environ.get("PSO_HD"),
+                        help="Path to the HD Graphic PSO folder (or set PSO_HD).")
+    args = parser.parse_args()
+    game = args.game or os.path.join(os.path.dirname(ROOT), "plant-shaman-online")
+    game = os.path.abspath(game)
+    if not os.path.isdir(game):
+        raise SystemExit(
+            "Game folder not found: " + game + "\n"
+            "Pass --game /path/to/plant-shaman-online or set PSO_GAME."
+        )
+    hd = args.hd or os.environ.get("PSO_HD") or os.path.join(os.path.dirname(game), "HD Graphic PSO")
+    hd = os.path.abspath(hd)
+    if not os.path.isdir(hd):
+        raise SystemExit(
+            "HD art folder not found: " + hd + "\n"
+            "Pass --hd /path/to/HD_Graphic_PSO or set PSO_HD."
+        )
+    return game, hd
+
+
+GAME, HD = resolve_paths()
+DOWNLOADS = os.path.dirname(GAME)
+CA = os.path.join(GAME, "content", "art")
 FX = os.path.join(CA, "fx-hd")
-OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "img")
+if not os.path.isdir(CA):
+    raise SystemExit("Game art folder not found: " + CA)
+# Raw extracted art goes to assets/originals/img. Run tools/optimize_images.py
+# after this script to build the web WebP set in assets/img.
+OUT = os.path.join(ROOT, "assets", "originals", "img")
 
 
 def slug(s):
