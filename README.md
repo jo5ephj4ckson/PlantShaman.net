@@ -42,6 +42,7 @@ Canonical links, social tags and `sitemap.xml` use `https://plantshaman.net`.
 | `bestiary.html` | All 48 creatures with filters; click one for damage by armour, drops and spawn regions |
 | `items.html` | Weapons, armour, food, materials, keys, ammunition and tools |
 | `world.html` | 11 regions, the NPC directory, factions, chests and treasure |
+| `downloads.html` | Windows and Android app downloads, install steps and browser play |
 
 ## Tools
 
