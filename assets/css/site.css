@@ -533,6 +533,45 @@ button.npc:hover { border-color: rgba(201,162,39,.55); transform: translateY(-1p
   .region-index { display: none; }
 }
 
+/* ---------- contact form ---------- */
+
+.contact-panel {
+  width: 100%; max-width: 720px; padding: clamp(1.4rem, 3vw, 2.2rem);
+  background: linear-gradient(180deg, var(--panel-2), var(--panel));
+  border: 1px solid rgba(201, 162, 39, 0.4); border-radius: var(--radius);
+  box-shadow: inset 0 1px 0 rgba(255, 228, 170, 0.08), 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+.form-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0 1.1rem; }
+.form-field { margin-top: 1.1rem; }
+.form-field label {
+  display: block; margin-bottom: 0.4rem;
+  font-family: var(--sans); font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--gold-bright);
+}
+.form-field label span { color: var(--blood); }
+.form-field input, .form-field textarea {
+  width: 100%; box-sizing: border-box;
+  background: var(--ink-2); border: 1px solid var(--line); border-radius: 9px;
+  color: var(--parchment); padding: 0.75rem 0.9rem;
+  font-family: var(--sans); font-size: 0.95rem; line-height: 1.5;
+}
+.form-field textarea { resize: vertical; min-height: 160px; }
+.form-field input::placeholder, .form-field textarea::placeholder { color: #6d7a6f; }
+.form-field input:focus, .form-field textarea:focus {
+  outline: 2px solid rgba(201, 162, 39, 0.5); outline-offset: 1px; border-color: var(--gold);
+}
+.form-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.contact-panel .btn { margin-top: 1.4rem; cursor: pointer; }
+.contact-panel .btn:disabled { opacity: 0.6; cursor: not-allowed; }
+.contact-note { margin: 0.9rem 0 0; font-family: var(--sans); font-size: 0.78rem; color: var(--muted); }
+.form-status {
+  margin: 1.1rem 0 0; padding: 0.85rem 1rem; border-radius: 10px;
+  border: 1px solid var(--line); background: rgba(19, 27, 22, 0.8);
+  font-family: var(--sans); font-size: 0.9rem; color: var(--parchment);
+}
+.form-status.sent { border-color: rgba(111, 174, 95, 0.6); background: rgba(111, 174, 95, 0.12); color: #cfe8c6; }
+.form-status.error { border-color: rgba(180, 83, 63, 0.65); background: rgba(180, 83, 63, 0.12); color: #f0c2b7; }
+
 /* ---------- footer ---------- */
 
 .footer { border-top: 1px solid var(--line); background: rgba(8,12,9,0.8); padding: 3rem 0 2rem; margin-top: 2rem; }
